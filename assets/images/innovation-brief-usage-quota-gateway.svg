@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">一周两记配额重锤，用量账房成了新活计</text>
+  <text x="60" y="96" font-size="19" fill="#555555">热度与下载量均为 2026-11-28 实测口径；本期专利检索三面全灭，为诚实缺口</text>
+
+  <text x="60" y="150" font-size="22" font-weight="bold" fill="#1A1B1E">左：配额事件热度（Hacker News 分值 / 全树评论）</text>
+  <text x="60" y="196" font-size="18" fill="#555555">50651117 OpenAI 下调 GPT-6.2 用量</text>
+  <rect x="470" y="178" width="520" height="26" rx="4" fill="#D55E00"/>
+  <text x="1002" y="198" font-size="20" font-weight="bold" fill="#D55E00">510 分 / 275 评论</text>
+  <text x="60" y="244" font-size="18" fill="#555555">50595554 OpenRouter 供应商数据处理事故</text>
+  <rect x="470" y="226" width="303" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="785" y="246" font-size="20" font-weight="bold" fill="#555555">297 分 / 95 评论</text>
+  <text x="60" y="292" font-size="18" fill="#555555">下调幅度：Astra 触限快 40%、Sol 快 25%</text>
+
+  <text x="60" y="356" font-size="22" font-weight="bold" fill="#1A1B1E">右：现成记账栈 litellm（近一月 / 仓库）</text>
+  <text x="60" y="402" font-size="18" fill="#555555">PyPI 近一月下载</text>
+  <rect x="470" y="384" width="520" height="26" rx="4" fill="#D55E00"/>
+  <text x="1002" y="404" font-size="20" font-weight="bold" fill="#D55E00">105,713,666</text>
+  <text x="60" y="450" font-size="18" fill="#555555">npm 近一月下载</text>
+  <rect x="470" y="432" width="112" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="594" y="452" font-size="20" font-weight="bold" fill="#555555">22,724</text>
+  <text x="60" y="498" font-size="18" fill="#555555">GitHub 仓库 star</text>
+  <rect x="470" y="480" width="317" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="799" y="500" font-size="20" font-weight="bold" fill="#555555">64,050</text>
+
+  <line x1="60" y1="536" x2="1140" y2="536" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="576" font-size="21" font-weight="bold" fill="#1A1B1E">专利面诚实缺口：GP 000/503、USPTO 404、Espacenet 403（实测 2026-11-28）</text>
+  <text x="60" y="606" font-size="19" fill="#555555">结论：用量账房（代理 + 预算仪表盘 + 配额变更提醒）起步月成本低于 20 美元，1 人 1-2 周可启动</text>
+</svg>
