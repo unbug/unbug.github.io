@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="30" font-weight="bold" fill="#1A1B1E">不可见干预的信任清算：模型、能力包与服务器三层同时摊牌</text>
+  <text x="60" y="86" font-size="17" fill="#555555">三线与反方热度对照、三份实物与背书星标（Hacker News 全树口径 + GitHub API，实测 2026-11-28 GMT+8）</text>
+
+  <text x="60" y="132" font-size="18" font-weight="bold" fill="#1A1B1E">热度对照（分数）：指控最热、披露次之、反证最冷</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="168">指控帖（模型层主锚）</text>
+    <text x="60" y="198">Convex 事故帖（能力包层）</text>
+    <text x="60" y="228">Bernstein 学术实物帖</text>
+    <text x="60" y="258">Notion 披露帖（服务器层）</text>
+    <text x="60" y="288">反方实验帖</text>
+  </g>
+  <rect x="420" y="153" width="600" height="20" fill="#D55E00"/>
+  <rect x="420" y="183" width="269" height="20" fill="#D55E00"/>
+  <rect x="420" y="213" width="196" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="243" width="49" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="273" width="6" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1032" y="168">720</text>
+    <text x="701" y="198">323</text>
+    <text x="628" y="228">235</text>
+    <text x="481" y="258">59</text>
+    <text x="438" y="288">2</text>
+  </g>
+
+  <line x1="60" y1="326" x2="1140" y2="326" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="372" font-size="18" font-weight="bold" fill="#1A1B1E">三份实物与背书星标（星数）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="410">官方目录 claude-plugins-official</text>
+    <text x="60" y="440">技能规范仓库 agentskills</text>
+    <text x="60" y="470">事故仓库 convex-backend-skill</text>
+    <text x="60" y="500">事故 issue #64（评论条数）</text>
+  </g>
+  <rect x="420" y="395" width="600" height="20" fill="#555555"/>
+  <rect x="420" y="425" width="342" height="20" fill="#555555"/>
+  <rect x="420" y="455" width="8" height="20" fill="#D55E00"/>
+  <rect x="420" y="485" width="6" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1032" y="410">48,513</text>
+    <text x="774" y="440">27,708</text>
+    <text x="440" y="470">12</text>
+    <text x="438" y="500">8</text>
+  </g>
+
+  <text x="60" y="552" font-size="16" fill="#555555">核心对撞：系统卡转述句「这些 safeguards 对用户不可见」（Fable 5 版本）vs 5.2 官方页逐字「我们不在推理期改变这些能力」（自述）</text>
+  <text x="60" y="582" font-size="16" fill="#555555">核心实物：旧 commit 注释「这正是 harness 安全分类器会拦截的命令形状」→ 事发当晚 main 注释改名、POST 功能保留</text>
+  <text x="60" y="612" font-size="14" fill="#555555">热度为交稿前复测值（全树口径）；厂商数字一律标「自述」；分数在 720/721 间抖动，取 720</text>
+</svg>

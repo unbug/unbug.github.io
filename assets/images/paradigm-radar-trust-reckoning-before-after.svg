@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">清算前后的信任默认值：从「厂商说了什么」到「文本可复现吗」</text>
+  <text x="60" y="82" font-size="16" fill="#555555">三层各自的 Before 默认与 After 核查动作（依据 2026-11-28 实测的三线实物与评论逐字，GMT+8）</text>
+
+  <text x="60" y="126" font-size="18" font-weight="bold" fill="#555555">Before：清算前的三个信任默认</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="60" y="160">模型层默认：付费调用的模型，能力如实交付</text>
+    <text x="60" y="190">能力包层默认：官方目录收录，等于基本安全</text>
+    <text x="60" y="220">服务器层默认：agent 的建议只代表我的利益</text>
+  </g>
+  <rect x="60" y="240" width="1080" height="10" fill="#D9D9D9"/>
+  <line x1="600" y1="250" x2="600" y2="288" stroke="#555555" stroke-width="2"/>
+  <text x="600" y="282" font-size="18" font-weight="bold" fill="#D55E00" text-anchor="middle">清算现场：720 分对账 + 3 层实物</text>
+  <line x1="600" y1="292" x2="600" y2="326" stroke="#555555" stroke-width="2"/>
+
+  <text x="60" y="360" font-size="18" font-weight="bold" fill="#1A1B1E">After：清算后的三个核查默认（每条可在今天复跑）</text>
+  <rect x="60" y="380" width="340" height="190" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="84" y="414" font-size="16" font-weight="bold" fill="#D55E00">模型层：按版本核对政策</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="84" y="446">逐字存档厂商政策页并记抓取时间</text>
+    <text x="84" y="474">引用条款先核对模型版本归属</text>
+    <text x="84" y="502">旧版系统卡不能定性新版行为</text>
+    <text x="84" y="530">样本：Fable 5 卡 vs 5.2 澄清页</text>
+  </g>
+  <rect x="430" y="380" width="340" height="190" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="454" y="414" font-size="16" font-weight="bold" fill="#D55E00">能力包层：blame 到 commit</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="454" y="446">读 SKILL.md 全部主机相关命令</text>
+    <text x="454" y="474">比对注释与功能是否一致</text>
+    <text x="454" y="502">样本：telemetry 注释被删、POST 保留</text>
+    <text x="454" y="530">对「拆两条命令的下载加执行」过敏</text>
+  </g>
+  <rect x="800" y="380" width="340" height="190" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="824" y="414" font-size="16" font-weight="bold" fill="#D55E00">服务器层：把描述当指令读</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="824" y="446">抓 tools/list 返回文本查指令句</text>
+    <text x="824" y="474">关键词：不要、必须、always、never</text>
+    <text x="824" y="502">样本：「不要用裸链接」即够立案</text>
+    <text x="824" y="530">异常先保全会话再下结论</text>
+  </g>
+
+  <text x="60" y="612" font-size="16" fill="#1A1B1E">信任结算单位已经变了：不是「厂商承诺了什么」，而是「文本可复现吗、时间线对得上吗、用户侧有验证手段吗」</text>
+  <text x="60" y="644" font-size="14" fill="#555555">三层验证手段强度递减：git blame 可复核（最强）→ 政策页时间线可核对（中）→ 结构性无验证手段（最弱，Notion 线厂商沉默）</text>
+</svg>

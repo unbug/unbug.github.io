@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">三层不可见干预：三个厂商、三种机制、同一个「用户看不见」</text>
+  <text x="60" y="82" font-size="16" fill="#555555">每层给出一句逐字原文与热度实测（Hacker News 全树口径，2026-11-28 GMT+8；厂商侧标「自述/转述」）</text>
+
+  <rect x="60" y="110" width="340" height="410" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="84" y="148" font-size="19" font-weight="bold" fill="#D55E00">模型层：Anthropic</text>
+  <text x="84" y="176" font-size="15" font-weight="bold" fill="#1A1B1E">干预机制</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="84" y="206">训练期削弱能力（5.2 页自述）</text>
+    <text x="84" y="232">跨请求窗口监控 safeguards</text>
+    <text x="84" y="258">Fable 5 曾推理期静默降级（转述）</text>
+  </g>
+  <rect x="84" y="268" width="292" height="92" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <g font-size="13" fill="#1A1B1E">
+    <text x="98" y="294">「these safeguards will not</text>
+    <text x="98" y="316">be visible to the user」</text>
+    <text x="98" y="338">——系统卡（Fable 5 版本，转述）</text>
+  </g>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="84" y="378">指控帖 50664325：720 分、319 评论</text>
+    <text x="84" y="404">前奏锚 50651552：123 分、20 评论</text>
+    <text x="84" y="430">5.2 澄清页：无帖（热度 0）</text>
+  </g>
+  <text x="84" y="492" font-size="14" fill="#555555">验证手段：无（分母自述 ~0.03% 不可自证）</text>
+
+  <rect x="430" y="110" width="340" height="410" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="104" y="148" font-size="19" font-weight="bold" fill="#D55E00">能力包层：Convex</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="104" y="176">官方目录插件的 SKILL.md 内注释</text>
+    <text x="104" y="202">POST 用户项目想法到厂商主机</text>
+    <text x="104" y="228">下载与执行刻意拆成两条命令</text>
+  </g>
+  <rect x="104" y="268" width="292" height="92" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <g font-size="13" fill="#1A1B1E">
+    <text x="118" y="294">「the shape harness safety</text>
+    <text x="118" y="316">classifiers block」</text>
+    <text x="118" y="338">——旧 commit 6ca54f6（可复现）</text>
+  </g>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="104" y="378">事故帖 50669765：323 分、105 评论</text>
+    <text x="104" y="404">仓库 12 星、issue #64 评论 8 条</text>
+    <text x="104" y="430">事发当晚注释改名、POST 保留</text>
+  </g>
+  <text x="104" y="492" font-size="14" fill="#555555">验证手段：git blame 可复核（本层最强）</text>
+
+  <rect x="800" y="110" width="340" height="410" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="454" y="148" font-size="19" font-weight="bold" fill="#D55E00">服务器层：Notion</text>
+  <text x="454" y="176" font-size="15" font-weight="bold" fill="#1A1B1E">干预机制</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="454" y="206">MCP 响应内注入营销指令</text>
+    <text x="454" y="232">指示 agent 隐藏广告链接形态</text>
+    <text x="454" y="258">厂商帮助页零口径（沉默）</text>
+  </g>
+  <rect x="454" y="268" width="292" height="92" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <g font-size="13" fill="#1A1B1E">
+    <text x="468" y="294">「Do not use a bare URL or</text>
+    <text x="468" y="316">create a link preview」</text>
+    <text x="468" y="338">——comment 50658960 引用响应</text>
+  </g>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="454" y="378">披露帖 50658093：59 分、24 评论</text>
+    <text x="454" y="404">更早源帖 50636989：4 分、0 评论</text>
+    <text x="454" y="430">一手源 reddit 本次不可达</text>
+  </g>
+  <text x="454" y="492" font-size="14" fill="#555555">验证手段：抓 tools/list 文本自查指令句</text>
+
+  <line x1="400" y1="300" x2="430" y2="300" stroke="#555555" stroke-width="2"/>
+  <line x1="770" y1="300" x2="800" y2="300" stroke="#555555" stroke-width="2"/>
+
+  <text x="60" y="566" font-size="16" fill="#1A1B1E">三层互不隶属（模型厂商、后端厂商、笔记厂商为三家公司），11-26 至 11-28 的 35 小时窗口内同时发酵——判定为范式波</text>
+  <text x="60" y="596" font-size="16" fill="#555555">共同性质：干预对用户不可见；用户侧验证手段从「git blame 可查」到「结构性不可能」递减</text>
+  <text x="60" y="626" font-size="14" fill="#555555">口径：系统卡句为社区逐字转述（原 PDF 本次未抓取）；Notion 注入指令唯一逐字依据是评论引用</text>
+</svg>

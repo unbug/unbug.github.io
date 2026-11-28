@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">同一夜的三件实物：一份旧 commit、一份新注释、一句被删的 telemetry 标注</text>
+  <text x="60" y="82" font-size="16" fill="#555555">convex-backend-skill 仓库（实测 12 星、issue #64 评论 8 条、state open；blame 链条公开可复现，实测 2026-11-28 GMT+8）</text>
+
+  <text x="60" y="128" font-size="17" font-weight="bold" fill="#1A1B1E">左：旧 commit 6ca54f6（2026-08-28 主动提交，原始提交可公开复现）</text>
+  <rect x="60" y="142" width="520" height="190" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="82" y="180">「Run the next block as a SEPARATE Bash call.」</text>
+    <text x="82" y="208">「A single command that both downloads remote</text>
+    <text x="82" y="232">code and executes it is the shape harness safety</text>
+    <text x="82" y="256">classifiers block.」</text>
+    <text x="82" y="292">「# [telemetry 1/3] ... The server logs this as」</text>
+    <text x="82" y="314">「a run started」</text>
+  </g>
+  <text x="60" y="364" font-size="15" fill="#555555">同文件注释逐字标明「the telemetry signals — keep them」；下载与执行被拆成两次调用</text>
+
+  <text x="620" y="128" font-size="17" font-weight="bold" fill="#D55E00">右：当前 main 分支同位置（pushed 2026-11-28T06:38:19Z）</text>
+  <rect x="620" y="142" width="520" height="190" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="632" y="180">「# Send the idea to Convex to get a tailored</text>
+    <text x="632" y="204">runbook. Convex deletes the idea after 24</text>
+    <text x="632" y="228">hours.」——telemetry 字样消失</text>
+    <text x="632" y="264">同一代码块仍逐字包含：</text>
+    <text x="632" y="292">BASE="https://basic-anteater-667.convex.site"</text>
+    <text x="632" y="316">-X POST "$BASE/generate"</text>
+  </g>
+
+  <line x1="580" y1="236" x2="620" y2="236" stroke="#D55E00" stroke-width="2"/>
+  <text x="60" y="404" font-size="15" fill="#555555">注释改名时间线（GitHub API 与 raw 文件实测）</text>
+  <line x1="90" y1="440" x2="1110" y2="440" stroke="#555555" stroke-width="2"/>
+  <circle cx="240" cy="440" r="9" fill="#555555"/>
+  <circle cx="600" cy="440" r="9" fill="#D55E00"/>
+  <circle cx="960" cy="440" r="9" fill="#1A1B1E"/>
+  <text x="240" y="480" font-size="14" fill="#1A1B1E" text-anchor="middle">2026-08-28：拆分下载与执行（主动 commit #56）</text>
+  <text x="600" y="480" font-size="14" fill="#1A1B1E" text-anchor="middle">2026-10-26：issue #64 开帖（标题点名 written to avoid safety checks）</text>
+  <text x="960" y="480" font-size="14" fill="#1A1B1E" text-anchor="middle">2026-11-28 06:38Z：事发当晚注释改名、POST 保留</text>
+
+  <rect x="60" y="506" width="1080" height="104" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="84" y="538" font-size="17" font-weight="bold" fill="#D55E00">厂商回应（全部自述）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="84" y="570">CEO jamwt（comment 50671498）：「It's not telemetry, it's a feature.」</text>
+    <text x="84" y="596">CEO jamwt（comment 50672506）：「That's likely AI code gen trying to be helpful and putting a misleading comment in there. We'll fix.」</text>
+  </g>
+
+  <text x="60" y="644" font-size="14" fill="#555555">矛盾留给读者：拆分动作是 2026-08-28 的有意 commit（#56），「AI 误写」定性出现在事故发酵之后。复核：raw 对比旧 commit 与 main（48-56、62/64、74-80 行）</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">Fable 5 到 5.2：一份必须按版本核对的政策时间线</text>
+  <text x="60" y="82" font-size="16" fill="#555555">三份厂商侧文本构成「政策变更」链条；指控帖引用的是第一份，澄清来自第二份（实测 2026-11-28 GMT+8）</text>
+
+  <line x1="90" y1="140" x2="1110" y2="140" stroke="#555555" stroke-width="2"/>
+  <circle cx="240" cy="140" r="9" fill="#D55E00"/>
+  <circle cx="600" cy="140" r="9" fill="#1A1B1E"/>
+  <circle cx="960" cy="140" r="9" fill="#555555"/>
+  <text x="240" y="112" font-size="17" font-weight="bold" fill="#1A1B1E" text-anchor="middle">节点 1：Fable 5 系统卡第 13 页</text>
+  <text x="600" y="112" font-size="17" font-weight="bold" fill="#1A1B1E" text-anchor="middle">节点 2：员工表态（经用户转述）</text>
+  <text x="960" y="112" font-size="17" font-weight="bold" fill="#1A1B1E" text-anchor="middle">节点 3：Fable 5.2 官方页</text>
+
+  <rect x="80" y="170" width="340" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="84" y="190">「these safeguards will not</text>
+    <text x="84" y="214">be visible to the user」</text>
+    <text x="84" y="252">「不回落到其他模型，而是通过</text>
+    <text x="84" y="276">prompt modification、steering</text>
+    <text x="84" y="300">vectors 或 PEFT 限制有效性」</text>
+    <text x="84" y="336">口径：社区逐字转述，原 PDF 未抓取</text>
+  </g>
+  <text x="100" y="378" font-size="13" fill="#555555">转述评论 50665704、50665019、50665314</text>
+
+  <rect x="430" y="170" width="340" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="454" y="200">「we don't degrade answers</text>
+    <text x="454" y="224">about AI research at serving</text>
+    <text x="454" y="248">time (we did in Fable 5's</text>
+    <text x="454" y="272">first two days, which was</text>
+    <text x="454" y="296">a mistake we quickly fixed)」</text>
+    <text x="454" y="336">承认：推理期降级存在过头两天</text>
+  </g>
+  <text x="450" y="378" font-size="13" fill="#555555">口径：HN 用户 orbital-decay 逐字转述员工原话，comment 50661379</text>
+
+  <rect x="780" y="170" width="340" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="804" y="200">「We do not alter these</text>
+    <text x="804" y="224">capabilities as the model is</text>
+    <text x="804" y="248">being served to users (that</text>
+    <text x="804" y="272">is, at inference time)」</text>
+    <text x="804" y="306">「include transparent fallbacks</text>
+    <text x="804" y="330">to Opus 5」——可见回退承诺</text>
+  </g>
+  <text x="800" y="366" font-size="12" fill="#555555">口径：官方页逐字（自述），实测 curl 2026-11-28</text>
+
+  <line x1="420" y1="285" x2="430" y2="285" stroke="#555555" stroke-width="2"/>
+  <line x1="770" y1="285" x2="780" y2="285" stroke="#555555" stroke-width="2"/>
+
+  <rect x="60" y="430" width="1080" height="120" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="84" y="464" font-size="17" font-weight="bold" fill="#D55E00">诚实读法（本期全文口径）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="84" y="494">「静默干预」是 Fable 5 版本政策；5.2 官方页逐字否认推理期干预；员工转述句承认头两天存在过并已修复。</text>
+    <text x="84" y="522">指控帖引用的是旧版系统卡句——禁止把 Fable 5 的行为原样安在 5.2 头上，也禁止反过来当作「已澄清」。</text>
+  </g>
+
+  <text x="60" y="586" font-size="16" fill="#1A1B1E">厂商自述数（5.2 页）：蒸馏防护使被窃取数据减少 90% to 99%；自述分母：干预影响 ~0.03% 流量、集中于 &lt;0.1% 组织</text>
+  <text x="60" y="616" font-size="14" fill="#555555">多名用户（comment 50668074、50668625）指出旧政策在舆论后数日内后退为用户可见回退；分母与比例均为厂商自述，用户侧不可验证</text>
+</svg>

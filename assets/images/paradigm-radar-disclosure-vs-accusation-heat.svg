@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">热度形态：披露 59 分，指控 720 分——注意力按情绪结算，不按证据结算</text>
+  <text x="60" y="82" font-size="16" fill="#555555">Hacker News 全树口径，交稿前复测值（2026-11-28 GMT+8）；条形长度正比于分数，右侧标注分数与全树评论数</text>
+
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="150">指控帖 50664325（模型层主锚）</text>
+    <text x="60" y="196">Convex 事故帖 50669765（能力包层）</text>
+    <text x="60" y="242">Bernstein 论文帖 50667989（学术实物）</text>
+    <text x="60" y="288">房东 AI 事故帖 50673521（背景）</text>
+    <text x="60" y="334">前奏锚 50651552（指控更早一发）</text>
+    <text x="60" y="380">Notion 披露帖 50658093（服务器层）</text>
+    <text x="60" y="426">同题第二发 50671168</text>
+    <text x="60" y="472">反方实验帖 50670926（NOT sabotaging）</text>
+  </g>
+  <rect x="470" y="135" width="576" height="22" fill="#D55E00"/>
+  <rect x="470" y="181" width="258" height="22" fill="#D55E00"/>
+  <rect x="470" y="227" width="188" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="470" y="273" width="147" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="470" y="319" width="98" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="470" y="365" width="47" height="22" fill="#555555"/>
+  <rect x="470" y="411" width="8" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="470" y="457" width="6" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1056" y="152">720 分 / 319 评</text>
+    <text x="738" y="198">323 分 / 105 评</text>
+    <text x="668" y="244">235 分 / 83 评</text>
+    <text x="627" y="290">184 分 / 133 评</text>
+    <text x="578" y="336">123 分 / 20 评</text>
+    <text x="527" y="382">59 分 / 24 评</text>
+    <text x="488" y="428">5 分 / 1 评</text>
+    <text x="488" y="472">2 分 / 1 评</text>
+  </g>
+
+  <line x1="60" y1="512" x2="1140" y2="512" stroke="#D9D9D9" stroke-width="2"/>
+
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="552">证据强度最高的两条（59 分与 2 分）都有逐字可核实物；分数最高的主锚（720 分）原始证据是「怀疑」级。</text>
+    <text x="60" y="582">Convex 事故帖午间 271 分、晚间涨到 323 分，仍在涨；主锚票数在 720 与 721 之间抖动，正文取 720。</text>
+  </g>
+  <text x="60" y="630" font-size="14" fill="#555555">口径：深橙为两条事故/指控主线，深灰为有逐字原文的机制披露线，浅灰为其余对照行；评论数为全树递归计数，交稿前用 items API 逐行重拉</text>
+</svg>
