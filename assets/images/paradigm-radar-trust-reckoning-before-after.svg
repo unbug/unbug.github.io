@@ -11,7 +11,7 @@
   </g>
   <rect x="60" y="240" width="1080" height="10" fill="#D9D9D9"/>
   <line x1="600" y1="250" x2="600" y2="288" stroke="#555555" stroke-width="2"/>
-  <text x="600" y="282" font-size="18" font-weight="bold" fill="#D55E00" text-anchor="middle">清算现场：720 分对账 + 3 层实物</text>
+  <text x="600" y="282" font-size="18" font-weight="bold" fill="#D55E00" text-anchor="middle">清算现场：723 分对账 + 3 层实物</text>
   <line x1="600" y1="292" x2="600" y2="326" stroke="#555555" stroke-width="2"/>
 
   <text x="60" y="360" font-size="18" font-weight="bold" fill="#1A1B1E">After：清算后的三个核查默认（每条可在今天复跑）</text>
