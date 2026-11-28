@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="26" font-weight="bold" fill="#1A1B1E">跟进波账本：三种角色各交一份实物</text>
+  <text x="60" y="80" font-size="16" fill="#555555">企业自述账、开发者长尾、监管转述与教程消化（实测 2026-11-28）</text>
+
+  <rect x="60" y="108" width="1080" height="128" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="140" font-size="17" font-weight="bold" fill="#1A1B1E">企业出货账（Uber 工程博客，全部自述）</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="168">内部技能市场：2025-10 的 1 个技能 → 一年后 5,000+ 个</text>
+    <text x="80" y="192">agent 月调用技能超过 100 万次</text>
+    <text x="80" y="216">「Skills are one of the building blocks of Uber's software factory」逐字 · HN 帖仅 2 分</text>
+  </g>
+
+  <rect x="60" y="256" width="1080" height="176" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="288" font-size="17" font-weight="bold" fill="#1A1B1E">开发者长尾：在窗新建且超过 50 星的技能仓 53 个</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="314">GitHub Search API：skill created:2026-11-20..2026-11-28 stars:>50 · total_count = 53</text>
+  </g>
+  <line x1="80" y1="416" x2="1120" y2="416" stroke="#D9D9D9" stroke-width="1.5"/>
+  <rect x="100"  y="352" width="150" height="64" fill="#D55E00"/>
+  <rect x="330"  y="354" width="150" height="62" fill="#D55E00"/>
+  <rect x="560"  y="358" width="150" height="58" fill="#555555"/>
+  <rect x="790"  y="358" width="150" height="58" fill="#555555"/>
+  <rect x="1010" y="404" width="90"  height="12" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E" text-anchor="middle">
+    <text x="175" y="344">1,104</text>
+    <text x="405" y="346">1,073</text>
+    <text x="635" y="350">1,013</text>
+    <text x="865" y="350">1,000</text>
+    <text x="1055" y="396">169</text>
+  </g>
+  <g font-size="13" fill="#555555" text-anchor="middle">
+    <text x="175" y="438">sprite-stacking 11-20</text>
+    <text x="405" y="438">100x-engineer 11-23</text>
+    <text x="635" y="438">skill-distill 11-21</text>
+    <text x="865" y="438">papercraft 11-21</text>
+    <text x="1040" y="438" text-anchor="middle">nestjs 官方仓 11-20</text>
+  </g>
+
+  <rect x="60" y="462" width="528" height="122" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <text x="80" y="494" font-size="17" font-weight="bold" fill="#1A1B1E">监管动作（第三方转述口径）</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="522">据该报道：Google Workspace 将强制</text>
+    <text x="80" y="546">AI agent 走自家 MCP 服务器接入</text>
+    <text x="80" y="570">帖 50653477：420 分 · 全树 333 评论</text>
+  </g>
+
+  <rect x="612" y="462" width="528" height="122" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <text x="632" y="494" font-size="17" font-weight="bold" fill="#1A1B1E">教程消化（互不隶属两公司）</text>
+  <g font-size="14" fill="#555555">
+    <text x="632" y="522">cleancommit.io 与 emergent.sh 同写</text>
+    <text x="632" y="546">技能团队共享题材 · 11-27 双帖</text>
+    <text x="632" y="570">9 分与 2 分 · 分发机制进入教程层</text>
+  </g>
+
+  <text x="60" y="614" font-size="14" fill="#1A1B1E">四个千星技能仓出自四个不同作者、挤在 4 天内建成；跨客户端兼容清单已成新建仓默认措辞</text>
+  <text x="60" y="644" font-size="13" fill="#555555">来源：GitHub Search/API 与 Uber 工程博客（自述）；HN Algolia items API 全树口径；实测 2026-11-28（GMT+8）</text>
+</svg>

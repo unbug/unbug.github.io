@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="26" font-weight="bold" fill="#1A1B1E">Convex 事故：官方目录内的信任结构</text>
+  <text x="60" y="80" font-size="16" fill="#555555">非恶意、功能即外传——不是投毒案；issue #64 与 HN 帖逐字（实测 2026-11-28）</text>
+
+  <rect x="60" y="108" width="528" height="238" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="80" y="140" font-size="17" font-weight="bold" fill="#D55E00">报告方三点（comment 50670595 逐字）</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="170">1. 从未钉版本的主机下载脚本并执行</text>
+    <text x="80" y="196">「download an unpinned shell script」</text>
+    <text x="80" y="222">2. 下载与执行拆成两条命令</text>
+    <text x="80" y="248">「harness safety classifiers would block」</text>
+    <text x="80" y="274">刻意规避安全分类器</text>
+    <text x="80" y="300">3. 插件列在 Anthropic 官方目录中</text>
+    <text x="80" y="326">「The plugin is listed in Anthropic's…」</text>
+  </g>
+
+  <rect x="612" y="108" width="528" height="238" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="632" y="140" font-size="17" font-weight="bold" fill="#1A1B1E">厂商方三点（CEO jamwt 逐字）</text>
+  <g font-size="14" fill="#555555">
+    <text x="632" y="170">1. 功能即外传（comment 50671498）</text>
+    <text x="632" y="196">「It's not telemetry, it's a feature.」</text>
+    <text x="632" y="222">按 prompt 生成后端代码本就要送出</text>
+    <text x="632" y="248">2. 误导性注释定性（comment 50672506）</text>
+    <text x="632" y="274">「That's likely AI code gen… We'll fix.」</text>
+    <text x="632" y="300">3. 反方中的反方（comment 50670806）</text>
+    <text x="632" y="326">「it's the entire point of the thing」</text>
+  </g>
+
+  <rect x="60" y="370" width="1080" height="118" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <text x="80" y="402" font-size="17" font-weight="bold" fill="#1A1B1E">对目录制度与技能格式本身的质疑</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="430">tomrod（50671459）：「a bad, trust-breaking pattern to put default opt-in telemetry」</text>
+    <text x="80" y="456">jaynate（50673121）：「Prompt injection is way more common…」· Aurornis（50673764）：换自托管开放权重模型也拦不住，POST 不回模型侧</text>
+    <text x="80" y="482">andai（50670305）普遍化辩护：「Everything you type into them goes to a remote server.」</text>
+  </g>
+
+  <text x="60" y="534" font-size="18" font-weight="bold" fill="#1A1B1E">信任半径搬家：9 星仓库 vs 271 分帖</text>
+  <rect x="60" y="552" width="12" height="24" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="60" y="588" width="386" height="24" fill="#D55E00"/>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="90" y="570">事故仓 convex-backend-skill：9 星（created 2026-05-16）</text>
+    <text x="462" y="606">事故帖 50669765：271 分 · 全树 88 评论 · 发布约 20 小时仍在涨</text>
+  </g>
+  <text x="60" y="644" font-size="13" fill="#555555">来源：GitHub issue #64 与仓库 API、HN Algolia items API 全树口径；实测 2026-11-28（GMT+8）</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="26" font-weight="bold" fill="#1A1B1E">热度落差：叙事主导权在出事面</text>
+  <text x="60" y="80" font-size="16" fill="#555555">窗口 11-14 至 11-28 波成员热度对照（HN 全树口径，实测 2026-11-28）</text>
+
+  <line x1="240" y1="110" x2="240" y2="540" stroke="#D9D9D9" stroke-width="1.5"/>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="228" y="152" text-anchor="end">Google 监管报道帖</text>
+    <text x="228" y="216" text-anchor="end">Convex 事故帖</text>
+    <text x="228" y="280" text-anchor="end">教程帖（emergent.sh）</text>
+    <text x="228" y="344" text-anchor="end">官方公告首发帖</text>
+    <text x="228" y="408" text-anchor="end">官方公告二发帖</text>
+    <text x="228" y="472" text-anchor="end">Uber 企业账帖</text>
+    <text x="228" y="524" text-anchor="end">教程帖（cleancommit.io）</text>
+  </g>
+  <rect x="240" y="134" width="780" height="26" fill="#D55E00"/>
+  <rect x="240" y="198" width="504" height="26" fill="#D55E00"/>
+  <rect x="240" y="262" width="30"  height="26" fill="#555555"/>
+  <rect x="240" y="326" width="20"  height="26" fill="#555555"/>
+  <rect x="240" y="390" width="20"  height="26" fill="#555555"/>
+  <rect x="240" y="454" width="12"  height="26" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="240" y="506" width="12"  height="26" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1032" y="152">420 分 · 333 评论</text>
+    <text x="756" y="216">271 分 · 88 评论</text>
+    <text x="282" y="280">9 分</text>
+    <text x="272" y="344">5 分</text>
+    <text x="272" y="408">5 分</text>
+    <text x="264" y="472">2 分</text>
+    <text x="264" y="524">2 分</text>
+  </g>
+
+  <text x="60" y="576" font-size="15" fill="#1A1B1E">厂商公告双帖各 5 分、企业账 2 分；事故帖 271 分、监管帖 420 分——全波八成以上注意力在出事面</text>
+  <text x="60" y="604" font-size="14" fill="#555555">Convex 帖发布约 20 小时仍在涨（两小时复测 267 到 271）；Convex 事故为官方目录内善意功能的默认外传，不是投毒案</text>
+  <text x="60" y="632" font-size="13" fill="#555555">Google 条目为第三方转述（据该报道，非 Google 官方公告）；来源：HN Algolia items API，实测 2026-11-28（GMT+8）</text>
+</svg>

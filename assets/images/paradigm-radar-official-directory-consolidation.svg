@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="26" font-weight="bold" fill="#1A1B1E">目录收编：一个通道开门，一个通道退役</text>
+  <text x="60" y="80" font-size="16" fill="#555555">claude-plugins-official README 与仓库动态（README raw / GitHub API 实测 2026-11-28）</text>
+
+  <rect x="60" y="110" width="520" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="142" font-size="17" font-weight="bold" fill="#1A1B1E">开门：官方目录收编</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="170">「All plugins are now submitted at</text>
+    <text x="80" y="192">claude.ai/directory/manage」逐字</text>
+    <text x="80" y="216">收编后跨 Claude 产品统一供货</text>
+    <text x="80" y="240">安装：/plugin install 名称@目录</text>
+  </g>
+
+  <rect x="620" y="110" width="520" height="150" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  <text x="640" y="142" font-size="17" font-weight="bold" fill="#1A1B1E">退役：自治市场清单</text>
+  <g font-size="14" fill="#555555">
+    <text x="640" y="170">「.claude-plugin/marketplace.json</text>
+    <text x="640" y="192">is being phased out for third-party</text>
+    <text x="640" y="216">plugins」逐字 · 将缩至官方自用</text>
+    <text x="640" y="240">去中心化上架通道正在关闭</text>
+  </g>
+
+  <rect x="60" y="290" width="1080" height="120" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="80" y="322" font-size="17" font-weight="bold" fill="#D55E00">目录自带的免责条款（README 逐字）</text>
+  <g font-size="14" fill="#555555">
+    <text x="80" y="350">「Anthropic does not control what MCP servers, files, or other software are included in plugins</text>
+    <text x="80" y="372">and cannot verify that they will work as intended or that they won't change.」</text>
+    <text x="80" y="396">收编了通道，没有同时收编审核责任——信任缺口写进官方原文</text>
+  </g>
+
+  <text x="60" y="454" font-size="18" font-weight="bold" fill="#1A1B1E">仓库侧信号（实测 2026-11-28）</text>
+  <g font-size="14">
+    <rect x="60"  y="474" width="255" height="84" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+    <rect x="335" y="474" width="255" height="84" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+    <rect x="610" y="474" width="255" height="84" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+    <rect x="885" y="474" width="255" height="84" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.5"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="76" y="500">claude-plugins-official</text>
+    <text x="351" y="500">anthropics/skills</text>
+    <text x="626" y="500">agentskills 规范仓</text>
+    <text x="901" y="500">事故仓 convex-backend-skill</text>
+  </g>
+  <g font-size="13" fill="#555555">
+    <text x="76" y="526">48,493 星</text>
+    <text x="76" y="546">最后 push 2026-11-27 19:14Z</text>
+    <text x="351" y="526">201,615 星</text>
+    <text x="351" y="546">官方技能母仓</text>
+    <text x="626" y="526">27,702 星</text>
+    <text x="626" y="546">09-16 实测 25,385 · 涨 2,317</text>
+    <text x="901" y="526">仅 9 星</text>
+    <text x="901" y="546">事故当晚目录仓库仍在动</text>
+  </g>
+
+  <text x="60" y="606" font-size="14" fill="#1A1B1E">9 星事故仓卷走 271 分注意力：目录把信任半径从厂商星标搬到目录背书本身</text>
+  <text x="60" y="636" font-size="13" fill="#555555">来源：GitHub API 星标与 push 时间戳、raw README 逐字；HN Algolia items API 全树口径；实测 2026-11-28（GMT+8）</text>
+</svg>
