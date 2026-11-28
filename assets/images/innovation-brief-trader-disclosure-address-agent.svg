@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">商店要挂你家住址，商用地址成了小生意</text>
+  <text x="60" y="96" font-size="19" fill="#555555">热度为 2026-11-28 实测口径；专利检索面连死第三天，本期零公开号</text>
+
+  <text x="60" y="150" font-size="22" font-weight="bold" fill="#1A1B1E">上：规则与取证口径</text>
+  <text x="60" y="192" font-size="18" fill="#555555">DSA 第 30 / 31 条要求公示 trader 地址与电话，覆盖 EU 27 国（Apple 官方页逐字可核）</text>
+  <text x="60" y="228" font-size="18" fill="#555555">Google Play 帮助页 4 条路径均超时：solo 公示与 2027 下架均为社区口径，待核</text>
+
+  <text x="60" y="286" font-size="22" font-weight="bold" fill="#1A1B1E">中：事件热度（Hacker News 分值 / 全树评论）</text>
+  <text x="60" y="330" font-size="18" fill="#555555">50662322 Google 公示开发者住址与电话</text>
+  <rect x="470" y="312" width="520" height="26" rx="4" fill="#D55E00"/>
+  <text x="1002" y="332" font-size="20" font-weight="bold" fill="#D55E00">179 分 / 99 评论</text>
+
+  <text x="60" y="390" font-size="22" font-weight="bold" fill="#1A1B1E">下：价格锚（均标待核）</text>
+  <text x="60" y="434" font-size="18" fill="#555555">开发者自述实付（LLC + 邮件转发 + 第二条号码）</text>
+  <rect x="470" y="416" width="270" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="752" y="436" font-size="20" font-weight="bold" fill="#555555">$10/月（自述）</text>
+  <text x="60" y="480" font-size="18" fill="#555555">评论转述市价（虚拟办公）</text>
+  <rect x="470" y="462" width="410" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="892" y="484" font-size="20" font-weight="bold" fill="#555555">$20/月（评论转述）</text>
+
+  <line x1="60" y1="520" x2="1140" y2="520" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="560" font-size="21" font-weight="bold" fill="#1A1B1E">专利面诚实缺口：GP 超时、Espacenet 403、USPTO 404、PATENTSCOPE 403（实测 2026-11-28）</text>
+  <text x="60" y="596" font-size="19" fill="#555555">结论：商用地址加电话代理（可送达、可追责，仅不暴露住址）起步远低于 2 万元，1 人 2-4 周可上线</text>
+</svg>
