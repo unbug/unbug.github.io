@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#1A1B1E"/>
+
+  <text x="60" y="56" font-size="28" font-weight="bold" fill="#1A1B1E">AI 代码审查器：effort 档位开多高最划算</text>
+  <text x="60" y="86" font-size="16" fill="#555555">arXiv:2611.33639 · trustmybot · Claude 5.5 三档 effort · OSF 预注册 osf.io/r8q2m</text>
+  <text x="60" y="110" font-size="16" fill="#555555">90 条 agent 写的 Django 补丁（SWE-bench Verified）：55 错、35 对</text>
+  <rect x="60" y="128" width="1080" height="1" fill="#D9D9D9"/>
+
+  <text x="60" y="162" font-size="20" font-weight="bold" fill="#1A1B1E">误判率 false success：低 / 中 / 高档（错补丁被误接，越低越好）</text>
+
+  <text x="60" y="200" font-size="17" font-weight="bold" fill="#1A1B1E">Opus（预注册）</text>
+  <rect x="250" y="184" width="243" height="22" fill="#D9D9D9"/>
+  <rect x="513" y="184" width="270" height="22" fill="#D9D9D9"/>
+  <rect x="803" y="184" width="284" height="22" fill="#D55E00"/>
+  <text x="500" y="201" font-size="15" fill="#555555">.45</text>
+  <text x="793" y="201" font-size="15" fill="#555555">.67</text>
+
+  <text x="60" y="244" font-size="17" font-weight="bold" fill="#1A1B1E">Sonnet（探索性）</text>
+  <rect x="250" y="228" width="265" height="22" fill="#D9D9D9"/>
+  <rect x="535" y="228" width="294" height="22" fill="#D9D9D9"/>
+  <rect x="849" y="228" width="238" height="22" fill="#D55E00"/>
+  <text x="522" y="245" font-size="15" fill="#555555">.49</text>
+  <text x="839" y="245" font-size="15" fill="#555555">.65</text>
+
+  <text x="60" y="288" font-size="17" font-weight="bold" fill="#1A1B1E">Haiku（探索性）</text>
+  <rect x="250" y="212" width="276" height="22" fill="#D9D9D9"/>
+  <rect x="546" y="212" width="288" height="22" fill="#D9D9D9"/>
+  <rect x="854" y="212" width="233" height="22" fill="#D55E00"/>
+  <text x="533" y="229" font-size="15" fill="#555555">.51</text>
+  <text x="844" y="229" font-size="15" fill="#555555">.78</text>
+
+  <text x="250" y="262" font-size="14" fill="#555555">每段一条 = 一个模型的低 / 中 / 高档；三对误判率数字照论文原文（口径见标题）（Opus .45 对 .67、Sonnet .49 对 .65、Haiku .51 对 .78）</text>
+  <rect x="60" y="282" width="1080" height="1" fill="#D9D9D9"/>
+
+  <text x="60" y="316" font-size="20" font-weight="bold" fill="#1A1B1E">中档比高档省多少：只有 Opus 证明了非劣</text>
+
+  <text x="60" y="356" font-size="17" font-weight="bold" fill="#1A1B1E">Opus</text>
+  <rect x="250" y="338" width="360" height="24" fill="#D55E00"/>
+  <rect x="614" y="338" width="180" height="24" fill="#D9D9D9"/>
+  <text x="626" y="356" font-size="15" font-weight="bold" fill="#1A1B1E">预注册目标 30%，实省 20%，非劣成立</text>
+
+  <text x="60" y="400" font-size="17" font-weight="bold" fill="#1A1B1E">Sonnet</text>
+  <rect x="250" y="382" width="702" height="24" fill="#D9D9D9"/>
+  <text x="964" y="400" font-size="15" fill="#555555">省 39%，未证明非劣</text>
+
+  <text x="60" y="444" font-size="17" font-weight="bold" fill="#1A1B1E">Haiku</text>
+  <rect x="250" y="426" width="918" height="24" fill="#D9D9D9"/>
+  <text x="640" y="444" font-size="15" fill="#555555">省 51%，未证明非劣</text>
+
+  <rect x="60" y="470" width="1080" height="1" fill="#D9D9D9"/>
+
+  <text x="60" y="506" font-size="20" font-weight="bold" fill="#D55E00">没有哪一档是强闸门</text>
+  <text x="60" y="540" font-size="17" fill="#1A1B1E">每档至少放过 45% 的错误补丁；55 个错误补丁里最多误接 3 个（中档独漏 2、高档独漏 1，差 .018，95% CI [-.065, .108]）</text>
+  <text x="60" y="568" font-size="17" fill="#1A1B1E">Haiku 高档每份审查约为 Opus 中档成本的 8%；公开基线 SWE-ABS 对其前 30 名 agent 的通过补丁只拒掉 19.78%</text>
+  <text x="60" y="606" font-size="14" fill="#555555">限制：标签非真值、只测功能性失败、Django 单栈、议题均在 2024 年前 · 数据与代码开源（MIT + CC-BY）</text>
+</svg>
