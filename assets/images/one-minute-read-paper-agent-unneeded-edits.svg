@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+
+  <text x="60" y="58" font-size="32" font-weight="bold" fill="#1A1B1E">编码智能体补丁里，11% 的代码单元不必要</text>
+  <text x="60" y="92" font-size="19" fill="#555555">arXiv:2611.34875 · Microsoft · 7,660 条 Copilot CLI 轨迹 · 18 个模型 · 两基准 6,728 + 932</text>
+
+  <!-- Panel 1: composition of extra edits -->
+  <text x="60" y="146" font-size="23" font-weight="bold" fill="#1A1B1E">多余编辑都写了什么</text>
+  <text x="60" y="180" font-size="18" font-weight="bold" fill="#1A1B1E">SWE-bench Verified</text>
+  <rect x="60" y="196" width="305" height="36" fill="#D55E00"/>
+  <rect x="365" y="196" width="65" height="36" fill="#555555"/>
+  <text x="212" y="221" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">61%</text>
+  <text x="397" y="221" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">13%</text>
+  <text x="60" y="258" font-size="17" fill="#555555">测试 61%、文档 13%：多余编辑多为补测试</text>
+  <text x="60" y="300" font-size="18" font-weight="bold" fill="#1A1B1E">DeepSWE</text>
+  <rect x="60" y="316" width="290" height="36" fill="#D55E00"/>
+  <text x="205" y="341" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">58%</text>
+  <text x="60" y="378" font-size="17" fill="#555555">代码占 58%：多余编辑集中在真改动</text>
+  <text x="60" y="422" font-size="17" fill="#555555">调试步骤只写了残差 154 个单元（共 3,987 个），</text>
+  <text x="60" y="450" font-size="17" fill="#555555">修复步骤写了 83%。</text>
+
+  <!-- Panel 2: unneeded share -->
+  <text x="640" y="146" font-size="23" font-weight="bold" fill="#1A1B1E">SWE-bench Verified：11% 不必要</text>
+  <rect x="640" y="176" width="110" height="40" fill="#D55E00"/>
+  <text x="760" y="203" font-size="19" font-weight="bold" fill="#1A1B1E">其中 89% 改变行为</text>
+  <text x="640" y="252" font-size="17" fill="#555555">「不必要」不等于「浪费」：它们大多真在改动程序，</text>
+  <text x="640" y="280" font-size="17" fill="#555555">只是任务并不需要。</text>
+  <text x="640" y="324" font-size="17" fill="#555555">不必要代码占比与通过率在 DeepSWE 上负相关：</text>
+  <text x="640" y="352" font-size="17" fill="#555555">Spearman -0.59（p = 0.01）。</text>
+  <text x="640" y="396" font-size="17" fill="#555555">18 个模型里 11 个留下的不必要代码比开发者还少；</text>
+  <text x="640" y="424" font-size="17" fill="#555555">测试文件外改动行数仍更多（中位比 1.09）。</text>
+
+  <!-- Panel 3: pruning vs self-audit -->
+  <text x="60" y="500" font-size="23" font-weight="bold" fill="#1A1B1E">两条清理路线都救不干净</text>
+  <text x="60" y="536" font-size="18" fill="#1A1B1E">DRA 剪枝：recall 67%、precision 46%，剪枝后 89% 补丁仍解题</text>
+  <text x="60" y="566" font-size="18" fill="#1A1B1E">自审 diff：recall 36%、precision 66%，更准但更弱</text>
+  <text x="60" y="602" font-size="17" fill="#555555">建议：benchmark 把 code necessity 与 resolve rate 并列报告；口径仅限 Copilot CLI 单一 harness，未附复现仓库。</text>
+</svg>
