@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Georgia, 'Noto Serif SC', 'Songti SC', 'Source Han Serif SC', SimSun, serif">
+  <rect x="0" y="0" width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#1A1B1E"/>
+
+  <text x="60" y="56" font-size="28" font-weight="bold" fill="#1A1B1E">文档抽取：最强系统也只能完美抽出 61 份</text>
+  <text x="60" y="86" font-size="16" fill="#555555">arXiv:2611.33791 · LlamaIndex（run-llama.ai）· ExtractBench Pro</text>
+  <text x="60" y="110" font-size="16" fill="#555555">100 份合成 PDF · 90 个生成器 · 2,622 页 · 144,141 个期望字段值 · 7 个领域</text>
+  <rect x="60" y="128" width="1080" height="1" fill="#D9D9D9"/>
+
+  <text x="60" y="162" font-size="20" font-weight="bold" fill="#1A1B1E">完美抽出的文档数（满分 100）与每页成本：被测 18 个系统 = 10 编码 agent + 8 抽取 API</text>
+
+  <text x="60" y="200" font-size="17" font-weight="bold" fill="#1A1B1E">Claude Code Opus 5.5</text>
+  <rect x="300" y="184" width="610" height="24" fill="#D55E00"/>
+  <text x="924" y="202" font-size="16" fill="#1A1B1E">61 份 · 41.2 ¢/页</text>
+
+  <text x="60" y="242" font-size="17" font-weight="bold" fill="#1A1B1E">Codex GPT-6 Astra</text>
+  <rect x="300" y="226" width="590" height="24" fill="#D9D9D9"/>
+  <text x="904" y="244" font-size="16" fill="#555555">59 份 · 每页价格为右下方的 2.5 倍以上</text>
+
+  <text x="60" y="284" font-size="17" font-weight="bold" fill="#1A1B1E">LlamaExtract Agentic Plus Max Effort</text>
+  <rect x="300" y="268" width="560" height="24" fill="#D9D9D9"/>
+  <text x="874" y="286" font-size="16" fill="#555555">56 份 · 36.6 ¢/页（自家低成本前沿档位）</text>
+
+  <text x="60" y="326" font-size="16" fill="#555555">定位准确度 Grounding F1（长单页）：编码 agent 最高 27.7%，专用抽取 API 至多 0.0%</text>
+  <rect x="60" y="344" width="1080" height="1" fill="#D9D9D9"/>
+
+  <text x="60" y="378" font-size="20" font-weight="bold" fill="#1A1B1E">系统叠加后的完美覆盖率：三家仍缺 16 份</text>
+
+  <text x="60" y="416" font-size="17" font-weight="bold" fill="#1A1B1E">1 家</text>
+  <rect x="160" y="400" width="549" height="24" fill="#D9D9D9"/>
+  <text x="721" y="418" font-size="16" fill="#1A1B1E">61%</text>
+
+  <text x="60" y="456" font-size="17" font-weight="bold" fill="#1A1B1E">2 家</text>
+  <rect x="160" y="440" width="711" height="24" fill="#D9D9D9"/>
+  <text x="883" y="458" font-size="16" fill="#1A1B1E">79%</text>
+
+  <text x="60" y="496" font-size="17" font-weight="bold" fill="#1A1B1E">3 家</text>
+  <rect x="160" y="480" width="756" height="24" fill="#D9D9D9"/>
+  <text x="928" y="498" font-size="16" fill="#1A1B1E">84%</text>
+
+  <text x="60" y="536" font-size="17" font-weight="bold" fill="#1A1B1E">18 家</text>
+  <rect x="160" y="520" width="819" height="24" fill="#D55E00"/>
+  <text x="991" y="538" font-size="16" fill="#1A1B1E">91%（仍缺 9 份）</text>
+
+  <rect x="60" y="556" width="1080" height="1" fill="#D9D9D9"/>
+
+  <text x="60" y="590" font-size="17" font-weight="bold" fill="#D55E00">61% 是这套 100 份合成文档上的完美率，不是生产环境准确率</text>
+  <text x="60" y="616" font-size="14" fill="#555555">限制：作者 5/5 隶属 run-llama.ai 且被测含自家 LlamaExtract · 难度由 pilot 抽取器筛选 · 每系统每文档只跑一次，无方差 · ExtractBench Pro 本体未声明开源</text>
+</svg>
