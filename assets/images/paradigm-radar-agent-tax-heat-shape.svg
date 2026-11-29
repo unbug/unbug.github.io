@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">热度形态：厂商公告 1 分，被计价人的算账串 422 分</text>
+  <text x="60" y="84" font-size="16" fill="#555555">Hacker News 全树口径，逐条 items 接口实测，发稿前复测于 2026-11-29 GMT+8；条长按分数等比缩放</text>
+
+  <text x="60" y="132" font-size="18" font-weight="bold" fill="#1A1B1E">本期五个帖的热度落差</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="176">主讨论串（第三方报道）</text>
+    <text x="60" y="212">同族事件帖（另一产品，仍在涨）</text>
+    <text x="60" y="248">对侧厂商动作帖（PR）</text>
+    <text x="60" y="284">agent tax 命名文帖</text>
+    <text x="60" y="320">厂商公告原帖</text>
+  </g>
+  <rect x="420" y="160" width="600" height="22" fill="#D55E00"/>
+  <rect x="420" y="196" width="462" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="232" width="43" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="268" width="5" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="304" width="2" height="22" fill="#D55E00"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1030" y="176">422</text>
+    <text x="891" y="212">325</text>
+    <text x="473" y="248">30</text>
+    <text x="435" y="284">3</text>
+    <text x="432" y="320">1</text>
+  </g>
+
+  <line x1="60" y1="356" x2="1140" y2="356" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="400" font-size="18" font-weight="bold" fill="#1A1B1E">同一条串里的四本账（评论数取自全树实测）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="442">成本账：开源基础设施维护者</text>
+    <text x="60" y="478">产品账：条款研究者</text>
+    <text x="60" y="514">搬家账：已经完成迁移的用户</text>
+    <text x="60" y="550">可行性账：个人开发者</text>
+  </g>
+  <g font-size="14" fill="#555555">
+    <text x="620" y="442">130k 美元每月（自述估算器报价）</text>
+    <text x="620" y="478">整类产品失效的判断（社区转述）</text>
+    <text x="620" y="514">131000 封邮件已搬走</text>
+    <text x="620" y="550">新管道走不通、旧管道被禁</text>
+  </g>
+
+  <text x="60" y="604" font-size="16" fill="#1A1B1E">结论：定价类范式转移的热度不在公告，在被计价的人怎么算账——厂商提供「可被引用的那一页」，清算由跟进者完成</text>
+  <text x="60" y="638" font-size="14" fill="#555555">本期限制：拿不出事故帖，只能主张账在被各自重算；同窗口千分级的两件热事与本机制无关，不纳入证据链</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">四个互不隶属的算盘：谁在按新规重算自己的账</text>
+  <text x="60" y="84" font-size="16" fill="#555555">厂商自述只有 1 分的公告，被四类主体各自换算成成本、产品、搬家与路线问题；逐字句均可按 comment id 复核</text>
+
+  <rect x="60" y="120" width="530" height="190" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="84" y="156" font-size="18" font-weight="bold" fill="#1A1B1E">开源基础设施维护者</text>
+  <text x="84" y="186" font-size="14" fill="#555555">rclone 维护者 nickcw（comment 50658725）</text>
+  <text x="84" y="216" font-size="15" fill="#1A1B1E">成本估算器报价 130k 美元每月（自述）</text>
+  <text x="84" y="244" font-size="15" fill="#555555">前提：共享内置 client_id，超配额约 400 倍</text>
+  <text x="84" y="272" font-size="15" fill="#555555">后果：不带自建凭据的用户被限流到不可用</text>
+  <text x="84" y="298" font-size="13" fill="#555555">rclone 星数 61352 · created 2014-03-16</text>
+
+  <rect x="610" y="120" width="530" height="190" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="634" y="156" font-size="18" font-weight="bold" fill="#1A1B1E">条款研究者</text>
+  <text x="634" y="186" font-size="14" fill="#555555">HN 用户 jaccola（comment 50663895）</text>
+  <text x="634" y="216" font-size="15" fill="#1A1B1E">「This kills a whole bunch of products.」</text>
+  <text x="634" y="244" font-size="15" fill="#555555">射程：任何访问工具，不只是 AI</text>
+  <text x="634" y="272" font-size="15" fill="#555555">推断：备份与归档类产品无法留数据</text>
+  <text x="634" y="298" font-size="13" fill="#555555">口径：附则原文页本机不可达，社区转述</text>
+
+  <rect x="60" y="326" width="530" height="190" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="84" y="362" font-size="18" font-weight="bold" fill="#1A1B1E">迁移方</text>
+  <text x="84" y="392" font-size="14" fill="#555555">HN 用户 cadamsdotcom（comment 50654290）</text>
+  <text x="84" y="422" font-size="15" fill="#1A1B1E">已搬完：131000 封邮件、约 22 年数据</text>
+  <text x="84" y="450" font-size="15" fill="#555555">标签与附件全部迁走，动作已发生</text>
+  <text x="84" y="478" font-size="15" fill="#555555">同串另一人说自家 API 早已改用按量计费</text>
+  <text x="84" y="504" font-size="13" fill="#555555">口径：个人经历自述，非样本</text>
+
+  <rect x="610" y="326" width="530" height="190" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="634" y="362" font-size="18" font-weight="bold" fill="#1A1B1E">对侧厂商动作</text>
+  <text x="634" y="392" font-size="14" fill="#555555">Pi 仓库 PR 12614（state open、merged_at null）</text>
+  <text x="634" y="422" font-size="15" fill="#1A1B1E">方向相反：把自家套餐接到外部 harness</text>
+  <text x="634" y="450" font-size="15" fill="#555555">评论 40 条、commits 13、改动文件 29</text>
+  <text x="634" y="478" font-size="15" fill="#555555">另一家在同类问题上暂停了原计划</text>
+  <text x="634" y="504" font-size="13" fill="#555555">口径：未合并事实为 API 实测，层级为厂商自述</text>
+
+  <text x="60" y="562" font-size="17" font-weight="bold" fill="#1A1B1E">范式波的判据不在公告本身，而在这四处各自独立的重算：成本账、产品账、搬家账、路线账</text>
+  <text x="60" y="596" font-size="14" fill="#555555">四栏分别落在基础设施层、条款层、迁移层与对侧厂商动作层，互不隶属；每条 comment id 可在对应帖的评论全树里复核</text>
+  <text x="60" y="628" font-size="14" fill="#555555">实测 2026-11-29 GMT+8：GitHub API 与 Hacker News items API 全树口径；自述与转述标签见正文各栏说明</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">换轴前后的两条契约：席位附带 API，还是按访问主体计价</text>
+  <text x="60" y="84" font-size="16" fill="#555555">左为过去二十年的默认规则，右为这份公告写入的三个日期与一个新字段；两侧主体数量不同，不可直接比大小</text>
+
+  <rect x="60" y="120" width="530" height="380" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="84" y="160" font-size="19" font-weight="bold" fill="#1A1B1E">Before：席位定价</text>
+  <text x="84" y="196" font-size="15" fill="#555555">定价对象：人（席位）</text>
+  <text x="84" y="226" font-size="15" fill="#555555">API 是席位的附属品，免费附带</text>
+  <text x="84" y="256" font-size="15" fill="#555555">入口：谁调都一样，REST 直接可用</text>
+  <text x="84" y="286" font-size="15" fill="#555555">身份：一个 OAuth 客户端通吃</text>
+  <text x="84" y="316" font-size="15" fill="#555555">超额：申请配额，不产生账单</text>
+  <rect x="84" y="340" width="482" height="1" fill="#D9D9D9"/>
+  <text x="84" y="378" font-size="15" fill="#1A1B1E">厂商侧的原文根据（换轴之后才成立）：</text>
+  <text x="84" y="406" font-size="15" fill="#555555">REST 面向确定性的应用调用，</text>
+  <text x="84" y="434" font-size="15" fill="#555555">MCP 与 CLI 为动态 agent 工作流而建</text>
+  <text x="84" y="472" font-size="13" fill="#555555">第三方叙述：这套逻辑让 API 让产品更黏</text>
+
+  <rect x="610" y="120" width="530" height="380" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="634" y="160" font-size="19" font-weight="bold" fill="#1A1B1E">After：按访问主体计价</text>
+  <text x="634" y="196" font-size="15" fill="#555555">定价对象：谁在问（app 或 agent）</text>
+  <text x="634" y="226" font-size="15" fill="#555555">入口：只能走 MCP 服务器或 CLI</text>
+  <text x="634" y="256" font-size="15" fill="#555555">身份：agent 与非 agent 拆两个客户端</text>
+  <text x="634" y="286" font-size="15" fill="#555555">超额：Scaled 层起账，不动作即限流</text>
+  <text x="634" y="316" font-size="15" fill="#555555">管控：控制台审批加审计日志</text>
+  <rect x="634" y="340" width="482" height="1" fill="#D9D9D9"/>
+  <text x="634" y="378" font-size="15" font-weight="bold" fill="#D55E00">三个日期</text>
+  <text x="634" y="406" font-size="15" fill="#555555">2027-02-01 入口技术强制</text>
+  <text x="634" y="434" font-size="15" fill="#555555">2027-04-01 Scaled 层起账</text>
+  <text x="634" y="462" font-size="15" fill="#555555">至少至 2027-12 支持费豁免</text>
+  <text x="634" y="490" font-size="15" fill="#555555">身份字段当天生效，无过渡期</text>
+
+  <text x="60" y="546" font-size="17" font-weight="bold" fill="#1A1B1E">你今天的默认值要改两处：路径不再默认开放；调用方的身份本身成了计价维度</text>
+  <text x="60" y="580" font-size="14" fill="#555555">尚未成立的部分：两个强制日都未到，还没有人真为 agent 访问交过一分钱；厂商自述绝大多数活跃开发者仍在免费层内</text>
+  <text x="60" y="612" font-size="14" fill="#555555">口径：右栏三个日期与身份字段为厂商公告逐字（2026-11-29 经代理复抓核验）；单价与免费额度为第三方换算，不挂厂商名下</text>
+  <text x="60" y="644" font-size="14" fill="#555555">本期不写具体配额单位与单价：用量层细则页与 MCP 能力细则页本机多次不可达（rc=28/http=000）</text>
+</svg>

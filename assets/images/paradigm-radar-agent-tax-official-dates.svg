@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">三个官方日期：入口强制、起账、支持费豁免</text>
+  <text x="60" y="84" font-size="16" fill="#555555">同页逐字的三个日期互相咬合，说明这不是功能上线而是制度切换；身份标识不设过渡期</text>
+
+  <line x1="90" y1="240" x2="1130" y2="240" stroke="#D9D9D9" stroke-width="3"/>
+  <circle cx="200" cy="240" r="10" fill="#D55E00"/>
+  <circle cx="560" cy="240" r="10" fill="#D55E00"/>
+  <circle cx="960" cy="240" r="10" fill="#555555"/>
+
+  <text x="200" y="200" font-size="20" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2027-02-01</text>
+  <text x="200" y="284" font-size="16" font-weight="bold" fill="#1A1B1E" text-anchor="middle">入口技术强制</text>
+  <text x="200" y="312" font-size="14" fill="#555555" text-anchor="middle">agent 只能走 MCP 或 CLI</text>
+  <text x="200" y="336" font-size="14" fill="#555555" text-anchor="middle">直调 REST 关闭</text>
+
+  <text x="560" y="200" font-size="20" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2027-04-01</text>
+  <text x="560" y="284" font-size="16" font-weight="bold" fill="#1A1B1E" text-anchor="middle">Scaled 层起账</text>
+  <text x="560" y="312" font-size="14" fill="#555555" text-anchor="middle">只对超出每日免费额度的</text>
+  <text x="560" y="336" font-size="14" fill="#555555" text-anchor="middle">API 或 MCP 用量计费</text>
+
+  <text x="960" y="200" font-size="20" font-weight="bold" fill="#1A1B1E" text-anchor="middle">至少至 2027-12</text>
+  <text x="960" y="284" font-size="16" font-weight="bold" fill="#1A1B1E" text-anchor="middle">支持可变费豁免</text>
+  <text x="960" y="312" font-size="14" fill="#555555" text-anchor="middle">改动需提前 90 天告知</text>
+  <text x="960" y="336" font-size="14" fill="#555555" text-anchor="middle">厂商自己也在控制冲击面</text>
+
+  <rect x="60" y="390" width="1080" height="112" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="84" y="428" font-size="17" font-weight="bold" fill="#1A1B1E">第 0 天生效的身份标识</text>
+  <text x="84" y="460" font-size="15" fill="#555555">OAuth 2.0 客户端勾选 Use this client for an AI-powered agent（is_agentic）；</text>
+  <text x="84" y="486" font-size="15" fill="#555555">非 agent 功能必须使用另一个独立客户端。公告另有一句：不动作的后果是被限流</text>
+
+  <text x="60" y="548" font-size="16" fill="#1A1B1E">三个日期互相咬合：入口先封住路径，起账随后接上价签，身份标识当天就能在控制台里审批</text>
+  <text x="60" y="580" font-size="14" fill="#555555">截至本期实测（2026-11-29 GMT+8）：两个强制日都未到，还没有人为 agent 访问 Workspace 交过一分钱</text>
+  <text x="60" y="612" font-size="14" fill="#555555">引文口径：2026-11-24 发布，2026-11-29 经代理复抓核验；该域名自本机间歇性不可达，日期与句子以落盘原文为准</text>
+</svg>

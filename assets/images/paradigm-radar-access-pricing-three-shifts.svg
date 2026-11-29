@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">同一份公告里的三件事：入口收编、身份收编、按主体定价</text>
+  <text x="60" y="84" font-size="16" fill="#555555">2026-11-24 发布的 Google Workspace MCP 与 CLI 公告，把 agent 访问数据的一层契约同时改写；三个日期均出自该页逐字</text>
+
+  <rect x="60" y="120" width="340" height="400" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <rect x="430" y="120" width="340" height="400" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <rect x="800" y="120" width="340" height="400" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+
+  <text x="84" y="164" font-size="19" font-weight="bold" fill="#1A1B1E">入口收编</text>
+  <text x="84" y="196" font-size="15" fill="#555555">agent 与同类访问工具只能走</text>
+  <text x="84" y="222" font-size="15" fill="#555555">MCP 服务器或官方 CLI</text>
+  <text x="84" y="258" font-size="15" fill="#1A1B1E">直接调 REST 的口子关闭</text>
+  <rect x="84" y="286" width="292" height="34" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="98" y="309" font-size="15" font-weight="bold" fill="#D55E00">技术强制 2027-02-01</text>
+  <text x="84" y="358" font-size="14" fill="#555555">厂商逐字：must use Workspace</text>
+  <text x="84" y="382" font-size="14" fill="#555555">MCP servers or the Workspace CLI</text>
+  <text x="84" y="416" font-size="14" fill="#555555">MCP 在此只作为收编 agent</text>
+  <text x="84" y="440" font-size="14" fill="#555555">入口的容器，不写协议机制</text>
+
+  <text x="454" y="164" font-size="19" font-weight="bold" fill="#1A1B1E">身份收编</text>
+  <text x="454" y="196" font-size="15" fill="#555555">OAuth 2.0 客户端必须声明</text>
+  <text x="454" y="222" font-size="15" fill="#555555">它是 agent：字段 is_agentic</text>
+  <text x="454" y="258" font-size="15" fill="#1A1B1E">非 agent 功能另建一个客户端</text>
+  <rect x="454" y="286" width="292" height="34" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="468" y="309" font-size="15" font-weight="bold" fill="#D55E00">无过渡期，立刻生效</text>
+  <text x="454" y="358" font-size="14" fill="#555555">管理员在控制台里像管传统</text>
+  <text x="454" y="382" font-size="14" fill="#555555">应用一样审批 agent 访问</text>
+  <text x="454" y="416" font-size="14" fill="#555555">审计日志记录 agent 动作与</text>
+  <text x="454" y="440" font-size="14" fill="#555555">用户确认</text>
+
+  <text x="824" y="164" font-size="19" font-weight="bold" fill="#1A1B1E">按主体定价</text>
+  <text x="824" y="196" font-size="15" fill="#555555">Standard 层：免费加限流；</text>
+  <text x="824" y="222" font-size="15" fill="#555555">Scaled 层：用钱换额度</text>
+  <text x="824" y="258" font-size="15" fill="#1A1B1E">定价对象从席位换成谁在问</text>
+  <rect x="824" y="286" width="292" height="34" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="838" y="309" font-size="15" font-weight="bold" fill="#D55E00">起账 2027-04-01</text>
+  <text x="824" y="358" font-size="14" fill="#555555">不动作的后果逐字是被限流</text>
+  <text x="824" y="382" font-size="14" fill="#555555">（throttled），不是照旧免费</text>
+  <text x="824" y="416" font-size="14" fill="#555555">厂商自述：Over 99% 活跃开发</text>
+  <text x="824" y="440" font-size="14" fill="#555555">者在 Standard 层内</text>
+
+  <text x="60" y="560" font-size="16" fill="#1A1B1E">厂商原文自己把两类调用分开：REST 面向确定性的应用调用，MCP 与 CLI 为动态 agent 工作流而建</text>
+  <text x="60" y="590" font-size="15" fill="#555555">分类先写进厂商文本，价盘随后按类定价——这就是本期「按主体计价」的厂商原文根据</text>
+  <text x="60" y="598" font-size="14" fill="#555555">三条栏内日期为公告页逐字；具体 quota unit 与单价细则页本期本机不可达（rc=28/http=000），故本图不出现任何单价数值</text>
+  <text x="60" y="634" font-size="14" fill="#555555">口径：入口与日期为厂商逐字（2026-11-29 经代理复抓核验）；层级影响面为厂商自述；定价换算见正文第三方口径</text>
+</svg>

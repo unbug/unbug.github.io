@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">同一份数据的两条价格线：应用读与 agent 读</text>
+  <text x="60" y="84" font-size="16" fill="#555555">左线为 REST 应用侧，右线为 MCP agent 侧；数字全部是第三方作者对官方计费表的换算，不挂厂商逐字名下</text>
+
+  <rect x="60" y="118" width="530" height="360" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <rect x="610" y="118" width="530" height="360" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+
+  <text x="84" y="158" font-size="19" font-weight="bold" fill="#1A1B1E">REST 应用侧（第三方叙述）</text>
+  <text x="84" y="196" font-size="15" fill="#555555">免费层额度归属：按用户独立</text>
+  <text x="84" y="228" font-size="15" fill="#1A1B1E">免费层每用户每分钟 6000 配额单位</text>
+  <text x="84" y="262" font-size="15" fill="#555555">付费层仍保留巨大的每日免费额度</text>
+  <rect x="84" y="286" width="482" height="40" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="98" y="312" font-size="16" font-weight="bold" fill="#1A1B1E">付费层每日 1000 万次邮件读取后才起账</text>
+  <text x="84" y="362" font-size="15" fill="#555555">超额历史上只需申请配额，不收费</text>
+  <text x="84" y="394" font-size="15" fill="#555555">按主体：app 读取几乎不产生费用</text>
+  <text x="84" y="432" font-size="14" fill="#555555">口径：Martin Alderson 2026-11-27 长文叙述</text>
+
+  <text x="634" y="158" font-size="19" font-weight="bold" fill="#1A1B1E">MCP agent 侧（第三方换算）</text>
+  <text x="634" y="196" font-size="15" fill="#555555">免费层额度归属：按 GCP 项目聚合</text>
+  <text x="634" y="228" font-size="15" fill="#1A1B1E">免费层每日 5000 次调用</text>
+  <text x="634" y="262" font-size="15" fill="#555555">付费层按每千次请求计价</text>
+  <rect x="634" y="286" width="482" height="40" fill="#FFFFFF" stroke="#D55E00" stroke-width="1"/>
+  <text x="648" y="312" font-size="16" font-weight="bold" fill="#D55E00">粗略换算：读 1000 封邮件 0.20 美元</text>
+  <text x="634" y="362" font-size="15" fill="#555555">付费层没有对应的巨额免费额度</text>
+  <text x="634" y="394" font-size="15" fill="#555555">按主体：agent 读取按请求付费</text>
+  <text x="634" y="432" font-size="14" fill="#555555">口径：同上；厂商页只给层级定义不给单价</text>
+
+  <text x="60" y="522" font-size="17" font-weight="bold" fill="#1A1B1E">差异不在单价数字，在额度归属单位：一侧按用户拆分，一侧全项目汇入同一个池子</text>
+  <text x="60" y="556" font-size="15" fill="#555555">对一个多租户产品来说，这是两种完全不同的成本结构；作者自己的量级对比是「远超过当年地图接口的调价幅度」</text>
+  <text x="60" y="588" font-size="14" fill="#555555">两句均为第三方换算与叙述，禁止挂到厂商逐字名下；厂商侧自述是 Over 99% 的活跃开发者仍在免费层内</text>
+  <text x="60" y="620" font-size="14" fill="#555555">实测 2026-11-29 GMT+8：作者原文页 http=200；厂商侧单价细则页本机不可达，本图不出现任何厂商口径单价</text>
+</svg>

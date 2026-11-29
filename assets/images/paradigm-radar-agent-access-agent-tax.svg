@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="28" font-weight="bold" fill="#1A1B1E">Agent 访问权开始单独计价：入口、身份与价签同时换轴</text>
+  <text x="60" y="86" font-size="16" fill="#555555">Google Workspace MCP 与 CLI 公告（2026-11-24 发布）里的三个官方日期，与本期热度形态（Hacker News 全树口径，实测 2026-11-29 GMT+8）</text>
+
+  <text x="60" y="134" font-size="18" font-weight="bold" fill="#1A1B1E">同一份公告里的三个日期</text>
+  <line x1="120" y1="230" x2="1120" y2="230" stroke="#D9D9D9" stroke-width="2"/>
+  <circle cx="200" cy="230" r="7" fill="#D55E00"/>
+  <circle cx="640" cy="230" r="7" fill="#D55E00"/>
+  <circle cx="1040" cy="230" r="7" fill="#555555"/>
+  <text x="200" y="200" font-size="15" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2027-02-01</text>
+  <text x="200" y="264" font-size="14" fill="#555555" text-anchor="middle">入口技术强制</text>
+  <text x="200" y="288" font-size="14" fill="#555555" text-anchor="middle">只能走 MCP 或 CLI</text>
+  <text x="640" y="200" font-size="15" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2027-04-01</text>
+  <text x="640" y="264" font-size="14" fill="#555555" text-anchor="middle">Scaled 层起账</text>
+  <text x="640" y="288" font-size="14" fill="#555555" text-anchor="middle">不动作即被限流</text>
+  <text x="1040" y="200" font-size="15" font-weight="bold" fill="#1A1B1E" text-anchor="middle">至少至 2027-12</text>
+  <text x="1040" y="264" font-size="14" fill="#555555" text-anchor="middle">支持可变费豁免</text>
+  <text x="1040" y="288" font-size="14" fill="#555555" text-anchor="middle">改动需提前 90 天</text>
+  <text x="60" y="330" font-size="14" fill="#555555">身份标识不设过渡期：OAuth 客户端勾选 Use this client for an AI-powered agent（is_agentic），非 agent 功能另建一个客户端</text>
+
+  <line x1="60" y1="362" x2="1140" y2="362" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="404" font-size="18" font-weight="bold" fill="#1A1B1E">本期热度形态（分数，交稿前复测）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="440">主讨论串（第三方报道）</text>
+    <text x="60" y="470">同族事件帖（仍在涨）</text>
+    <text x="60" y="500">对侧厂商动作帖</text>
+    <text x="60" y="530">agent tax 命名文帖</text>
+    <text x="60" y="560">厂商公告原帖</text>
+  </g>
+  <rect x="420" y="425" width="600" height="20" fill="#D55E00"/>
+  <rect x="420" y="455" width="475" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="485" width="43" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="515" width="5" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="545" width="2" height="20" fill="#D55E00"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1030" y="440">422</text>
+    <text x="891" y="470">325</text>
+    <text x="473" y="500">30</text>
+    <text x="435" y="530">3</text>
+    <text x="432" y="560">1</text>
+  </g>
+
+  <text x="60" y="602" font-size="14" fill="#555555">厂商公告原帖全程 1 分：热度全部在被计价人的算账动作上；厂商数字一律标「自述」，第三方换算句不挂厂商名下</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" font-weight="bold" fill="#1A1B1E">同一子题的两向：厂商会检测，还是长期不可执行</text>
+  <text x="60" y="84" font-size="16" fill="#555555">两向出自同一条讨论串的不同楼层，逐字各带 comment id 与作者；本期两边同时呈现，不做裁决</text>
+
+  <rect x="60" y="120" width="530" height="230" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="84" y="158" font-size="18" font-weight="bold" fill="#1A1B1E">一向：厂商会建检测</text>
+  <text x="84" y="190" font-size="14" fill="#555555">作者 cryptonector · comment 50663374</text>
+  <text x="84" y="218" font-size="14" fill="#555555">2026-11-27T06:09:54Z · 第 6 层</text>
+  <text x="84" y="254" font-size="15" fill="#1A1B1E">反问句：你真以为 Google 没建滥用检测器</text>
+  <text x="84" y="284" font-size="15" fill="#555555">后半句：用 agent 走 SMTP 后果自负</text>
+  <text x="84" y="320" font-size="13" fill="#555555">隐含前提：检测口径由厂商单方定义</text>
+
+  <rect x="610" y="120" width="530" height="230" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+  <text x="634" y="158" font-size="18" font-weight="bold" fill="#1A1B1E">对向：长期执行不下去</text>
+  <text x="634" y="190" font-size="14" fill="#555555">作者 thih9 · comment 50654538</text>
+  <text x="634" y="218" font-size="14" fill="#555555">2026-11-26T12:24:32Z · 第 2 层</text>
+  <text x="634" y="254" font-size="15" fill="#1A1B1E">别指望这招能长期奏效</text>
+  <text x="634" y="284" font-size="15" fill="#555555">agent 走定制应用也会留下可检测动作</text>
+  <text x="634" y="320" font-size="13" fill="#555555">同一逻辑的另一后果：厂商可禁定制应用</text>
+
+  <text x="60" y="392" font-size="17" font-weight="bold" fill="#1A1B1E">两向之外的两份补充证据（都不在本期裁决范围内）</text>
+  <text x="60" y="426" font-size="15" fill="#555555">第三方分析的技术怀疑：最多只能对调用行为做画像，而这件事本身很难</text>
+  <text x="60" y="456" font-size="15" fill="#555555">个人开发者的管道困境：新管道要走审核，旧管道被禁，个人账户无法自建信任（comment 50673355）</text>
+
+  <line x1="60" y1="490" x2="1140" y2="490" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="534" font-size="17" font-weight="bold" fill="#1A1B1E">执行争议决定了本期的观察点：入口强制日当天，直调 REST 的 agent 到底是被报错、被限流还是被封号</text>
+  <text x="60" y="568" font-size="14" fill="#555555">两个日期分别落在 2027-02-01 与 2027-04-01；在它们到来之前，两向都只有立场，没有可复现的实测</text>
+  <text x="60" y="600" font-size="14" fill="#555555">本期口径：两向逐字原样呈现，不合并、不折中；引文时刻 2026-11-29 GMT+8，comment id 可在主串评论全树复核</text>
+  <text x="60" y="634" font-size="14" fill="#555555">另注：动机归因同样存在反方，「把免费用户推向付费套件」并非唯一读法，见正文反方节两条 comment</text>
+</svg>
