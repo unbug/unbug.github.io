@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">Gmail 收走发信半边，不搬家工具成了小生意</text>
+  <text x="60" y="96" font-size="19" fill="#555555">三件事取消为社区与二手报道一致转述；Google 官方帮助页本机三次超时（rc=28/http=000）</text>
+
+  <text x="60" y="150" font-size="22" font-weight="bold" fill="#1A1B1E">上：事件热度（Hacker News 分值 / 全树评论，实测 2026-11-29）</text>
+  <text x="60" y="196" font-size="18" fill="#555555">50681509 Gmail Send as ends January 2027</text>
+  <rect x="470" y="178" width="520" height="26" rx="4" fill="#D55E00"/>
+  <text x="1002" y="198" font-size="20" font-weight="bold" fill="#D55E00">291 分 / 189 评论</text>
+  <text x="60" y="244" font-size="18" fill="#555555">49565693 同一事件第一波讨论（2026-09-04）</text>
+  <rect x="470" y="226" width="303" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="785" y="246" font-size="20" font-weight="bold" fill="#555555">193 分 / 136 评论</text>
+  <text x="60" y="292" font-size="18" fill="#555555">痛点已摆两个多月；同一家 Google 同一件事，两次上榜都过百</text>
+
+  <text x="60" y="356" font-size="22" font-weight="bold" fill="#1A1B1E">下：同行价盘（均为厂商自述）</text>
+  <text x="60" y="402" font-size="18" fill="#555555">MailBridge 托管拉信（单外部账号起价）</text>
+  <rect x="470" y="384" width="205" height="26" rx="4" fill="#D55E00"/>
+  <text x="697" y="404" font-size="20" font-weight="bold" fill="#D55E00">$14/year</text>
+  <text x="60" y="450" font-size="18" fill="#555555">CustomFrom 扩展（一次买断）</text>
+  <rect x="470" y="432" width="140" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="632" y="452" font-size="20" font-weight="bold" fill="#555555">$15 once</text>
+  <text x="60" y="498" font-size="18" fill="#555555">替代托管价：Migadu Micro $19/year、Fastmail $60 for 12 months</text>
+
+  <line x1="60" y1="536" x2="1140" y2="536" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="576" font-size="21" font-weight="bold" fill="#1A1B1E">专利信号缺口：Google Patents 检索面连续第 5 天不可用，本期零公开号（实测 2026-11-29）</text>
+  <text x="60" y="606" font-size="19" fill="#555555">结论：Send as 替代工具（扩展 / 拉信订阅 / 迁移接单）起步远低于 2 万元，1 人 2-4 周可上线</text>
+</svg>
