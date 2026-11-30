@@ -1,13 +1,13 @@
 {
-  "currentPhase": "34 期已 commit（文件日期 2026-11-26，11-26 早 08:00 后渲染）。同轴三连（11-22/11-23/11-26），下一篇强制换轴。",
+  "currentPhase": "38 期已 commit（9e3a90c，文件日期 12-01，待 12-01 早 push 渲染）；39 期成稿在途（文件日期 12-02）",
   "lastPublished": {
-    "n": 34,
-    "slug": "paradigm-radar-verified-refutations-scale-table",
-    "date": "2026-11-26",
-    "title": "84条假命题裁决与规模查表"
+    "n": 38,
+    "slug": "paradigm-radar-agent-access-agent-tax",
+    "date": "2026-12-01",
+    "title": "Agent 访问权开始单独计价：入口、身份与价签同时换轴"
   },
   "totalPublished": 31,
-  "nextScheduled": "2026-11-26",
+  "nextScheduled": "2026-12-02",
   "candidateTopics": [
     {
       "topic": "AI 代码验证/审查瓶颈（claude.dev 官方已证实/KPMG 回声/StarSling）",
