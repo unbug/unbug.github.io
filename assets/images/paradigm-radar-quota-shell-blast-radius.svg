@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">爆炸半径：纸面写停两个产品，实践口径是停一个身份</text>
+  <text x="60" y="86" font-size="16" fill="#555555">左侧为 antigravity.google/terms 条款第 6 条逐字（弯引号，厂商自述，实测 http=200），右侧为社区一手遭遇与第三方指南口径，实测 2026-11-30 GMT+8</text>
+
+  <rect x="60" y="116" width="520" height="404" rx="6" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+  <text x="320" y="148" font-size="18" font-weight="bold" fill="#1A1B1E" text-anchor="middle">纸面：条款第 6 条</text>
+  <text x="84" y="186" font-size="14" fill="#1A1B1E">Using third party software, tools, or</text>
+  <text x="84" y="210" font-size="14" fill="#1A1B1E">services to access the Service (e.g.</text>
+  <text x="84" y="234" font-size="14" fill="#1A1B1E">using OpenClaw with Antigravity</text>
+  <text x="84" y="258" font-size="14" fill="#1A1B1E">OAuth) is a breach of this Agreement.</text>
+  <text x="84" y="290" font-size="14" fill="#1A1B1E">Such actions may be grounds for</text>
+  <text x="84" y="314" font-size="14" fill="#1A1B1E">suspension or termination of your</text>
+  <text x="84" y="338" font-size="14" font-weight="bold" fill="#1A1B1E">Antigravity and/or Gemini CLI accounts.</text>
+  <text x="84" y="374" font-size="14" fill="#555555">逐字点名第三方软件；后果的书面边界</text>
+  <text x="84" y="398" font-size="14" fill="#555555">是这两个 AI 产品账号，且用词是 may</text>
+  <text x="84" y="430" font-size="13" fill="#555555">同一页的 FAQ 另点名 Claude Code 与 OpenCode</text>
+  <text x="84" y="452" font-size="13" fill="#555555">消费者计划下 headless 模式与换号自动化 not supported</text>
+  <text x="60" y="502" font-size="16" font-weight="bold" fill="#1A1B1E">厂商侧的纸面边界：停产品</text>
+
+  <rect x="620" y="116" width="520" height="404" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="880" y="148" font-size="18" font-weight="bold" fill="#D55E00" text-anchor="middle">实践：社区口径的停身份</text>
+  <text x="644" y="186" font-size="14" fill="#1A1B1E">第三方指南逐字：On paper, an Antigravity</text>
+  <text x="644" y="210" font-size="14" fill="#1A1B1E">violation should only stop you from using</text>
+  <text x="644" y="234" font-size="14" fill="#1A1B1E">Antigravity and Gemini CLI. In practice,</text>
+  <text x="644" y="258" font-size="14" fill="#1A1B1E">disable your entire Google Account.</text>
+  <text x="644" y="294" font-size="14" fill="#555555">被连坐的是 Gmail、Drive、Photos，以及所有</text>
+  <text x="644" y="318" font-size="14" fill="#555555">用 Sign in with Google 登录的第三方站点</text>
+  <text x="644" y="354" font-size="14" fill="#1A1B1E">社区一手（comment 50689095）：我只是让 Gemini</text>
+  <text x="644" y="378" font-size="14" fill="#1A1B1E">修一张图，几小时后收到违反政策的邮件</text>
+  <text x="644" y="414" font-size="14" fill="#1A1B1E">另一手（comment 50694357）：20 年以上的老账号</text>
+  <text x="644" y="438" font-size="14" fill="#1A1B1E">前一天还能收邮件，第二天就没了</text>
+  <text x="644" y="478" font-size="13" fill="#555555">封号线帖的一手源是 Twitter 状态，本次 curl rc=35 不可达</text>
+  <text x="60" y="502" font-size="16" fill="#555555" text-anchor="start"></text>
+  <text x="880" y="502" font-size="16" font-weight="bold" fill="#D55E00" text-anchor="middle">厂商侧的实践边界：未知</text>
+
+  <text x="60" y="558" font-size="14" fill="#1A1B1E">本期的定义句（第三方指南逐字）：You’ll be locked out of everything until you get an appeal.</text>
+  <text x="60" y="582" font-size="14" fill="#555555">反方同层引用（comment 50694596 antonvs）：Google bans tens of millions of accounts every year, due only to disallowed Youtube or Ads activity.</text>
+  <text x="60" y="606" font-size="14" fill="#555555">其同帖另一句（comment 50688277）：If such banning were a frequent event, we would be drowning in reports of it. 分母之争没有被任何一方解决。</text>
+</svg>

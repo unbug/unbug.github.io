@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">计量层：后台安全预审在零 429 下吃掉多少调用</text>
+  <text x="60" y="86" font-size="16" fill="#555555">issue #1886（state open，实测评论 23，厂商零回应）内多份独立本地日志；下列比例与倍数全部是用户自报，实测 2026-11-30 GMT+8</text>
+
+  <text x="60" y="128" font-size="18" font-weight="bold" fill="#1A1B1E">同一份日志里的主调用与预审调用（份数）</text>
+  <rect x="60" y="150" width="200" height="26" fill="#555555"/>
+  <text x="280" y="169" font-size="15" fill="#1A1B1E">主 streamGenerateContent 调用 96</text>
+  <rect x="60" y="188" width="902" height="26" fill="#D55E00"/>
+  <text x="982" y="207" font-size="15" font-weight="bold" fill="#1A1B1E">后台预审 sir_flash_lite 433</text>
+  <text x="60" y="238" font-size="14" fill="#555555">单账号单交易日对照，逐字出自 telemetrya2018-dotcom（2026-11-29T17:55:30Z，Windows 11，1.5.20，付费 Google AI Ultra）</text>
+
+  <line x1="60" y1="262" x2="1140" y2="262" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="302" font-size="18" font-weight="bold" fill="#1A1B1E">更大样本里的占比（自报百分比与计数）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="342">179 份日志中预审占比</text>
+    <text x="900" y="342" font-weight="bold">59%</text>
+    <text x="60" y="378">9 天 1853 份日志的 Stage 1 触发率</text>
+    <text x="900" y="378" font-weight="bold">39.6%</text>
+    <text x="60" y="414">Stage 3 升级的误报率</text>
+    <text x="900" y="414" font-weight="bold">100%</text>
+  </g>
+  <rect x="560" y="327" width="320" height="18" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="560" y="363" width="214" height="18" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="560" y="399" width="540" height="18" fill="#D55E00"/>
+  <text x="60" y="446" font-size="14" fill="#555555">三条分别逐字出自 dzshzx（2026-11-29T07:38:19Z）、pellorao-agent（2026-11-29T07:43:07Z）、acrot0（2026-11-29T06:04:08Z）</text>
+  <text x="60" y="470" font-size="14" fill="#555555">同仓库累计计数：20146 次主调用中有 11981 次预审；另一账号 9 天 53914 次 streamGenerateContent，Stage 1 触发 23635 对 59694</text>
+
+  <line x1="60" y1="494" x2="1140" y2="494" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="532" font-size="16" font-weight="bold" fill="#D55E00">三条必须跟着数字一起写的口径</text>
+  <text x="60" y="558" font-size="14" fill="#555555">一、多数报告明确标注 default agent、无 --agent、agentScript=false、与 #1890 无关：这是与计价层正交的第二件事，不是同一件事的补充证据。</text>
+  <text x="60" y="582" font-size="14" fill="#555555">二、2.6 倍燃烧率写在 #1886 标题里，是提交人的自述口径；厂商至今零回应，评论区无 Google 员工发言，不能作为已证实的厂商行为引用。</text>
+  <text x="60" y="606" font-size="14" fill="#555555">三、能确证的只有形状：多个互不相识的账号、跨 Windows 11 与 Linux WSL2、几千份本地 log 里看到同一个形状；/usage 里没有任何一行显示它。</text>
+</svg>

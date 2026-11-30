@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">披露面：三处该写 4 倍的地方，全都写着别的事</text>
+  <text x="60" y="86" font-size="16" fill="#555555">厂商一手披露物逐项核对（CHANGELOG、GitHub Releases、/usage、条款、FAQ），grep 实测 2026-11-30 GMT+8</text>
+
+  <g font-size="15">
+    <text x="60" y="130" font-weight="bold" fill="#1A1B1E">CHANGELOG.md 的 1.5.17 段</text>
+    <rect x="560" y="114" width="480" height="20" fill="#D9D9D9"/>
+    <text x="1060" y="130" fill="#555555">0 命中</text>
+    <text x="60" y="176" font-weight="bold" fill="#1A1B1E">GitHub Releases 1.5.17 至 1.5.20</text>
+    <rect x="560" y="160" width="480" height="20" fill="#D9D9D9"/>
+    <text x="1060" y="176" fill="#555555">0 命中</text>
+    <text x="60" y="222" font-weight="bold" fill="#1A1B1E">/usage 里的逐行乘数行</text>
+    <rect x="560" y="206" width="480" height="20" fill="#D9D9D9"/>
+    <text x="1060" y="222" fill="#555555">无此行</text>
+    <text x="60" y="268" font-weight="bold" fill="#1A1B1E">custom agents 文档页</text>
+    <rect x="560" y="252" width="480" height="20" fill="#D9D9D9"/>
+    <text x="1060" y="268" fill="#555555">无倍数</text>
+    <text x="60" y="314" font-weight="bold" fill="#D55E00">条款第 6 条与 FAQ</text>
+    <rect x="560" y="298" width="480" height="20" fill="#D55E00"/>
+    <text x="1060" y="314" fill="#FFFFFF">点名第三方软件</text>
+    <text x="60" y="360" font-weight="bold" fill="#D55E00">厂商员工 issue 回复</text>
+    <rect x="560" y="344" width="480" height="20" fill="#D55E00"/>
+    <text x="1060" y="360" fill="#FFFFFF">a higher rate</text>
+  </g>
+
+  <text x="60" y="398" font-size="14" fill="#555555">前四行的 grep 关键词为 4x、4.00、multiplier、custom agent 加 quota；CHANGELOG 全文唯一一条 multiplier 命中逐字是 Added Vim numeric count</text>
+  <text x="60" y="422" font-size="14" fill="#555555">multipliers so counts apply to operators, motions, and actions，属 Vim 键位乘数，与计价无关。releases/tag/v1.5.17 页面实测 http=404。</text>
+
+  <line x1="60" y1="450" x2="1140" y2="450" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="490" font-size="16" font-weight="bold" fill="#1A1B1E">厂商逐字写过的全部口径，只有这一句关于价格：</text>
+  <text x="60" y="520" font-size="15" fill="#D55E00">which draw quota at a higher rate than the default agent</text>
+  <text x="60" y="546" font-size="14" fill="#555555">逐字出自 issue #1890 的厂商员工回复（自述）。4.00、约 4、2.61 与 about 4.0 全部是用户实测或第三方换算，厂商从未书面公布任何倍数。</text>
+  <text x="60" y="570" font-size="14" fill="#555555">issue 内至 2026-11-30 发稿仍有用户追问 please publish the exact multiplier，未获回答；#1890 最后一条更新实测 2026-11-30T03:43:31Z。</text>
+  <text x="60" y="600" font-size="14" font-weight="bold" fill="#1A1B1E">用户的两句收口（逐字，issue #1890）：Intentional means you knew. It doesn’t mean you told us.</text>
+</svg>

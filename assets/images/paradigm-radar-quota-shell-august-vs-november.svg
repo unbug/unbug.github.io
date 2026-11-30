@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">八月说省 token，十一月说想省就别用这个功能</text>
+  <text x="60" y="86" font-size="16" fill="#555555">同一家厂商的两段一手文本：antigravity.google/blog/introducing-custom-agents/（页内 datePublished 逐字 2026-08-12T14:25:00.000Z）与 issue #1890 厂商员工回复（2026-11-27T21:40:52Z），实测 2026-11-30 GMT+8</text>
+
+  <rect x="60" y="120" width="520" height="330" rx="6" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+  <text x="320" y="152" font-size="18" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2026 年 8 月 12 日：厂商博客</text>
+  <text x="320" y="178" font-size="14" fill="#555555" text-anchor="middle">把 custom agents 当省 token 的卖点</text>
+  <text x="84" y="216" font-size="14" fill="#1A1B1E">Loading a massive, monolithic prompt</text>
+  <text x="84" y="240" font-size="14" fill="#1A1B1E">containing all your coding guidelines,</text>
+  <text x="84" y="264" font-size="14" fill="#1A1B1E">linters, and testing rules into every</text>
+  <text x="84" y="288" font-size="14" fill="#1A1B1E">single chat turns into a token budget</text>
+  <text x="84" y="312" font-size="14" fill="#1A1B1E">disaster.</text>
+  <text x="84" y="348" font-size="14" fill="#1A1B1E">Custom agents let you specify the</text>
+  <text x="84" y="372" font-size="14" fill="#1A1B1E">subset of skills that are actually relevant</text>
+  <text x="84" y="404" font-size="13" fill="#555555">厂商页为 HTML 加工过的弯引号，逐字照抄</text>
+
+  <rect x="620" y="220" width="520" height="0" fill="none"/>
+  <rect x="800" y="120" width="340" height="350" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="970" y="152" font-size="18" font-weight="bold" fill="#D55E00" text-anchor="middle">2026 年 11 月 27 日：issue 回复</text>
+  <text x="970" y="178" font-size="14" fill="#555555" text-anchor="middle">厂商员工 yaoshengzhe 逐字（自述）</text>
+  <text x="820" y="216" font-size="14" fill="#1A1B1E">This is intentional, not a regression.</text>
+  <text x="820" y="240" font-size="14" fill="#1A1B1E">Conversations run by a custom agent</text>
+  <text x="820" y="264" font-size="14" fill="#1A1B1E">are billed as custom-agent requests,</text>
+  <text x="820" y="288" font-size="14" fill="#1A1B1E">which draw quota at a higher rate</text>
+  <text x="820" y="312" font-size="14" fill="#1A1B1E">than the default agent.</text>
+  <text x="820" y="348" font-size="14" font-weight="bold" fill="#D55E00">For the standard rate, run</text>
+  <text x="820" y="372" font-size="14" font-weight="bold" fill="#D55E00">without --agent and put your</text>
+  <text x="820" y="396" font-size="14" font-weight="bold" fill="#D55E00">instructions in rules or skills.</text>
+  <text x="820" y="428" font-size="13" fill="#555555">issue 回复为原始 ASCII 直引号</text>
+
+  <rect x="600" y="220" width="180" height="110" rx="6" fill="#D9D9D9"/>
+  <text x="690" y="262" font-size="16" font-weight="bold" fill="#1A1B1E" text-anchor="middle">相隔约 107 天</text>
+  <text x="690" y="288" font-size="14" fill="#555555" text-anchor="middle">同一家厂商</text>
+  <text x="690" y="310" font-size="14" fill="#555555" text-anchor="middle">同一个功能</text>
+
+  <line x1="60" y1="486" x2="1140" y2="486" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="524" font-size="16" font-weight="bold" fill="#1A1B1E">把它拼成一句用户口径的，是 issue 里的人：</text>
+  <text x="60" y="552" font-size="15" fill="#D55E00">So the recommended path is now the token budget disaster, and the feature built to avoid it costs 4x.</text>
+  <text x="60" y="576" font-size="14" fill="#555555">逐字出自 issue #1890 用户 hgd3470（2026-11-28T13:01:35Z），他把厂商八月博客与十一月回复直接对贴；4x 是用户实测倍数，非厂商公布数字</text>
+  <text x="60" y="604" font-size="14" fill="#555555">口径边界：左框与右框都是厂商一手文本但形态不同（博客与 issue 回复），倍数只有第三方数字，厂商逐字只写了 a higher rate</text>
+</svg>

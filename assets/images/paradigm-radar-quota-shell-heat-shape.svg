@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">热度不在厂商手里：三条帖、一个仓库星数、0 条厂商自己的热度</text>
+  <text x="60" y="86" font-size="16" fill="#555555">Hacker News 全树口径，逐条 api/v1/items 复测；GitHub 星数走 API；全部实测 2026-11-30 GMT+8，条形按分数等比</text>
+
+  <text x="60" y="128" font-size="18" font-weight="bold" fill="#1A1B1E">本期三条主帖（分数 / 全树评论）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="166">计价层 issue 帖 50686688</text>
+    <text x="60" y="204">封号线帖 50687973</text>
+    <text x="60" y="242">迁移指南帖 50693315</text>
+  </g>
+  <rect x="420" y="150" width="600" height="22" fill="#D55E00"/>
+  <rect x="420" y="188" width="545" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="420" y="226" width="347" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="1030" y="167">621 / 297</text>
+    <text x="1030" y="205">566 / 360</text>
+    <text x="1030" y="243">378 / 168</text>
+  </g>
+  <text x="60" y="278" font-size="14" fill="#555555">三条帖全部在 11-29 冲上热度（UTC 10:46、14:01、23:02）。漂移实录：50686688 从 10:2x 轮 606 到发稿 12:3x 轮 621；50693315 从 266 到 377，涨幅最大</text>
+
+  <line x1="60" y1="302" x2="1140" y2="302" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="342" font-size="18" font-weight="bold" fill="#1A1B1E">厂商侧热度与生态侧实物</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="384">厂商条款页与 FAQ 的 HN 帖</text>
+    <text x="620" y="384">0 分 0 评：没有帖</text>
+    <text x="60" y="430">4 倍倍数的官方公告</text>
+    <text x="620" y="430">0 分 0 评：没有公告</text>
+    <text x="60" y="476">antigravity-cli 仓库星数</text>
+    <text x="620" y="476" font-weight="bold">3293</text>
+    <text x="60" y="522">第三方 harness 仓库 t3code 星数</text>
+    <text x="620" y="522" font-weight="bold">84141</text>
+  </g>
+  <text x="60" y="556" font-size="14" fill="#555555">两个星数均 GitHub API 发稿 12:3x 轮实测（antigravity-cli 10:2x 轮 3292、发稿 12:3x 轮 3293；t3code 10:2x 轮 84003、发稿 12:3x 轮实测 84141）。t3code 在本周收到两份接 Antigravity 就被停号的 issue。</text>
+  <text x="60" y="580" font-size="14" fill="#555555">形态结论与第 36、37、38 期同构：厂商自己的文本不产生热度，热度长在复现者、受害用户和第三方分析者身上。叙事主导权在被计价的人这一侧。</text>
+  <text x="60" y="606" font-size="14" fill="#D55E00">同期对照仓 anthropics/claude-plugins-official 星数 48691，本图只作生态体量参照，不作叙事素材。</text>
+</svg>

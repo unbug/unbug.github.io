@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">一次调用在厂商侧的三条分岔：默认壳、自定义壳、后台安全预审</text>
+  <text x="60" y="86" font-size="16" fill="#555555">依据 issue #1890（closed，实测评论 47）与 issue #1886（open，实测评论 22），数字口径见图内标注，实测 2026-11-30 GMT+8</text>
+
+  <rect x="440" y="120" width="320" height="60" rx="6" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="600" y="148" font-size="16" font-weight="bold" fill="#1A1B1E" text-anchor="middle">你的一次调用</text>
+  <text x="600" y="170" font-size="14" fill="#555555" text-anchor="middle">同一个模型、同一段 prompt</text>
+
+  <line x1="440" y1="150" x2="200" y2="150" stroke="#D9D9D9" stroke-width="2"/>
+  <line x1="600" y1="180" x2="600" y2="216" stroke="#D9D9D9" stroke-width="2"/>
+  <line x1="760" y1="150" x2="1000" y2="150" stroke="#D9D9D9" stroke-width="2"/>
+
+  <rect x="60" y="220" width="340" height="250" rx="6" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+  <text x="230" y="250" font-size="17" font-weight="bold" fill="#1A1B1E" text-anchor="middle">分岔一：默认壳</text>
+  <text x="230" y="274" font-size="14" fill="#555555" text-anchor="middle">agy acp，不带 --agent</text>
+  <text x="230" y="306" font-size="15" font-weight="bold" fill="#1A1B1E" text-anchor="middle">燃烧率 1 倍</text>
+  <text x="80" y="338" font-size="14" fill="#555555">1.5.16 与 1.5.17 在同一 prompt 上</text>
+  <text x="80" y="360" font-size="14" fill="#555555">每 token 消耗完全相同</text>
+  <text x="80" y="392" font-size="14" fill="#555555">无 ACP 的 headless 模式实测约 1.05 倍</text>
+  <text x="80" y="424" font-size="14" fill="#555555">口径：issue 提交人对照与复现者自报</text>
+
+  <rect x="430" y="220" width="340" height="250" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="600" y="250" font-size="17" font-weight="bold" fill="#D55E00" text-anchor="middle">分岔二：自定义壳</text>
+  <text x="600" y="274" font-size="14" fill="#555555" text-anchor="middle">agy acp --agent 加一个 agent 名</text>
+  <text x="600" y="306" font-size="18" font-weight="bold" fill="#D55E00" text-anchor="middle">燃烧率 4 倍</text>
+  <text x="450" y="338" font-size="14" fill="#555555">用户实测 exactly 4.00 倍与约 4 倍</text>
+  <text x="450" y="360" font-size="14" fill="#555555">企业侧一例六次交替运行未复现</text>
+  <text x="450" y="392" font-size="14" fill="#D55E00">厂商员工逐字：This is intentional</text>
+  <text x="450" y="414" font-size="14" fill="#D55E00">not a regression</text>
+  <text x="450" y="446" font-size="14" fill="#555555">倍数从未官方公布，只有第三方数字</text>
+
+  <rect x="680" y="220" width="0" height="0" fill="none"/>
+  <rect x="810" y="220" width="330" height="250" rx="6" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+  <text x="975" y="250" font-size="17" font-weight="bold" fill="#1A1B1E" text-anchor="middle">分岔三：后台安全预审</text>
+  <text x="975" y="274" font-size="14" fill="#555555" text-anchor="middle">sir_flash_lite 等三级监控链</text>
+  <text x="975" y="306" font-size="18" font-weight="bold" fill="#1A1B1E" text-anchor="middle">与 --agent 无关</text>
+  <text x="830" y="338" font-size="14" fill="#555555">多数报告明确 default agent、无 --agent</text>
+  <text x="830" y="360" font-size="14" fill="#555555">单日 96 次主调用对 433 次预审</text>
+  <text x="830" y="392" font-size="14" fill="#555555">179 份日志 59% 与 9 天 53914 次调用</text>
+  <text x="830" y="424" font-size="14" fill="#555555">厂商零回应，2.6 倍为自报</text>
+  <text x="830" y="450" font-size="14" fill="#555555">/usage 里没有逐项行</text>
+
+  <text x="60" y="512" font-size="14" font-weight="bold" fill="#1A1B1E">厂商逐字给的合规出路只有两条</text>
+  <rect x="60" y="528" width="520" height="46" rx="6" fill="#D9D9D9"/>
+  <text x="80" y="558" font-size="15" fill="#1A1B1E">出路一：Gemini Enterprise 企业版账号</text>
+  <rect x="620" y="528" width="520" height="46" rx="6" fill="#D9D9D9"/>
+  <text x="640" y="558" font-size="15" fill="#1A1B1E">出路二：Google AI Studio API key</text>
+  <text x="60" y="604" font-size="14" fill="#555555">两句均逐字出自 antigravity.google/docs/faq（弯引号，厂商自述）；两条出路都不是消费者订阅价格</text>
+</svg>

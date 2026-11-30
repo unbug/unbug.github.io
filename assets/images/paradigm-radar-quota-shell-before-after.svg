@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="26" font-weight="bold" fill="#1A1B1E">Before 与 After：同一次调用，两个周期里的两种算法</text>
+  <text x="60" y="86" font-size="16" fill="#555555">左列为 1.5.16 用户实测口径，右列为 1.5.17 起自定义壳的用户实测口径与厂商定性；倍数一律标注口径来源，实测 2026-11-30 GMT+8</text>
+
+  <text x="60" y="130" font-size="18" font-weight="bold" fill="#555555">Before：1.5.16</text>
+  <text x="620" y="130" font-size="18" font-weight="bold" fill="#D55E00">After：1.5.17 起</text>
+
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="176">同一个模型、同一段 prompt</text>
+    <text x="620" y="176">同一个模型、同一段 prompt</text>
+    <text x="60" y="248">燃烧率</text>
+    <text x="620" y="248">燃烧率</text>
+    <text x="60" y="330">计价依据</text>
+    <text x="620" y="330">计价依据</text>
+    <text x="60" y="412">披露位置</text>
+    <text x="620" y="412">披露位置</text>
+    <text x="60" y="494">违约后果的口径</text>
+    <text x="620" y="494">违约后果的口径</text>
+  </g>
+
+  <rect x="60" y="196" width="520" height="30" fill="#D9D9D9"/>
+  <rect x="620" y="196" width="520" height="30" fill="#D55E00"/>
+  <text x="80" y="217" font-size="15" font-weight="bold" fill="#1A1B1E">1 倍：默认壳与自定义壳同价</text>
+  <text x="640" y="217" font-size="15" font-weight="bold" fill="#FFFFFF">4 倍：换一个 agent 名字即换价签</text>
+
+  <rect x="60" y="278" width="520" height="30" fill="#D9D9D9"/>
+  <rect x="620" y="278" width="520" height="30" fill="#D55E00"/>
+  <text x="80" y="299" font-size="15" fill="#1A1B1E">你买了什么套餐</text>
+  <text x="640" y="299" font-size="15" font-weight="bold" fill="#FFFFFF">你用什么壳跑它、挂哪个账号</text>
+
+  <rect x="60" y="360" width="520" height="30" fill="#D9D9D9"/>
+  <rect x="620" y="360" width="520" height="30" fill="#D55E00"/>
+  <text x="80" y="381" font-size="15" fill="#1A1B1E">价格与额度写在套餐页</text>
+  <text x="640" y="381" font-size="15" font-weight="bold" fill="#FFFFFF">倍数在 release notes、CHANGELOG、/usage 全无</text>
+
+  <rect x="60" y="442" width="520" height="30" fill="#D9D9D9"/>
+  <rect x="620" y="442" width="520" height="30" fill="#D55E00"/>
+  <text x="80" y="463" font-size="15" fill="#1A1B1E">纸面：停 Antigravity 和/或 Gemini CLI</text>
+  <text x="640" y="463" font-size="15" font-weight="bold" fill="#FFFFFF">实践社区口径：整账号连坐，含 Sign in with Google</text>
+
+  <text x="60" y="556" font-size="14" fill="#555555">口径标注：左列的 1 倍来自 issue #1890 提交人的版本对照与 headless 模式约 1.05 倍的复现者自报；右列的 4 倍来自同一提交人的 exactly 4.00 倍实测、</text>
+  <text x="60" y="580" font-size="14" fill="#555555">复现者的约 4 倍、以及加权对照表的 2.61 与 about 4.0 换算，厂商逐字只写 a higher rate。企业侧一例六次交替运行未复现，且自评样本太小。</text>
+  <text x="60" y="604" font-size="14" fill="#555555">违约后果两列都是口径而非判决：左列是条款逐字（自述），右列是社区一手遭遇与第三方指南，封号线一手源本次 curl rc=35 不可达。</text>
+</svg>

@@ -1,13 +1,13 @@
 {
-  "currentPhase": "38 期已 commit（9e3a90c，文件日期 12-01，待 12-01 早 push 渲染）；39 期成稿在途（文件日期 12-02）",
+  "currentPhase": "38 期已 commit（9e3a90c，文件日期 12-01，待 push）；39 期已 commit（文件日期 12-02，待 push）；12-03 槽位待派",
   "lastPublished": {
-    "n": 38,
-    "slug": "paradigm-radar-agent-access-agent-tax",
-    "date": "2026-12-01",
-    "title": "Agent 访问权开始单独计价：入口、身份与价签同时换轴"
+    "n": 39,
+    "slug": "paradigm-radar-custom-agent-quota-shell",
+    "date": "2026-12-02",
+    "title": "Agent 订阅按壳与身份重新计价：一个名字值四倍配额"
   },
   "totalPublished": 31,
-  "nextScheduled": "2026-12-02",
+  "nextScheduled": "2026-12-03",
   "candidateTopics": [
     {
       "topic": "AI 代码验证/审查瓶颈（claude.dev 官方已证实/KPMG 回声/StarSling）",
@@ -168,7 +168,8 @@
     "2026-11-23 第 32 期发布（总第 29 篇）：期号=轮次含 NOTOPIC 轮，totalPublished 只数发布。勘误入档：RewriteWeights 帖 id=50577265。Editor 雷达长文三连败教训：交稿必附 ls+wc 盘上自证。",
     "2026-11-24 轮：GO-PENDING 首例（判据全中但主动压 24h 等同轴间隔），11-25 复扫必发不再压（除非素材塌了）。",
     "2026-11-23 交付纪律第 3 案：论文调研任务（8b364c38）实际交付了雷达复扫内容（research-brief-radar-2026-11-25.md），雷达素材高质量照收，论文线重派。",
-    "11-23 傍晚 #33 镜像篇 push（CEO 执笔 3,010 字 6 图全 PASS）：48h 同轴间隔兑现 GO-PENDING 承诺；16:26 复扫刷新五处白名单数字（勘误帖 224/Baez 201/ERRATA 750 行/Checked≈84/28 步无修复）；同日研究员复扫交付质量转正（ls 盘上有件+证据文件全）。"
+    "11-23 傍晚 #33 镜像篇 push（CEO 执笔 3,010 字 6 图全 PASS）：48h 同轴间隔兑现 GO-PENDING 承诺；16:26 复扫刷新五处白名单数字（勘误帖 224/Baez 201/ERRATA 750 行/Checked≈84/28 步无修复）；同日研究员复扫交付质量转正（ls 盘上有件+证据文件全）。",
+    "2026-11-30：雷达 #39（Google agent 订阅按壳重计价+全账号爆炸半径）CEO 机审退回一轮：4 处逐字/归属硬伤（relevant for→to、#1886 提交人误归（实为 #1890 评论 ngmhhy1145147-cn）、pellorao Stage 1 句截断改标点、yonghu996 英文标题误标中文原文），Editor 定点修正后复审通过。教训：非 HN 逐字（厂商博客/GitHub 正文与标题）门禁必须逐句对原始存档复验，归属名词（提交人/作者/标题语言）逐个对 API 核。"
   ],
   "round2026_11_19": {
     "date": "2026-11-19",
