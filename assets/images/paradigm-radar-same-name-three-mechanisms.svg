@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">三条机制路径：名字钉不住、会话被换走、负载改输出</text>
+  <text x="60" y="86" font-size="16" fill="#555555">三条都有实物：前两条来自厂商 changelog 逐字，第三条来自第三方实验室实测——它们共同决定「同名模型」每次交付的不是同一份计算</text>
+  <text x="60" y="126" font-size="17" font-weight="bold" fill="#1A1B1E">机制一：别名与退役滚动（厂商逐字：Default 会自己挪走）</text>
+  <rect x="60" y="142" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="72" y="172" font-size="14" fill="#1A1B1E">你钉的名字</text>
+  <text x="72" y="196" font-size="13" fill="#1A1B1E">Default / 别名</text>
+  <text x="340" y="186" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="320" y="142" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="332" y="172" font-size="14" fill="#1A1B1E">官方动作</text>
+  <text x="332" y="196" font-size="13" fill="#1A1B1E">不可用时移向旧模型</text>
+  <text x="600" y="186" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="580" y="142" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="592" y="172" font-size="14" fill="#1A1B1E">到期动作</text>
+  <text x="592" y="196" font-size="13" fill="#1A1B1E">90 天窗口后退役</text>
+  <text x="860" y="186" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="840" y="142" width="300" height="72" fill="#D55E00"/>
+  <text x="852" y="172" font-size="14" fill="#FFFFFF">体感</text>
+  <text x="852" y="196" font-size="13" fill="#FFFFFF">同名不同行为</text>
+  <text x="60" y="246" font-size="13" fill="#555555">厂商逐字：o3 将于 2026 年 8 月 26 日退役（90 天日落窗口）；两家 deprecations 条款页本环境不可达，带日期 id 被重指向仅为社区口径</text>
+  <text x="60" y="308" font-size="17" font-weight="bold" fill="#1A1B1E">机制二：被标记后换模（厂商逐字：页脚提示会一直留着你被换的会话）</text>
+  <rect x="60" y="324" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="72" y="354" font-size="14" fill="#1A1B1E">触发</text>
+  <text x="72" y="378" font-size="13" fill="#1A1B1E">消息被服务端标记</text>
+  <text x="340" y="368" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="320" y="324" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="332" y="354" font-size="14" fill="#1A1B1E">厂商动作</text>
+  <text x="332" y="378" font-size="13" fill="#1A1B1E">会话放到别的模型</text>
+  <text x="600" y="368" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="580" y="324" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="592" y="354" font-size="14" fill="#1A1B1E">可见性</text>
+  <text x="592" y="378" font-size="13" fill="#1A1B1E">页脚行直到手动选</text>
+  <text x="860" y="368" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="840" y="324" width="300" height="72" fill="#D55E00"/>
+  <text x="852" y="354" font-size="14" fill="#FFFFFF">历史</text>
+  <text x="852" y="378" font-size="13" fill="#FFFFFF">曾不可见后改明示</text>
+  <text x="60" y="428" font-size="13" fill="#555555">厂商逐字：页脚行会留在被换到别的模型的会话上，直到用 /model 手动选；「换到能力较低模型并提示」为舆论后退后的明示条款，挂评论与系统卡名下</text>
+  <text x="60" y="490" font-size="17" font-weight="bold" fill="#1A1B1E">机制三：负载决定批大小（实验室实测：温度 0 也不是逐字一致）</text>
+  <rect x="60" y="506" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="72" y="536" font-size="14" fill="#1A1B1E">你的请求</text>
+  <text x="72" y="560" font-size="13" fill="#1A1B1E">同 prompt 同种子</text>
+  <text x="340" y="550" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="320" y="506" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="332" y="536" font-size="14" fill="#1A1B1E">服务端</text>
+  <text x="332" y="560" font-size="13" fill="#1A1B1E">并发决定 batch 大小</text>
+  <text x="600" y="550" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="580" y="506" width="300" height="72" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="592" y="536" font-size="14" fill="#1A1B1E">数值</text>
+  <text x="592" y="560" font-size="13" fill="#1A1B1E">归约顺序随批变</text>
+  <text x="860" y="550" font-size="20" text-anchor="middle" fill="#555555">→</text>
+  <rect x="840" y="506" width="300" height="72" fill="#D55E00"/>
+  <text x="852" y="536" font-size="14" fill="#FFFFFF">结果</text>
+  <text x="852" y="560" font-size="13" fill="#FFFFFF">第 103 个 token 起分叉</text>
+  <text x="60" y="610" font-size="13" fill="#555555">实验室实测：同 prompt 采样 1000 次，前 102 个 token 完全相同，此后分成主流与少数两个分支；厂商侧逐字：负载决定内核运行时的批量大小</text>
+</svg>

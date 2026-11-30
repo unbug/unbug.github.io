@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">本地为什么显得稳：稳在可审计，不在参数少</text>
+  <text x="60" y="86" font-size="16" fill="#555555">同一张表左右对照：左列变量在你手里、可归因；右列变量在厂商侧、不可见——本地不是「更聪明」，是唯一能审计的那一端</text>
+  <text x="290" y="128" font-size="17" font-weight="bold" fill="#D55E00" text-anchor="middle">本地：三项全在手</text>
+  <text x="900" y="128" font-size="17" font-weight="bold" fill="#1A1B1E" text-anchor="middle">托管端：三项全不可见</text>
+  <rect x="60" y="160" width="460" height="84" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <rect x="680" y="160" width="460" height="84" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="290" y="192" font-size="15" text-anchor="middle" fill="#1A1B1E">权重</text>
+  <text x="900" y="192" font-size="15" text-anchor="middle" fill="#555555">权重</text>
+  <text x="290" y="222" font-size="14" text-anchor="middle" fill="#D55E00">固定文件，哈希可核</text>
+  <text x="900" y="222" font-size="14" text-anchor="middle" fill="#D55E00">随时滚动，行为分批更新</text>
+  <line x1="520" y1="202" x2="680" y2="202" stroke="#D9D9D9" stroke-width="2"/>
+  <rect x="60" y="264" width="460" height="84" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <rect x="680" y="264" width="460" height="84" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="290" y="296" font-size="15" text-anchor="middle" fill="#1A1B1E">采样与上下文</text>
+  <text x="900" y="296" font-size="15" text-anchor="middle" fill="#555555">采样与上下文</text>
+  <text x="290" y="326" font-size="14" text-anchor="middle" fill="#D55E00">温度、拼什么由你定</text>
+  <text x="900" y="326" font-size="14" text-anchor="middle" fill="#D55E00">负载改变数值路径与上下文</text>
+  <line x1="520" y1="306" x2="680" y2="306" stroke="#D9D9D9" stroke-width="2"/>
+  <rect x="60" y="368" width="460" height="84" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <rect x="680" y="368" width="460" height="84" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="290" y="400" font-size="15" text-anchor="middle" fill="#1A1B1E">数值路径</text>
+  <text x="900" y="400" font-size="15" text-anchor="middle" fill="#555555">数值路径</text>
+  <text x="290" y="430" font-size="14" text-anchor="middle" fill="#D55E00">内核与量化版本已知可跑</text>
+  <text x="900" y="430" font-size="14" text-anchor="middle" fill="#D55E00">批大小随并发变，无逐字保证</text>
+  <line x1="520" y1="410" x2="680" y2="410" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="520" font-size="13" fill="#1A1B1E">直接样本（295 sessions 对照实验）：harness 与权重固定时「Every nanoGPT run found the same fix」；作者自限：更大规模重跑里差距变小且统计上不显著</text>
+  <text x="60" y="552" font-size="13" fill="#1A1B1E">限缩口径：「本地方差必然更小」缺同一 prompt 跨环境严格对照基准，本期不写成「本地必然稳定」；社区两条评论（50685860 / 50686366）为报告口径</text>
+  <text x="60" y="650" font-size="14" fill="#555555">数据来源：Hacker News items API children 全树递归口径，实测 2026-11-30 GMT+8，末轮 17:05；厂商与自述数字均已标注；全文口径以正文为准</text>
+</svg>

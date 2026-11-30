@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">数值路径的两道边界：为什么「再跑一次」不是同一份计算</text>
+  <text x="60" y="86" font-size="16" fill="#555555">边界一来自批处理实测（同 prompt 同种子也会分叉）；边界二来自量化与近似研究（同数值的两种算法），本期只用其检索摘要口径，不作为逐字</text>
+  <text x="60" y="140" font-size="17" font-weight="bold" fill="#1A1B1E">边界一：温度 0 不等于逐字一致</text>
+  <rect x="60" y="162" width="1080" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="84" y="196" font-size="15" fill="#1A1B1E">同一请求重放：并发决定批大小，批大小决定归约顺序，归约顺序决定第 103 个 token 走哪个分支</text>
+  <text x="84" y="230" font-size="15" fill="#1A1B1E">后果：托管端的「稳定复现」需要固定时段、多次采样与统计口径，单次对照不足以下结论</text>
+  <text x="84" y="272" font-size="14" fill="#D55E00">对策：固定题库 + 多轮重复 + 报告分叉率，而不是抓一次输出就定性</text>
+  <text x="60" y="366" font-size="17" font-weight="bold" fill="#1A1B1E">边界二：量化与近似继续调制输出分布</text>
+  <rect x="60" y="388" width="1080" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="84" y="422" font-size="15" fill="#1A1B1E">两篇论文的报告口径：贪心解码下批处理仍非确定；同 prompt 同种子跨硬件与系统配置输出仍可显著不同</text>
+  <text x="84" y="456" font-size="15" fill="#1A1B1E">厂商侧的「近似换速度」是主动叙事（速度收益自述），质量代价本期不代厂商定性</text>
+  <text x="84" y="498" font-size="14" fill="#D55E00">口径：这两条只有检索摘要与标题口径，本期全部不加引号，不当逐字使用</text>
+  <text x="60" y="580" font-size="15" fill="#1A1B1E">合起来的判别方式：任何「它今天变笨了」的结论，先排除这两道边界，再决定要不要谈版本与权重</text>
+  <text x="60" y="650" font-size="14" fill="#555555">数据来源：Hacker News items API children 全树递归口径，实测 2026-11-30 GMT+8，末轮 17:05；厂商与自述数字均已标注；全文口径以正文为准</text>
+</svg>

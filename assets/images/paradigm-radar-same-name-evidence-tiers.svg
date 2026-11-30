@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">静默换版：一条指控拆成四个证据层级</text>
+  <text x="60" y="86" font-size="16" fill="#555555">同一句话「同名模型背后被换了」，各成分的证据强度天差地别——厂商逐字与未证实之间隔着一条可跑与不可跑的分界线</text>
+  <rect x="60" y="116" width="252" height="352" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="150" font-size="16" font-weight="bold" fill="#D55E00">厂商逐字</text>
+  <text x="80" y="178" font-size="14" fill="#555555">干预可不可见地生效</text>
+  <text x="80" y="216" font-size="13" fill="#1A1B1E">safeguards 对用户不可见</text>
+  <text x="80" y="272" font-size="13" fill="#1A1B1E">行为更新按档位分批滚动</text>
+  <text x="80" y="328" font-size="13" fill="#1A1B1E">自述 0.03% 流量与 0.1% 组织</text>
+  <rect x="340" y="116" width="252" height="352" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="360" y="150" font-size="16" font-weight="bold" fill="#1A1B1E">员工口径</text>
+  <text x="360" y="178" font-size="14" fill="#555555">历史静默、当日否认</text>
+  <text x="360" y="216" font-size="13" fill="#1A1B1E">今日无静默降智（自述）</text>
+  <text x="360" y="272" font-size="13" fill="#1A1B1E">6 月头两天确有、已下线</text>
+  <text x="360" y="328" font-size="13" fill="#1A1B1E">触发护栏会有可见消息</text>
+  <rect x="620" y="116" width="252" height="352" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="640" y="150" font-size="16" font-weight="bold" fill="#1A1B1E">社区解读</text>
+  <text x="640" y="178" font-size="14" fill="#555555">权重说只有转述</text>
+  <text x="640" y="216" font-size="13" fill="#1A1B1E">「降级移进了权重」为解读</text>
+  <text x="640" y="272" font-size="13" fill="#1A1B1E">用户端无从区分是推论</text>
+  <text x="640" y="328" font-size="13" fill="#1A1B1E">没有任何固定题库断点</text>
+  <rect x="900" y="116" width="252" height="352" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="920" y="150" font-size="16" font-weight="bold" fill="#1A1B1E">未证实</text>
+  <text x="920" y="178" font-size="14" fill="#555555">权重替换无实测</text>
+  <text x="920" y="216" font-size="13" fill="#1A1B1E">无第三方复测出能力断点</text>
+  <text x="920" y="272" font-size="13" fill="#1A1B1E">无公开题库前后差值</text>
+  <text x="920" y="328" font-size="13" fill="#1A1B1E">不可见≠已替换权重</text>
+  <text x="60" y="506" font-size="14" font-weight="bold" fill="#1A1B1E">结论只能是两句：静默的行为更新与不可见护栏 = 厂商自述成立；同一 id 权重被悄悄替换 = 未被证实</text>
+  <text x="60" y="536" font-size="13" fill="#555555">系统卡两个百分数为厂商自述估计，分母=全量流量与组织数，限定对象是被判定为「开发前沿大模型」的请求；员工否认句与其承认句同条并存，本期不裁决</text>
+  <text x="60" y="650" font-size="14" fill="#555555">数据来源：Hacker News items API children 全树递归口径，实测 2026-11-30 GMT+8，末轮 17:05；厂商与自述数字均已标注；全文口径以正文为准</text>
+</svg>

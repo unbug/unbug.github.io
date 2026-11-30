@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">「用着用着变笨」的两层实物：模型层衰减与框架层删内容</text>
+  <text x="60" y="86" font-size="16" fill="#555555">社区把两件事混用成一句「降智」；本期分开：左边是 18 个模型的受控实测，右边是厂商自己逐字记账的 bug 族</text>
+  <rect x="60" y="116" width="520" height="440" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="84" y="150" font-size="17" font-weight="bold" fill="#D55E00">模型层：输入越长越不可靠</text>
+  <text x="84" y="182" font-size="14" fill="#1A1B1E">Chroma《Context Rot》受控评测</text>
+  <text x="84" y="210" font-size="14" fill="#1A1B1E">分母：18 个模型 × 3 类任务</text>
+  <text x="84" y="238" font-size="14" fill="#1A1B1E">逐字：performance grows increasingly</text>
+  <text x="84" y="262" font-size="14" fill="#1A1B1E">unreliable as input length grows</text>
+  <text x="84" y="300" font-size="13" fill="#555555">站内前作补刀：元凶是争抢注意力的</text>
+  <text x="84" y="324" font-size="13" fill="#555555">竞争信息，不是长度本身（角度差写明）</text>
+  <text x="84" y="404" font-size="13" fill="#1A1B1E">短输入：稳</text>
+  <rect x="300" y="391" width="80" height="16" fill="#555555"/>
+  <text x="84" y="444" font-size="13" fill="#1A1B1E">中长度：开始抖</text>
+  <rect x="300" y="431" width="200" height="16" fill="#D55E00"/>
+  <text x="84" y="484" font-size="13" fill="#1A1B1E">长输入（平均 ~113k tokens）：明显不可靠</text>
+  <rect x="300" y="471" width="240" height="16" fill="#D55E00"/>
+  <rect x="620" y="116" width="520" height="440" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="644" y="150" font-size="17" font-weight="bold" fill="#D55E00">框架层：摘要真的会丢内容</text>
+  <text x="644" y="182" font-size="14" fill="#1A1B1E">Claude Code changelog 逐字 bug 族：</text>
+  <text x="644" y="216" font-size="13" fill="#1A1B1E">v2.1.332 摘要三次超输出限制→要更短摘要</text>
+  <text x="644" y="244" font-size="13" fill="#1A1B1E">v2.1.331 压缩偶发丢失部分对话摘要</text>
+  <text x="644" y="272" font-size="13" fill="#1A1B1E">v2.1.328 自动压缩复用旧 system prompt</text>
+  <text x="644" y="310" font-size="14" fill="#555555">同族默认值也在滚：effort 沿用旧档、</text>
+  <text x="644" y="334" font-size="14" fill="#555555">默认进 auto 模式、服务端分类器扩围</text>
+  <text x="644" y="372" font-size="14" fill="#555555">effort 是有价档位，12-01 已实测性价比</text>
+  <text x="644" y="396" font-size="14" fill="#555555">边界，本期只一句对照不展开</text>
+  <text x="644" y="440" font-size="14" font-weight="bold" fill="#1A1B1E">你在第 80 轮里的上下文，是框架拼出来的</text>
+  <text x="644" y="468" font-size="14" font-weight="bold" fill="#1A1B1E">不是你第 1 轮写进去的那一份</text>
+  <text x="644" y="510" font-size="13" fill="#555555">优先级：解释「变笨」先查这两层，再谈权重</text>
+  <text x="60" y="596" font-size="13" fill="#555555">分界：左边测「模型对长度的敏感」（模型层），右边记「框架删了什么」（harness 层）；两层的对策不同——前者控长度与竞争信息，后者人工核对摘要</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">定量脊柱：千分级热帖下，伸手要证据的评论不到一成</text>
+  <text x="60" y="86" font-size="16" fill="#555555">两条热帖的全树评论规模，对照明确要求复现或审计、以及提到本地模型的评论条数（同一数据源、同一规范化口径）</text>
+  <text x="60" y="130" font-size="15" fill="#1A1B1E">主锚帖 50678901：全树评论 393</text>
+  <rect x="560" y="114" width="560" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="1130" y="130" font-size="14" font-weight="bold" fill="#1A1B1E">393</text>
+  <text x="60" y="182" font-size="15" fill="#1A1B1E">主锚帖 50678901：要求复现或审计 28/393</text>
+  <rect x="560" y="166" width="39" height="22" fill="#D55E00"/>
+  <text x="609" y="182" font-size="14" font-weight="bold" fill="#1A1B1E">28</text>
+  <text x="60" y="234" font-size="15" fill="#1A1B1E">主锚帖 50678901：提到本地模型 10/393</text>
+  <rect x="560" y="218" width="14" height="22" fill="#555555" stroke="#555555" stroke-width="1"/>
+  <text x="584" y="234" font-size="14" font-weight="bold" fill="#1A1B1E">10</text>
+  <text x="60" y="286" font-size="15" fill="#1A1B1E">指控帖 50664325：全树评论 335</text>
+  <rect x="560" y="270" width="477" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="1047" y="286" font-size="14" font-weight="bold" fill="#1A1B1E">335</text>
+  <text x="60" y="338" font-size="15" fill="#1A1B1E">指控帖 50664325：要求复现或审计 14/335</text>
+  <rect x="560" y="322" width="19" height="22" fill="#D55E00"/>
+  <text x="589" y="338" font-size="14" font-weight="bold" fill="#1A1B1E">14</text>
+  <text x="60" y="390" font-size="15" fill="#1A1B1E">指控帖 50664325：提到本地模型 4/335</text>
+  <rect x="560" y="374" width="6" height="22" fill="#555555" stroke="#555555" stroke-width="1"/>
+  <text x="576" y="390" font-size="14" font-weight="bold" fill="#1A1B1E">4</text>
+  <line x1="60" y1="452" x2="1140" y2="452" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="490" font-size="13" fill="#1A1B1E">主锚帖 393 条评论里同时触及「不可见」与「复现」两个关键词的只有 1 条；反方解释（不可复现、任务变难、长上下文）合计命中也只有 1 条</text>
+  <text x="60" y="518" font-size="13" fill="#1A1B1E">指控帖 335 条评论里该两项同样各只有 1 条；这组数字是全篇唯一允许的聚合统计，其余论断一律逐条挂出处</text>
+  <text x="60" y="554" font-size="14" fill="#555555">口径：items API 全树评论 → 剥标签、实体还原、折叠空白、弯引号转 ASCII、大小写不敏感、按评论 id 去重；issue #1890 的 50 条评论不做聚合</text>
+  <text x="60" y="650" font-size="14" fill="#555555">数据来源：Hacker News items API children 全树递归口径，实测 2026-11-30 GMT+8，末轮 17:05；厂商与自述数字均已标注；全文口径以正文为准</text>
+</svg>

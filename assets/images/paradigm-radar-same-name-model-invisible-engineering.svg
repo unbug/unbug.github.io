@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="54" font-size="30" font-weight="bold" fill="#1A1B1E">同一个模型名背后：七件不可见的服务端工程</text>
+  <text x="60" y="86" font-size="17" fill="#555555">本波热度诚实读数与本期叙事的不对称（Hacker News 全树口径，实测 2026-11-30 GMT+8，末轮 17:05）</text>
+  <text x="60" y="128" font-size="18" font-weight="bold" fill="#1A1B1E">本波八帖热度（分数 / 全树评论）：末轮 17:05 取数，票数仍在逐分钟跳</text>
+  <text x="60" y="156" font-size="15" fill="#1A1B1E">主锚定性帖 50678901</text>
+  <rect x="380" y="141" width="598" height="20" fill="#D55E00"/>
+  <text x="988" y="156" font-size="14" font-weight="bold" fill="#1A1B1E">1035 / 393</text>
+  <text x="60" y="188" font-size="15" fill="#1A1B1E">指控帖 50664325</text>
+  <rect x="380" y="173" width="473" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="863" y="188" font-size="14" font-weight="bold" fill="#1A1B1E">819 / 335</text>
+  <text x="60" y="220" font-size="15" fill="#1A1B1E">对照实验帖 50676390</text>
+  <rect x="380" y="205" width="572" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="962" y="220" font-size="14" font-weight="bold" fill="#1A1B1E">990 / 391</text>
+  <text x="60" y="252" font-size="15" fill="#1A1B1E">4 倍配额回归帖 50686688</text>
+  <rect x="380" y="237" width="365" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="755" y="252" font-size="14" font-weight="bold" fill="#1A1B1E">632 / 302</text>
+  <text x="60" y="284" font-size="15" fill="#1A1B1E">账号封禁帖 50687973</text>
+  <rect x="380" y="269" width="333" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="723" y="284" font-size="14" font-weight="bold" fill="#1A1B1E">577 / 362</text>
+  <text x="60" y="316" font-size="15" fill="#1A1B1E">近似换速度帖 50672565</text>
+  <rect x="380" y="301" width="362" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="752" y="316" font-size="14" font-weight="bold" fill="#1A1B1E">627 / 218</text>
+  <text x="60" y="348" font-size="15" fill="#1A1B1E">中间层事故公告帖 50595554</text>
+  <rect x="380" y="333" width="171" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="561" y="348" font-size="14" font-weight="bold" fill="#1A1B1E">297 / 95</text>
+  <text x="60" y="380" font-size="15" fill="#1A1B1E">静默降级证据帖 50685907</text>
+  <rect x="380" y="365" width="43" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="433" y="380" font-size="14" font-weight="bold" fill="#1A1B1E">75 / 23</text>
+  <line x1="60" y1="424" x2="1140" y2="424" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="462" font-size="18" font-weight="bold" fill="#1A1B1E">不对称的两端：叙事热、验证冷</text>
+  <rect x="60" y="482" width="520" height="96" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="510" font-size="15" font-weight="bold" fill="#D55E00">叙事端：三张千分级热帖</text>
+  <text x="80" y="536" font-size="14" fill="#1A1B1E">1035 分、990 分、819 分同日发酵</text>
+  <text x="80" y="560" font-size="13" fill="#555555">罪名：厂商静默降智——至今无固定题库断点</text>
+  <rect x="620" y="482" width="520" height="96" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="640" y="510" font-size="15" font-weight="bold" fill="#D55E00">验证端：要求复现的评论</text>
+  <text x="640" y="536" font-size="14" fill="#1A1B1E">主锚帖 28/393、指控帖 14/335</text>
+  <text x="640" y="560" font-size="13" fill="#555555">机制端：批处理非确定性有实验室实测</text>
+  <text x="60" y="612" font-size="14" fill="#555555">派生统计口径：items API JSON 评论文本规范化后按评论 id 去重计数，脚本随原始存档公开可复跑；本期仅此一组聚合数字</text>
+  <text x="60" y="650" font-size="14" fill="#555555">数据来源：Hacker News items API children 全树递归口径，实测 2026-11-30 GMT+8，末轮 17:05；厂商与自述数字均已标注；全文口径以正文为准</text>
+</svg>

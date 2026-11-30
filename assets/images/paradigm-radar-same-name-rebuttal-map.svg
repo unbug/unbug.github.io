@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" font-weight="bold" fill="#1A1B1E">反方七条：把「静默降智」拉回地面的七个方向</text>
+  <text x="60" y="86" font-size="16" fill="#555555">每条挂出处与口径标签；本栏目不裁决哪条胜出，只登记它们各自能解释什么、不能解释什么</text>
+  <rect x="60" y="116" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="150" font-size="14" font-weight="bold" fill="#D55E00">50682952 社区口径</text>
+  <text x="80" y="182" font-size="14" fill="#1A1B1E">指控大面积不可复现</text>
+  <text x="80" y="214" font-size="13" fill="#555555">长上下文里自定规则权重失当</text>
+  <rect x="440" y="116" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="460" y="150" font-size="14" font-weight="bold" fill="#D55E00">50683009 厂商员工</text>
+  <text x="460" y="182" font-size="14" fill="#1A1B1E">当日无静默、护栏有可见消息</text>
+  <text x="460" y="214" font-size="13" fill="#555555">6 月确曾静默、已下线</text>
+  <rect x="820" y="116" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="840" y="150" font-size="14" font-weight="bold" fill="#D55E00">50689485 从业者</text>
+  <text x="840" y="182" font-size="14" fill="#1A1B1E">痛点是交付质量非明示拒绝</text>
+  <text x="840" y="214" font-size="13" fill="#555555">样本为 agentic 长任务</text>
+  <rect x="60" y="296" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="330" font-size="14" font-weight="bold" fill="#D55E00">50664760 用户自述</text>
+  <text x="80" y="362" font-size="14" fill="#1A1B1E">换 serving 参数同任务两小时见效</text>
+  <text x="80" y="394" font-size="13" fill="#555555">50-90% 未复核</text>
+  <rect x="440" y="296" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="460" y="330" font-size="14" font-weight="bold" fill="#D55E00">50687893 社区口径</text>
+  <text x="460" y="362" font-size="14" fill="#1A1B1E">评测者能力悖论</text>
+  <text x="460" y="394" font-size="13" fill="#555555">裁判模型换版会污染读数</text>
+  <rect x="820" y="296" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="840" y="330" font-size="14" font-weight="bold" fill="#D55E00">厂商逐字 changelog</text>
+  <text x="840" y="362" font-size="14" fill="#1A1B1E">基准更好且输出更短</text>
+  <text x="840" y="394" font-size="13" fill="#555555">「变笨」可能是变短的怀旧体感</text>
+  <rect x="60" y="476" width="320" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="510" font-size="14" font-weight="bold" fill="#D55E00">厂商逐字公告</text>
+  <text x="80" y="542" font-size="14" fill="#1A1B1E">中间层在改数据政策</text>
+  <text x="80" y="574" font-size="13" fill="#555555">125 端点移出 ZDR、3 卖方下架</text>
+  <rect x="440" y="476" width="700" height="150" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="460" y="510" font-size="15" font-weight="bold" fill="#D55E00">本期取法</text>
+  <text x="460" y="540" font-size="14" fill="#1A1B1E">重心放「不可复现 + 机制清单」，不替罪名站队；</text>
+  <text x="460" y="566" font-size="14" fill="#1A1B1E">反方也不能反推出「一切正常」——机制三在托管端依然成立。</text>
+</svg>
