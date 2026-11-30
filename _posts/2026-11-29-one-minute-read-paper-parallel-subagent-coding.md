@@ -35,7 +35,7 @@ description: "UIUC 实测并行子代理写代码：随机抽题通过率只抬 
 
 每设置 `1` 到 `3` 跑、`30` 题中 `10` 题增益换号，意味着「`1` 到 `5` 个百分点」是噪声量级的方向差。数字要连着局限读：作者自认「so their cost figures compare token use rather than price」：成本按 token 用量折算牌价，不是真实账单。仓库口径也要写清：abs 页挂了 `github.com/cogito233/subagent-study` 的链接，发稿前实测（2026-11-27）该地址返回 `404`，本文不写「已开源」。此外这是单一实验室（UIUC 三人）、主跑单一 harness（Codex CLI）的结果，外推宜谨慎。
 
-它和站内[《子 agent 别写总结，直接交证据》]({{ site.baseurl }}/one-minute-read-paper-persistent-retrieval-subagent/})接上：那篇测「派子代理时怎么传话更省钱」（回传原始证据比改写总结省 `43.3%` token），这一篇测「值不值得派」。与[《标价之外，Harness 替你买了什么》]({{ site.baseurl }}/paradigm-radar-agent-hidden-cost/})成对照：那期量 harness 记在账外的开销，这一篇量用户主动开启的开销。
+它和站内[《子 agent 别写总结，直接交证据》]({{ site.baseurl }}/one-minute-read-paper-persistent-retrieval-subagent/)接上：那篇测「派子代理时怎么传话更省钱」（回传原始证据比改写总结省 `43.3%` token），这一篇测「值不值得派」。与[《标价之外，Harness 替你买了什么》]({{ site.baseurl }}/paradigm-radar-agent-hidden-cost/)成对照：那期量 harness 记在账外的开销，这一篇量用户主动开启的开销。
 
 ## References
 - [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction (arXiv:2611.33893)][paper1-url]

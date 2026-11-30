@@ -28,7 +28,7 @@ ITSM Complex 消融把两个机制拆开定价（每题均值）：去掉「直�
 
 ![三种检索架构的每题成本与消融代价对比]({{ site.baseurl }}/assets/images/persistent-retrieval-subagent.svg)
 
-与站内[《像查性能热点一样查智能体的开销》]({{ site.baseurl }}/one-minute-read-paper-agent-pprof-semantic-stack/})不同：那篇是用 profiler 对已跑轨迹做开销归因，这篇是在架构层面比较三种检索外包姿势的选型，两者不在同一轴上。
+与站内[《像查性能热点一样查智能体的开销》]({{ site.baseurl }}/one-minute-read-paper-agent-pprof-semantic-stack/)不同：那篇是用 profiler 对已跑轨迹做开销归因，这篇是在架构层面比较三种检索外包姿势的选型，两者不在同一轴上。
 
 ## References
 - [Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency][paper1-url]

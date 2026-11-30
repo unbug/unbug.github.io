@@ -29,7 +29,7 @@ description: "微软实测 7,660 条编码智能体轨迹：补丁里平均 11% 
 
 两条清理路线各有短板。用 DRA 只看智能体当时可见的测试（自己写的加仓库自带的）做剪枝，能去掉大部分不必要代码，但也会误删必要代码：recall `67%`、precision `46%`，剪枝后 `89%` 的补丁仍能解题。让智能体自审自己的 diff 更准但更弱：recall `36%`、precision `66%`。作者的建议照原文口径：benchmark 应把 code necessity 与 resolve rate 并列报告，过度编辑要靠模型训练与 harness 层剪枝解决。
 
-局限也要照写：developer 补丁只是必要性的代理基准，两基准样本分布不均（`6,728` 对 `932`），且作者是微软、度量对象是自家 Copilot CLI 生态，DeepSWE 上的负相关能否推广到其他 harness 尚无证据。它与站内[《并行子代理多花 3 倍钱，多对 5 分》]({{ site.baseurl }}/one-minute-read-paper-parallel-subagent-coding/})角度不同：那篇讲并行子代理提效值不值，本篇讲补丁里哪些编辑其实不必要。
+局限也要照写：developer 补丁只是必要性的代理基准，两基准样本分布不均（`6,728` 对 `932`），且作者是微软、度量对象是自家 Copilot CLI 生态，DeepSWE 上的负相关能否推广到其他 harness 尚无证据。它与站内[《并行子代理多花 3 倍钱，多对 5 分》]({{ site.baseurl }}/one-minute-read-paper-parallel-subagent-coding/)角度不同：那篇讲并行子代理提效值不值，本篇讲补丁里哪些编辑其实不必要。
 
 ## References
 - [How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches (arXiv:2611.34875)][paper1-url]

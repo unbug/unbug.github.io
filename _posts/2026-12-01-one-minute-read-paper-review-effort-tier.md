@@ -23,7 +23,7 @@ trustmybot 的预注册论文[《AI Code Reviewer 需要多少 Effort？》][pap
 
 ## 没有哪档是强闸门，研究边界也要照写
 
-「档位选对了就安全」的读法要立刻堵住：论文自述每档至少放过 `45%` 的错误补丁（false success `.45` 对 `.67` 到 `.51` 对 `.78`），档位只是省钱与判准之间的权衡，不是质量闸门，「越低档越好」与「AI 审查不可用」两个结论口径都不成立。站内[《大厂圈地AI评审，PR排队分诊层还空着》]({{ site.baseurl }}/innovation-brief-pr-review-triage-gap/)查的是评审环节哪层还没被专利圈地（专利面），本篇量的是审查器 effort 档位开多高最划算（实证面）。与站内[《编码智能体的补丁里有多少多余编辑》]({{ site.baseurl }}/one-minute-read-paper-agent-unneeded-edits/})也互补：那篇讲补丁里哪些编辑不必要，本篇讲审查器判得准不准、值不值。限制须照论文口径写全：标签非真值——SWE-ABS 测试源自官方修复且部分由模型生成，无独立标注者复核；研究只覆盖功能性失败，不涉及安全、性能、设计反馈的质量；CLI 不上报实际 effort 档位，档位交付依赖运行前请求捕获与行为差异；样本是 Django 单栈，SWE-bench Verified 议题均在 `2024` 年前，外推未验证。作为对照，公开基线 SWE-ABS 对其前 `30` 名 agent 的通过补丁只拒掉 `19.78%`——连专门造的审查闸门也拦不住多少，「靠某一档审查兜底」在两类证据里都不成立。
+「档位选对了就安全」的读法要立刻堵住：论文自述每档至少放过 `45%` 的错误补丁（false success `.45` 对 `.67` 到 `.51` 对 `.78`），档位只是省钱与判准之间的权衡，不是质量闸门，「越低档越好」与「AI 审查不可用」两个结论口径都不成立。站内[《大厂圈地AI评审，PR排队分诊层还空着》]({{ site.baseurl }}/innovation-brief-pr-review-triage-gap/)查的是评审环节哪层还没被专利圈地（专利面），本篇量的是审查器 effort 档位开多高最划算（实证面）。与站内[《编码智能体的补丁里有多少多余编辑》]({{ site.baseurl }}/one-minute-read-paper-agent-unneeded-edits/)也互补：那篇讲补丁里哪些编辑不必要，本篇讲审查器判得准不准、值不值。限制须照论文口径写全：标签非真值——SWE-ABS 测试源自官方修复且部分由模型生成，无独立标注者复核；研究只覆盖功能性失败，不涉及安全、性能、设计反馈的质量；CLI 不上报实际 effort 档位，档位交付依赖运行前请求捕获与行为差异；样本是 Django 单栈，SWE-bench Verified 议题均在 `2024` 年前，外推未验证。作为对照，公开基线 SWE-ABS 对其前 `30` 名 agent 的通过补丁只拒掉 `19.78%`——连专门造的审查闸门也拦不住多少，「靠某一档审查兜底」在两类证据里都不成立。
 
 ## References
 - [How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches (arXiv:2611.33639)][paper1-url]
