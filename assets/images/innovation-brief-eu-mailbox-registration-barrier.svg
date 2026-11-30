@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="60" font-size="32" font-weight="bold" fill="#1A1B1E">注册 25 国，杀死 €1 邮箱小生意</text>
+  <text x="60" y="94" font-size="18" fill="#555555">热度与取证均为 2026-11-30 GMT+8 实测；厂商数字一律标自述</text>
+
+  <text x="60" y="146" font-size="21" font-weight="bold" fill="#1A1B1E">上：主锚热度与取证面（Hacker News 全树口径）</text>
+  <text x="60" y="186" font-size="18" fill="#555555">50690685 Why I can't sell you a €1 email inbox</text>
+  <rect x="560" y="168" width="330" height="26" rx="4" fill="#D55E00"/>
+  <text x="902" y="188" font-size="19" font-weight="bold" fill="#D55E00">697 分 / 313 评论</text>
+  <text x="60" y="222" font-size="18" fill="#555555">当日复测 697 / 313（起测 685 / 311）；原文 jannis.io 直连 200 逐字可引</text>
+  <text x="60" y="256" font-size="18" fill="#555555">EUR-Lex 202 且 0 字节、RIS 503、Posteo 403：官方条款正文零到手</text>
+
+  <text x="60" y="312" font-size="21" font-weight="bold" fill="#1A1B1E">中：卡点是注册，不是技术（均当事厂商自述）</text>
+  <text x="60" y="352" font-size="18" fill="#555555">结账页问卷 23 人愿付每月 €1 至 €3、多数选 €1；罚款上限 700 万欧元或 1.4%</text>
+  <rect x="60" y="372" width="180" height="40" rx="4" fill="#1A1B1E"/>
+  <text x="150" y="398" font-size="19" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1 次注册</text>
+  <text x="276" y="398" font-size="22" fill="#555555">vs</text>
+  <rect x="336" y="372" width="180" height="40" rx="4" fill="#D55E00"/>
+  <text x="426" y="398" font-size="19" font-weight="bold" text-anchor="middle" fill="#FFFFFF">25 次注册</text>
+  <text x="552" y="398" font-size="18" fill="#555555">按有客户的成员国逐一登记；个体户罚款即个人责任</text>
+
+  <text x="60" y="458" font-size="21" font-weight="bold" fill="#1A1B1E">下：出口与缺口</text>
+  <text x="60" y="498" font-size="18" fill="#555555">Stalwart / Mailcow 一下午搭完（评论 50692640）；真门槛是 IP 信誉与反向 DNS</text>
+  <text x="60" y="532" font-size="18" fill="#555555">逐国注册代理为本期推论、无既有厂商；Google Patents 检索面今日不可用、零公开号</text>
+
+  <rect x="60" y="560" width="1080" height="2" fill="#D9D9D9"/>
+  <text x="60" y="598" font-size="19" font-weight="bold" fill="#1A1B1E">结论：软件不是墙，逐国注册与个人责任才是；先做国别清单与注册表填写的工具位</text>
+</svg>
