@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="31" font-weight="bold" fill="#1A1B1E">Agent 光做决定就花掉四成钱</text>
+  <text x="60" y="92" font-size="18" fill="#555555">arXiv 2611.32365v1（Talkdesk，2026-11-24）；成本均为 reference tariff 牌价，不是发票</text>
+
+  <text x="60" y="150" font-size="21" font-weight="bold" fill="#1A1B1E">左：D01 基准成本构成（分母为匹配 Sol 对照组）</text>
+  <rect x="60" y="176" width="484" height="52" rx="4" fill="#D55E00"/>
+  <rect x="548" y="176" width="656" height="52" rx="4" fill="#D9D9D9"/>
+  <text x="302" y="209" font-size="22" font-weight="bold" text-anchor="middle" fill="#FFFFFF">控制 42.5%</text>
+  <text x="876" y="209" font-size="22" font-weight="bold" text-anchor="middle" fill="#1A1B1E">生成 57.5%</text>
+  <text x="60" y="264" font-size="18" fill="#555555">另两个口径：输入 token 占 66.5%，耗时占 19.4%（路由请求时长和 / session time）</text>
+  <text x="60" y="296" font-size="18" fill="#555555">「四成」只能指成本；三个口径不可互换</text>
+
+  <text x="60" y="358" font-size="21" font-weight="bold" fill="#1A1B1E">右：整程成本降幅对比（层级差两个数量级）</text>
+  <rect x="60" y="384" width="520" height="46" rx="4" fill="#1A1B1E"/>
+  <text x="596" y="414" font-size="24" font-weight="bold" fill="#1A1B1E">49.6%</text>
+  <text x="60" y="454" font-size="18" fill="#555555">换 Jev 专用决策模型做全路由：耗时同降 33.2%，paired-bootstrap 区间 42.9% 至 56.3%</text>
+
+  <rect x="60" y="486" width="19" height="46" rx="4" fill="#D55E00"/>
+  <text x="95" y="516" font-size="24" font-weight="bold" fill="#D55E00">1.8%</text>
+  <text x="60" y="566" font-size="18" fill="#555555">只把存在性检查门换便宜：门成本省 97.6%，但门只占基准 3.0%，整程只降 1.8%</text>
+
+  <text x="60" y="604" font-size="18" fill="#555555">480 个有效运行 = 470 完成 + 10 撞请求上限；作者自述仓库发表后才公开（发稿前 API 实测 404）</text>
+</svg>
