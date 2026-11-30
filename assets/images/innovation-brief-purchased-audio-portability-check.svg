@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">已购音频取不回，取回体检成了小生意</text>
+  <text x="60" y="96" font-size="19" fill="#555555">变更发生于 2026-08-11（社区 Wiki 转述），热度爆在 2026-11-28，滞后约 3.5 个月</text>
+
+  <text x="60" y="150" font-size="22" font-weight="bold" fill="#1A1B1E">上：事件热度（Hacker News 分值 / 全树评论，实测 2026-11-30）</text>
+  <text x="60" y="196" font-size="18" fill="#555555">50676723 Audible removes download option（主锚）</text>
+  <rect x="470" y="178" width="560" height="26" rx="4" fill="#D55E00"/>
+  <text x="1036" y="198" font-size="20" font-weight="bold" fill="#D55E00">1484 分 / 555 评论</text>
+  <text x="60" y="244" font-size="18" fill="#555555">50670757 Michael Nielsen 自己下架神经网络书（同题对照）</text>
+  <rect x="470" y="226" width="320" height="26" rx="4" fill="#D9D9D9"/>
+  <text x="802" y="246" font-size="20" font-weight="bold" fill="#555555">679 分 / 491 评论</text>
+  <text x="60" y="292" font-size="18" fill="#555555">一条是厂商收走取回通道，一条是作者自己撤下；口径同为 items API 全树递归</text>
+
+  <text x="60" y="356" font-size="22" font-weight="bold" fill="#1A1B1E">中：555 条评论里的工具密度（脚本复算，不区分大小写、按评论去重）</text>
+  <text x="60" y="402" font-size="18" fill="#555555">命中任一取回工具名的评论条数</text>
+  <rect x="470" y="384" width="336" height="26" rx="4" fill="#D55E00"/>
+  <text x="818" y="404" font-size="20" font-weight="bold" fill="#D55E00">60 条 / 占 10.8%</text>
+  <text x="60" y="450" font-size="18" fill="#555555">词频：Libation 34、Audiobookshelf 28、Downpour 9、OpenAudible 7、Calibre 6</text>
+
+  <text x="60" y="502" font-size="22" font-weight="bold" fill="#1A1B1E">下：开源取回栈（GitHub API 实测 2026-11-30）</text>
+  <text x="60" y="540" font-size="18" fill="#555555">Libation 6541 星、GPL-3.0、最近 push 2026-11-18</text>
+  <text x="600" y="540" font-size="18" fill="#555555">audible-cli 827 星、audible-activator 1078 星已停</text>
+
+  <line x1="60" y1="572" x2="1140" y2="572" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="608" font-size="19" fill="#1A1B1E">结论：取回体检报告与通道监控起步远低于 2 万元，1 人 4 周内可交付；Google Patents 检索面今日不可用，本期零公开号</text>
+</svg>

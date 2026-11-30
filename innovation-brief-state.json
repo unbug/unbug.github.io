@@ -1,14 +1,14 @@
 {
-  "currentPhase": "44 期已 push（12-01 文件日期，待 12-01 早 push 渲染）；45 期已 commit（12-02 文件日期，待 push）；41-45 期均走非专利赛道（GP 检索面持续不可用），coveredPatentFamilies 维持 182",
+  "currentPhase": "45 期已 commit（12-02 文件日期，待 push）；46 期已 commit（12-03 文件日期，待 push）；41-46 期均走非专利赛道（GP 检索面持续不可用），coveredPatentFamilies 维持 182",
   "lastPublished": {
-    "n": 45,
-    "slug": "innovation-brief-eu-mailbox-registration-barrier",
-    "date": "2026-12-02",
-    "title": "注册 25 国，杀死 €1 邮箱小生意",
+    "n": 46,
+    "slug": "innovation-brief-purchased-audio-portability-check",
+    "date": "2026-12-03",
+    "title": "已购音频取不回，取回体检成了小生意",
     "patents": []
   },
-  "totalPublished": 45,
-  "nextScheduled": "2026-12-03",
+  "totalPublished": 46,
+  "nextScheduled": "2026-12-04",
   "coveredPatentFamilies": [
     "AU2022273947",
     "AU2026906209A0",
