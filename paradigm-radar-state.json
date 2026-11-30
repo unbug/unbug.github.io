@@ -1,13 +1,13 @@
 {
-  "currentPhase": "38 期已 commit（9e3a90c，文件日期 12-01，待 push）；39 期已 commit（文件日期 12-02，待 push）；12-03 槽位待派",
+  "currentPhase": "40 期已 commit（3ab5f40，文件日期 12-03，待 push）；41 期成稿修订在途（文件日期 12-04）",
   "lastPublished": {
-    "n": 39,
-    "slug": "paradigm-radar-custom-agent-quota-shell",
-    "date": "2026-12-02",
-    "title": "Agent 订阅按壳与身份重新计价：一个名字值四倍配额"
+    "n": 40,
+    "slug": "paradigm-radar-decision-model-lineage",
+    "date": "2026-12-03",
+    "title": "审查员的血统：17 个在用决策模型继承了同一条基座"
   },
   "totalPublished": 31,
-  "nextScheduled": "2026-12-03",
+  "nextScheduled": "2026-12-04",
   "candidateTopics": [
     {
       "topic": "AI 代码验证/审查瓶颈（claude.dev 官方已证实/KPMG 回声/StarSling）",
