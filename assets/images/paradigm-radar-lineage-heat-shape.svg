@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="25" font-weight="bold" fill="#1A1B1E">热度不高，到场者却不少：主锚 109 分 vs 同窗 5 到 7 倍</text>
+  <text x="60" y="84" font-size="15" fill="#555555">Hacker News 全树口径（children 递归计数），逐条 api/v1/items 实测 2026-11-30 GMT+8，发稿前末轮复测（实测 17:2x GMT+8）；条形按分数等比</text>
+
+  <text x="60" y="128" font-size="18" font-weight="bold" fill="#1A1B1E">A. 主锚与同窗避让线（分数 / 全树评论）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="166">主锚：血统帖 50688934</text>
+    <text x="60" y="204">避让线：计价层帖 50686688</text>
+    <text x="60" y="242">避让线：迁移指南帖 50693315</text>
+    <text x="60" y="280">避让线：邮箱成本帖 50690685</text>
+  </g>
+  <rect x="430" y="150" width="112" height="22" fill="#D55E00"/>
+  <rect x="430" y="188" width="457" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="430" y="226" width="398" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="430" y="264" width="600" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="14" font-weight="bold" fill="#1A1B1E">
+    <text x="552" y="167">109 / 90</text>
+    <text x="897" y="205">632 / 302</text>
+    <text x="838" y="243">551 / 273</text>
+    <text x="1040" y="281">834 / 345</text>
+  </g>
+  <text x="60" y="316" font-size="14" fill="#555555">漂移实录（主锚四轮）：108/89 → 108/89 → 109/89 → 109/90；避让线末轮全部高于主锚，本期零素材交集，仅作对照</text>
+
+  <line x1="60" y1="346" x2="1140" y2="346" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="388" font-size="18" font-weight="bold" fill="#1A1B1E">B. 一个 109 分帖子的到场者构成（全部挂 comment id）</text>
+  <rect x="60" y="410" width="255" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="78" y="440" font-size="15" font-weight="bold" fill="#D55E00">发文方本人</text>
+  <text x="78" y="468" font-size="14" fill="#1A1B1E">CTO 下场贴集合入口</text>
+  <text x="78" y="492" font-size="14" fill="#1A1B1E">50691719、50694027</text>
+  <text x="78" y="520" font-size="13" fill="#555555">逐字自报身份</text>
+  <text x="78" y="544" font-size="13" fill="#555555">并回怼质疑者</text>
+
+  <rect x="335" y="410" width="255" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="353" y="440" font-size="15" font-weight="bold" fill="#D55E00">同级模型维护者</text>
+  <text x="353" y="468" font-size="14" fill="#1A1B1E">自称换基座训出更好</text>
+  <text x="353" y="492" font-size="14" fill="#1A1B1E">50690695</text>
+  <text x="353" y="520" font-size="13" fill="#555555">血统不是宿命</text>
+  <text x="353" y="544" font-size="13" fill="#555555">自称未经第三方复核</text>
+
+  <rect x="610" y="410" width="255" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="628" y="440" font-size="15" font-weight="bold" fill="#D55E00">方法论质疑方</text>
+  <text x="628" y="468" font-size="14" fill="#1A1B1E">问测法、要 eval</text>
+  <text x="628" y="492" font-size="14" fill="#1A1B1E">50690067、50690484</text>
+  <text x="628" y="520" font-size="13" fill="#555555">闸门只做二分类</text>
+  <text x="628" y="544" font-size="13" fill="#555555">语料偏见影响几何未证</text>
+
+  <rect x="885" y="410" width="255" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="903" y="440" font-size="15" font-weight="bold" fill="#D55E00">社区自验者</text>
+  <text x="903" y="468" font-size="14" fill="#1A1B1E">自行核对数据集后道歉</text>
+  <text x="903" y="492" font-size="14" fill="#1A1B1E">50691381</text>
+  <text x="903" y="520" font-size="13" fill="#555555">原文在 HF 本环境不可达</text>
+  <text x="903" y="544" font-size="13" fill="#555555">本期无法复核其结论</text>
+
+  <text x="60" y="612" font-size="14" fill="#555555">读的人少、被点名的人多：注意力总量与注意力密度在本期背离，这是供应链议题的形状</text>
+</svg>

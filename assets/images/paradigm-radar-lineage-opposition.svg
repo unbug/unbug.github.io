@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="25" font-weight="bold" fill="#1A1B1E">反方八条：每一条都挂着 comment id</text>
+  <text x="60" y="80" font-size="15" fill="#555555">全部出自 Hacker News 讨论帖 50688934（全树 90 评论，实测 2026-11-30 GMT+8 末轮）；本图只登记质疑方向</text>
+
+  <g font-size="14">
+    <rect x="60" y="106" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="78" y="134" font-weight="bold" fill="#D55E00">1 方法论追问</text>
+    <text x="78" y="160" fill="#1A1B1E">50690067 问怎么测、哪些领域有偏见</text>
+    <text x="78" y="182" fill="#555555">50689445：闸门只做二分类，语料偏见影响未证</text>
+
+    <rect x="620" y="106" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="638" y="134" font-weight="bold" fill="#D55E00">2 要 eval</text>
+    <text x="638" y="160" fill="#1A1B1E">50690484：工作负载敏感就该自己有 eval</text>
+    <text x="638" y="182" fill="#555555">裁判权收回自家负载，不信任何偏见分</text>
+
+    <rect x="60" y="206" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="78" y="234" font-weight="bold" fill="#D55E00">3 美国偏见呢</text>
+    <text x="78" y="260" fill="#1A1B1E">50689455、50689752、50689949、50690431</text>
+    <text x="78" y="282" fill="#555555">凭什么一种国家偏见算事故，另一种算文化</text>
+
+    <rect x="620" y="206" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="638" y="234" font-weight="bold" fill="#D55E00">4 这是审查不是立场</text>
+    <text x="638" y="260" fill="#1A1B1E">50690681、50690799、50690189</text>
+    <text x="638" y="282" fill="#555555">要求用「审查」这个词，并要求承认偏见</text>
+
+    <rect x="60" y="306" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="78" y="334" font-weight="bold" fill="#D55E00">5 修补生意本身是靶子</text>
+    <text x="78" y="360" fill="#1A1B1E">50689787：本该是开源学术项目</text>
+    <text x="78" y="382" fill="#555555">卖方是 VC 资助公司，护栏无用论互为营销</text>
+
+    <rect x="620" y="306" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="638" y="334" font-weight="bold" fill="#D55E00">6 去偏见掉过点</text>
+    <text x="638" y="360" fill="#1A1B1E">50689846：上一轮同类尝试分数大跌</text>
+    <text x="638" y="382" fill="#555555">敏感问题照样拒答，修补并非无风险</text>
+
+    <rect x="60" y="406" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="78" y="434" font-weight="bold" fill="#D55E00">7 讽刺与「该不该拦」</text>
+    <text x="78" y="460" fill="#1A1B1E">50693884 批评论区 propaganda</text>
+    <text x="78" y="482" fill="#555555">50690090：这类文章也该被拦（支线不展开）</text>
+
+    <rect x="620" y="406" width="520" height="82" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+    <text x="638" y="434" font-weight="bold" fill="#D55E00">8 社区自验后道歉</text>
+    <text x="638" y="460" fill="#1A1B1E">50691381：到数据集核对同一条配对再道歉</text>
+    <text x="638" y="482" fill="#555555">其看到的原文在 HF，本环境无法复核</text>
+  </g>
+
+  <line x1="60" y1="520" x2="1140" y2="520" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="562" font-size="15" fill="#1A1B1E">同帖两条「替代解释」也在场：50690695 自称同一配方换 Google 基座训出更好的同级模型；</text>
+  <text x="60" y="590" font-size="15" fill="#1A1B1E">50691279 逐字提醒一手与二手来源之差——本期把它当作这篇文章的读法说明。</text>
+  <text x="60" y="638" font-size="15" font-weight="bold" fill="#D55E00">8 条反方没有一条被厂商回应；厂商在帖内的全部发言是贴集合入口与一句回怼</text>
+</svg>

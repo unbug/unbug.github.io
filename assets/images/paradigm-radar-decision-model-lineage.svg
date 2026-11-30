@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="27" font-weight="bold" fill="#1A1B1E">审查员的血统：17 个决策模型、一发补丁、没人记账</text>
+  <text x="60" y="84" font-size="15" fill="#555555">AI 范式雷达 第 40 期 · 全部数字实测 2026-11-30 GMT+8 · 偏见数字全部为 Hirundo 自述</text>
+
+  <text x="60" y="126" font-size="18" font-weight="bold" fill="#1A1B1E">热度诚实读数（Hacker News 全树口径，发稿前末轮复测（实测 17:2x GMT+8），同窗条发稿后仍在跳）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="162">本期主锚 50688934（挂帖约 25 小时）</text>
+    <text x="60" y="196">同窗避让线 50686688（雷达 39 已写轴）</text>
+    <text x="60" y="230">同窗避让线 50693315</text>
+    <text x="60" y="264">同窗避让线 50690685</text>
+  </g>
+  <rect x="470" y="146" width="112" height="22" fill="#D55E00"/>
+  <rect x="470" y="180" width="457" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="470" y="214" width="398" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="470" y="248" width="600" height="22" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <text x="592" y="163" font-size="15" font-weight="bold" fill="#1A1B1E">109 分 / 全树 90 评论</text>
+  <g font-size="14" fill="#555555">
+    <text x="937" y="197" text-anchor="end">632 分 / 全树 302 评论</text>
+    <text x="878" y="231" text-anchor="end">551 分 / 全树 273 评论</text>
+    <text x="1080" y="265" text-anchor="end">834 分 / 全树 345 评论</text>
+  </g>
+
+  <line x1="60" y1="304" x2="1140" y2="304" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="344" font-size="18" font-weight="bold" fill="#1A1B1E">三层实物在同一旬各自到齐（10-26 → 11-29 → 12-03）</text>
+  <rect x="60" y="366" width="340" height="200" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="396" font-size="16" font-weight="bold" fill="#D55E00">血统层</text>
+  <text x="80" y="426" font-size="14" fill="#1A1B1E">17 个在用决策模型</text>
+  <text x="80" y="450" font-size="14" fill="#1A1B1E">归到 5 条 Qwen 基座</text>
+  <text x="80" y="474" font-size="14" fill="#1A1B1E">中国相关审查被继承</text>
+  <text x="80" y="502" font-size="13" fill="#555555">偏见分差全部为自述</text>
+  <text x="80" y="526" font-size="13" fill="#555555">HF 本环境不可达</text>
+
+  <rect x="430" y="366" width="340" height="200" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="450" y="396" font-size="16" font-weight="bold" fill="#D55E00">修补层</text>
+  <text x="450" y="426" font-size="14" fill="#1A1B1E">1 发适配器按基座分发</text>
+  <text x="450" y="450" font-size="14" fill="#1A1B1E">自述 bias 降 46-82%</text>
+  <text x="450" y="474" font-size="14" fill="#1A1B1E">110520 条基准不掉点</text>
+  <text x="450" y="502" font-size="13" fill="#555555">卖方 = 发文方本人公司</text>
+  <text x="450" y="526" font-size="13" fill="#555555">9 月先建基准后卖补丁</text>
+
+  <rect x="800" y="366" width="340" height="200" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="820" y="396" font-size="16" font-weight="bold" fill="#D55E00">采购层</text>
+  <text x="820" y="426" font-size="14" fill="#1A1B1E">决策步骤占成本 42.5%</text>
+  <text x="820" y="450" font-size="14" fill="#1A1B1E">换专用模型整程降 49.6%</text>
+  <text x="820" y="474" font-size="14" fill="#1A1B1E">只换一个便宜门降 1.8%</text>
+  <text x="820" y="502" font-size="13" fill="#555555">Talkdesk 论文自述 12-03</text>
+  <text x="820" y="526" font-size="13" fill="#555555">「换谁的模型」无人记账</text>
+</svg>

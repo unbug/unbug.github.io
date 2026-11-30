@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="25" font-weight="bold" fill="#1A1B1E">先例只有 35 天，决策层只有一个头</text>
+  <text x="60" y="80" font-size="15" fill="#555555">同一旬三份互不隶属的实物各自到齐；GitHub 数字 api.github.com 实测 2026-11-30 GMT+8（末轮与首采两轮一致）</text>
+
+  <line x1="100" y1="150" x2="1100" y2="150" stroke="#555555" stroke-width="2"/>
+  <circle cx="170" cy="150" r="8" fill="#D55E00"/>
+  <circle cx="600" cy="150" r="8" fill="#D55E00"/>
+  <circle cx="1030" cy="150" r="8" fill="#D55E00"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="170" y="122" text-anchor="middle">10-26 先例</text>
+    <text x="600" y="122" text-anchor="middle">11-29 血统帖与补丁</text>
+    <text x="1030" y="122" text-anchor="middle">12-03 采购论文</text>
+  </g>
+  <g font-size="13" fill="#555555">
+    <text x="170" y="186" text-anchor="middle">Schneier 博客转载研究</text>
+    <text x="170" y="212" text-anchor="middle">自称首次证明偏见长在权重里</text>
+    <text x="170" y="238" text-anchor="middle">博主留问：怎么去掉的</text>
+    <text x="600" y="186" text-anchor="middle">Hirundo 发帖（HN 109 分）</text>
+    <text x="600" y="212" text-anchor="middle">17 个在用型号血统表</text>
+    <text x="600" y="238" text-anchor="middle">按基座分发的可下载补丁</text>
+    <text x="1030" y="186" text-anchor="middle">Talkdesk 论文（站内已成稿）</text>
+    <text x="1030" y="212" text-anchor="middle">决策步骤占成本 42.5%</text>
+    <text x="1030" y="238" text-anchor="middle">换专用模型整程降 49.6%</text>
+  </g>
+  <text x="60" y="292" font-size="14" fill="#1A1B1E">社区侧接线：50689781 在讨论串里把 10-26 那篇先例贴了回来；先例没有闸门岗位层、没有血统表、没有补丁</text>
+
+  <line x1="60" y1="322" x2="1140" y2="322" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="364" font-size="17" font-weight="bold" fill="#1A1B1E">生态快照（不做增长曲线）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="402">vllm-project/semantic-router（星数）</text>
+    <text x="60" y="436">jaredpalmer/kev（星数）</text>
+    <text x="60" y="470">mizorewww/laya-mlx（星数）</text>
+  </g>
+  <rect x="430" y="386" width="386" height="20" fill="#D55E00"/>
+  <rect x="430" y="420" width="597" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="430" y="454" width="419" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="14" font-weight="bold" fill="#1A1B1E">
+    <text x="826" y="402">6589</text>
+    <text x="1037" y="436">10170</text>
+    <text x="859" y="470">7139</text>
+  </g>
+  <g font-size="13" fill="#555555">
+    <text x="60" y="508">决策层仓：forks 1162、open issues 686、最近推送 2026-11-30（当日仍在动）</text>
+    <text x="60" y="534">搜索 vllm semantic router decision layer 返回 total_count 1：头部几乎只有一个项目</text>
+    <text x="60" y="560">Hirundo-io/china-bench：0 星，created 与 pushed 同为 2026-09-01（当日停更）——先有基准、后有商品</text>
+    <text x="60" y="586">被点名其余厂商：4 个 GitHub org 实测 404，模型仓不可查；两家可达 org 均未回应点名</text>
+  </g>
+  <text x="60" y="632" font-size="14" font-weight="bold" fill="#D55E00">血统风险与修补需求，在同一条只有头部一个项目的决策层上交汇</text>
+</svg>

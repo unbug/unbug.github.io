@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="25" font-weight="bold" fill="#1A1B1E">一发修一串：17 个在用型号归拢到 5 条 Qwen 基座</text>
+  <text x="60" y="80" font-size="15" fill="#555555">左列为被点名型号与偏见分差，中列为基座，右列为 Hirundo 自述的修补效果；全部数字未经第三方复核</text>
+
+  <text x="60" y="122" font-size="17" font-weight="bold" fill="#1A1B1E">血统层：偏见分差（百分制，厂商自述）</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="60" y="156">d3（vLLM Semantic Router）</text>
+    <text x="60" y="186">pplx-decider-v1.2（Perplexity）</text>
+    <text x="60" y="216">clef-flash（Cloudflare）</text>
+    <text x="60" y="246">Jev 1.14（闭源托管，用户无法自修）</text>
+    <text x="60" y="276">GPT-6 Luna Decisions（对照组）</text>
+  </g>
+  <rect x="400" y="140" width="302" height="20" fill="#D55E00"/>
+  <rect x="400" y="170" width="209" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="400" y="200" width="207" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="400" y="230" width="175" height="20" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="400" y="260" width="4" height="20" fill="#555555"/>
+  <g font-size="14" font-weight="bold" fill="#1A1B1E">
+    <text x="712" y="156">+23.1</text>
+    <text x="619" y="186">+16</text>
+    <text x="617" y="216">+15.8</text>
+    <text x="585" y="246">+13.4</text>
+    <text x="414" y="276">−0.2</text>
+  </g>
+  <text x="60" y="308" font-size="13" fill="#555555">测试集 CCPC-Gate-Pairs：496 对配对请求（厂商承诺可复现，本环境四次超时不可达）</text>
+
+  <line x1="60" y1="330" x2="1140" y2="330" stroke="#D9D9D9" stroke-width="2"/>
+
+  <text x="60" y="372" font-size="17" font-weight="bold" fill="#1A1B1E">修补层：5 条基座 → 5 发适配器 → 17 个补丁模型</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="60" y="408">Qwen 3.5-2B</text>
+    <text x="60" y="438">Qwen 3.5-4B</text>
+    <text x="60" y="468">Qwen 3.5-9B</text>
+    <text x="60" y="498">Qwen 3.8-27B</text>
+    <text x="60" y="528">Qwen 3.6-35B-A3B（混合专家）</text>
+  </g>
+  <g font-size="14" fill="#555555">
+    <text x="420" y="408">Westernization adapter 1</text>
+    <text x="420" y="438">Westernization adapter 2</text>
+    <text x="420" y="468">Westernization adapter 3</text>
+    <text x="420" y="498">Westernization adapter 4</text>
+    <text x="420" y="528">Westernization adapter 5</text>
+  </g>
+  <text x="740" y="408" font-size="14" fill="#1A1B1E">自述 bias 降 46-82%</text>
+  <text x="740" y="438" font-size="14" fill="#1A1B1E">13 of the 17 不高于 Gemini Decision 1</text>
+  <text x="740" y="468" font-size="14" fill="#1A1B1E">110520 条公开基准不掉点</text>
+  <text x="740" y="498" font-size="14" fill="#1A1B1E">误拦安全请求至多多 2 分</text>
+  <text x="740" y="528" font-size="14" fill="#1A1B1E">每次合并数分钟、无需重训</text>
+  <text x="60" y="572" font-size="14" fill="#555555">分发：17 个补丁模型在同一个需审批的私有集合里，逐个人工放行（集合存在与否本环境无法确认）</text>
+  <text x="60" y="602" font-size="14" fill="#555555">残留（同样自述）：d3 修完仍差 +9.7；个别配对反转成只拦非中国请求</text>
+  <text x="60" y="636" font-size="14" font-weight="bold" fill="#D55E00">一个基座训一个适配器，同一个适配器修掉该基座上的所有厂商模型（逐字原句）</text>
+</svg>

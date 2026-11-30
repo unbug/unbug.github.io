@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Arial, Helvetica, 'PingFang SC', sans-serif">
+  <rect width="1200" height="600" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="25" font-weight="bold" fill="#1A1B1E">采购动因：换决策模型是一笔两位数的降本</text>
+  <text x="60" y="80" font-size="15" fill="#555555">Talkdesk《The Control-Flow Tax》自述（站内 12-03 论文已成稿）；本期只作旁证，不与血统数字混算</text>
+
+  <text x="60" y="128" font-size="17" font-weight="bold" fill="#1A1B1E">D01 基准：一次文档工作流的成本构成</text>
+  <rect x="60" y="150" width="946" height="46" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <rect x="60" y="150" width="402" height="46" fill="#D55E00"/>
+  <text x="260" y="180" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">决策步骤占 42.5%</text>
+  <text x="680" y="180" font-size="15" fill="#1A1B1E" text-anchor="middle">其余步骤占 57.5%</text>
+
+  <text x="60" y="262" font-size="17" font-weight="bold" fill="#1A1B1E">两种改法的整程降幅（Talkdesk 自述）</text>
+  <g font-size="15" fill="#1A1B1E">
+    <text x="60" y="302">换专用决策模型（整程）</text>
+    <text x="60" y="346">只换一个便宜小门（整程）</text>
+  </g>
+  <rect x="380" y="284" width="595" height="24" fill="#D55E00"/>
+  <rect x="380" y="328" width="22" height="24" fill="#D9D9D9" stroke="#555555" stroke-width="1"/>
+  <g font-size="15" font-weight="bold" fill="#1A1B1E">
+    <text x="987" y="302">降 49.6%</text>
+    <text x="414" y="346">降 1.8%</text>
+  </g>
+
+  <line x1="60" y1="398" x2="1140" y2="398" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="440" font-size="17" font-weight="bold" fill="#1A1B1E">两本账不可混算：量纲不同、基准不同</text>
+  <text x="60" y="478" font-size="14" fill="#1A1B1E">成本轴（Talkdesk 自述）：42.5% 是 agent 运行成本占比，49.6% 与 1.8% 是整程降幅</text>
+  <text x="60" y="506" font-size="14" fill="#1A1B1E">内容安全轴（Hirundo 自述）：16、+15.8、+23.1 是请求级偏见分差，46-82% 是偏见降幅</text>
+  <text x="60" y="548" font-size="15" font-weight="bold" fill="#D55E00">采购侧有人为两位数降本去换模型，修补侧有人按基座批量换血统，被点名厂商的清单里没有这一行</text>
+</svg>
