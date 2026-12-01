@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">封面：主锚帖 849 分 / 全树 418 评（实测 2026-12-01 13:4x GMT+8），复测 851 分 / 419 评；仓库约一天内破两千星</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">主锚帖热度：分数与全树评论数（同一 items API 全树口径，条长按数值等比）</text>
+
+  <line x1="380" y1="134" x2="380" y2="296" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="380" y1="296" x2="1080" y2="296" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="380" y="318" font-size="12.5" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="730" y="318" font-size="12.5" fill="#1A1B1E" text-anchor="middle">500</text>
+  <text x="1080" y="318" font-size="12.5" fill="#1A1B1E" text-anchor="middle">1,000</text>
+  <line x1="730" y1="296" x2="730" y2="300" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1080" y1="296" x2="1080" y2="300" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="730" y="344" font-size="14" fill="#555555" text-anchor="middle">分数 / 全树评论数</text>
+
+  <text x="370" y="164" font-size="13" fill="#1A1B1E" text-anchor="end">主锚帖 50698903</text>
+  <rect x="380" y="148" width="594" height="22" fill="#D55E00"/>
+  <text x="984" y="164" font-size="12" fill="#1A1B1E">849 分（首采，13:4x）</text>
+  <rect x="380" y="184" width="293" height="22" fill="#0072B2"/>
+  <text x="683" y="200" font-size="12" fill="#1A1B1E">全树 418 评（首采）</text>
+  <text x="370" y="232" font-size="12" fill="#555555" text-anchor="end">复测（14:1x）</text>
+  <text x="400" y="232" font-size="12" fill="#1A1B1E">851 分 / 419 评：两项各 +1 至 +2，仍在逐分钟上涨</text>
+  <text x="370" y="276" font-size="12" fill="#555555" text-anchor="end">支线帖 50689903</text>
+  <rect x="380" y="260" width="178" height="22" fill="#CC79A7"/>
+  <text x="568" y="276" font-size="12" fill="#1A1B1E">254 分 / 84 评（TrojanMaxxing 转述帖）</text>
+
+  <text x="60" y="392" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="392" font-size="14" fill="#555555">仓库热度：星数与 fork 数双口径快照（单位：个）</text>
+
+  <text x="60" y="434" font-size="13" fill="#1A1B1E">星数</text>
+  <rect x="380" y="418" width="714" height="22" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="1104" y="434" font-size="12" fill="#1A1B1E">2,153（简报 13:4x）</text>
+  <rect x="380" y="454" width="728" height="22" fill="#0072B2"/>
+  <text x="1118" y="470" font-size="12" fill="#1A1B1E">2,195（CEO 14:1x）</text>
+  <text x="60" y="506" font-size="13" fill="#1A1B1E">fork</text>
+  <rect x="380" y="490" width="69" height="22" fill="#999999"/>
+  <text x="461" y="506" font-size="12" fill="#1A1B1E">202（简报）· 207（CEO 复测）</text>
+
+  <text x="60" y="548" font-size="12" fill="#555555">仓库 created_at 2026-11-27T20:42:34Z（UTC，北京 11-28 04:42）；HN 帖发布于 2026-11-30T12:24:47Z（北京 11-30 20:24）——创建比讨论早三天，不等同发布事件。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">数据：Hacker News Algolia items API 全树口径 + api.github.com 仓库接口，实测 2026-12-01 GMT+8。空心 = 首采、实心 = 复测；全部性能数字（README 口径）为项目自述，封面不引用。</text>
+</svg>

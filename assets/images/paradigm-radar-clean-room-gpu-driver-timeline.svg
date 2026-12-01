@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">时间轴：仓库创建（11-27 UTC）早于 HN 帖发布（11-30 UTC）整三天，创建本身不是发布事件</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">事件序列（横轴为 UTC 时刻，括号内为北京时间 GMT+8）</text>
+
+  <line x1="120" y1="300" x2="1100" y2="300" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="120" y1="300" x2="120" y2="306" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="366" y1="300" x2="366" y2="306" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="859" y1="300" x2="859" y2="306" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1100" y1="300" x2="1100" y2="306" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="120" y="328" font-size="12.5" fill="#1A1B1E" text-anchor="middle">11-27</text>
+  <text x="366" y="328" font-size="12.5" fill="#1A1B1E" text-anchor="middle">11-28</text>
+  <text x="612" y="328" font-size="12.5" fill="#1A1B1E" text-anchor="middle">11-29/30</text>
+  <text x="859" y="328" font-size="12.5" fill="#1A1B1E" text-anchor="middle">11-30</text>
+  <text x="1100" y="328" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-01</text>
+  <text x="610" y="360" font-size="14" fill="#555555" text-anchor="middle">日期（UTC）</text>
+
+  <circle cx="320" cy="252" r="7" fill="#0072B2"/>
+  <text x="320" y="222" font-size="12" fill="#1A1B1E" text-anchor="middle">仓库 created 2026-11-27T20:42:34Z（北京 11-28 04:42）</text>
+  <line x1="320" y1="259" x2="320" y2="300" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <circle cx="786" cy="196" r="7" fill="#CC79A7"/>
+  <text x="786" y="166" font-size="12" fill="#1A1B1E" text-anchor="middle">支线帖 50689903 发布 2026-11-29T17:12Z（北京 11-30 01:12，254 分）</text>
+  <line x1="786" y1="172" x2="786" y2="189" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <circle cx="850" cy="252" r="7" fill="#D55E00"/>
+  <text x="850" y="222" font-size="12" fill="#1A1B1E" text-anchor="middle">主锚帖 50698903 发布 2026-11-30T12:24:47Z（北京 11-30 20:24）</text>
+  <line x1="850" y1="259" x2="850" y2="300" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <circle cx="1060" cy="196" r="7" fill="#009E73"/>
+  <text x="1060" y="166" font-size="12" fill="#1A1B1E" text-anchor="middle">pushed_at 2026-12-01（API 实测）· 热度双口径实测 2026-12-01</text>
+  <line x1="1060" y1="172" x2="1060" y2="189" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <text x="60" y="412" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="412" font-size="14" fill="#555555">间隔量：从创建到讨论点火</text>
+
+  <text x="60" y="456" font-size="13" fill="#1A1B1E">仓库创建 → HN 帖发布：Δ = 2 天 15 小时 42 分（由两条 API 逐字时刻相减）</text>
+  <text x="60" y="484" font-size="13" fill="#1A1B1E">HN 帖发布 → 首采实测（12-01 13:4x GMT+8）：讨论持续约一天半，热度全程上涨（849 → 851 分 / 418 → 419 评）</text>
+
+  <text x="60" y="600" font-size="12" fill="#555555">写作纪律：仓库创建是「代码进仓」，帖发布是「注意力事件」；本期把两者分开计时，任何「三天两千星」的说法以帖发布日为主锚起点，不以创建日。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">数据：api.github.com created_at / pushed_at 与 Hacker News items API created_at，实测 2026-12-01 GMT+8；UTC→GMT+8 换算为 +8 小时，逐条人工核对。</text>
+</svg>

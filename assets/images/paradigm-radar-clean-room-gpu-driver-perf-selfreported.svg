@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">面板 b 采用归一化标尺：面板 a 的 GB/s 标尺不适用，两条时钟条只作面板内对照</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">带宽类：README 自述值，同一线性标尺（单位 GB/s）</text>
+
+  <line x1="380" y1="140" x2="380" y2="286" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="380" y1="286" x2="1080" y2="286" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="380" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="730" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">4,000</text>
+  <text x="1080" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">8,000</text>
+  <line x1="730" y1="286" x2="730" y2="290" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1080" y1="286" x2="1080" y2="290" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="730" y="332" font-size="14" fill="#555555" text-anchor="middle">带宽（GB/s）</text>
+
+  <text x="370" y="162" font-size="13" fill="#1A1B1E" text-anchor="end">8 卡 STREAM Triad</text>
+  <rect x="380" y="146" width="781" height="22" fill="#D55E00"/>
+  <text x="1140" y="162" font-size="12" fill="#1A1B1E">8,330（README 逐字 8.33 TB/s）</text>
+
+  <text x="370" y="198" font-size="13" fill="#1A1B1E" text-anchor="end">其中单卡</text>
+  <rect x="380" y="182" width="98" height="22" fill="#D55E00" fill-opacity="0.45"/>
+  <text x="488" y="198" font-size="12" fill="#1A1B1E">1,041.7（README 逐字）</text>
+
+  <text x="370" y="234" font-size="13" fill="#1A1B1E" text-anchor="end">AllReduce BusBW</text>
+  <rect x="380" y="218" width="6" height="22" fill="#0072B2"/>
+  <text x="396" y="234" font-size="12" fill="#1A1B1E">59.71（FP16 256 MiB）</text>
+
+  <text x="60" y="386" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="386" font-size="14" fill="#555555">频率与题库类：标尺与面板 a 不同，只作面板内对照（归一化）</text>
+
+  <line x1="380" y1="406" x2="380" y2="524" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="380" y1="524" x2="1080" y2="524" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="380" y="546" font-size="12.5" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="730" y="546" font-size="12.5" fill="#1A1B1E" text-anchor="middle">50</text>
+  <text x="1080" y="546" font-size="12.5" fill="#1A1B1E" text-anchor="middle">100</text>
+  <line x1="730" y1="524" x2="730" y2="528" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1080" y1="524" x2="1080" y2="528" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="730" y="576" font-size="14" fill="#555555" text-anchor="middle">归一化（%）</text>
+
+  <text x="370" y="368" font-size="13" fill="#1A1B1E" text-anchor="end">stock 上限</text>
+  <rect x="380" y="352" width="606" height="22" fill="#999999"/>
+  <text x="996" y="368" font-size="12" fill="#1A1B1E">877.5 MHz（README 逐字）</text>
+
+  <text x="370" y="404" font-size="13" fill="#1A1B1E" text-anchor="end">解锁后</text>
+  <rect x="380" y="388" width="700" height="22" fill="#D55E00"/>
+  <text x="1090" y="404" font-size="12" fill="#1A1B1E">1107.0 MHz（README 逐字，V100S 出厂规格档）</text>
+
+  <text x="370" y="440" font-size="13" fill="#1A1B1E" text-anchor="end">题库通过</text>
+  <rect x="380" y="424" width="700" height="22" fill="#009E73"/>
+  <text x="1092" y="440" font-size="12" fill="#1A1B1E" text-anchor="end">通过 77/77（README 逐字，题库通过条按面板内归一化绘制）</text>
+
+  <text x="60" y="600" font-size="12" fill="#555555">Δ 时钟增益 +26.2% 为 README 自述口径，由 README 逐字标注（非本期计算）。同框硬件自述：8× physical Tesla V100-SXM2-32GB (256 GiB VRAM)。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">来源：QuixiAI/nvdriver README（raw HEAD ref，实测 2026-12-01）。全部数字为项目自述、非独立复现；README 表中 8 卡带宽逐字为 8,334.1 GB/s（8.33 TB/s）、单卡 1,041.3–1,041.9 GB/s。</text>
+</svg>

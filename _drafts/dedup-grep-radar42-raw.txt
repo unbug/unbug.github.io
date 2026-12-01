@@ -1,0 +1,342 @@
+===== dedup grep 原始输出 2026-12-01T06:16:32Z in /home/unbug/Documents/unbug.github.io =====
+### grep -r -l --include='*.svg' -iF '闸机' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '阀门' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '闸门' assets/images/
+assets/images/paradigm-radar-lineage-precedents-ecosystem.svg
+assets/images/paradigm-radar-aws-emulator-img02.svg
+assets/images/paradigm-radar-lineage-opposition.svg
+assets/images/one-minute-read-paper-review-effort-tier.svg
+assets/images/paradigm-radar-jev-brain-split.svg
+assets/images/paradigm-radar-lineage-heat-shape.svg
+assets/images/option-channel-guardrail-attack.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '门禁' assets/images/
+assets/images/innovation-brief-eval-harness-landgrab.svg
+assets/images/nubank-cx-agent-simulation.svg
+assets/images/innovation-brief-coding-agent-patent-race.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '白名单' assets/images/
+assets/images/paradigm-radar-codeact-execution-flow.svg
+assets/images/paradigm-radar-harness-exodus-goldman-grid.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '钥匙' assets/images/
+assets/images/experience-memory-graph-error-correction.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '锁' assets/images/
+assets/images/unlearning-bn-checkpoint-audit.svg
+assets/images/experience-memory-graph-error-correction.svg
+assets/images/paradigm-radar-math-factory-shipment-structure.svg
+assets/images/hybridquestion-ai-co-scientist.svg
+assets/images/specine-requirements-understanding.svg
+assets/images/screenshot-20230407-153622.svg
+assets/images/innovation-brief-guardrail-install-gap.svg
+assets/images/Software-Stability-A-Systematic-Literature-Review.svg
+assets/images/defensive-refusal-bias.svg
+assets/images/paradigm-radar-harness-agent-long-horizon-layer3-scheduler.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '印章' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '配方' assets/images/
+assets/images/paradigm-radar-orchrm-bt-learning.svg
+assets/images/spade-self-play-adaptive-environments.svg
+assets/images/paradigm-radar-lineage-opposition.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '桌面' assets/images/
+assets/images/paradigm-radar-scalecua-pipeline.svg
+assets/images/paradigm-radar-agent-daemon-ecosystem.svg
+assets/images/paradigm-radar-agent-os-local-stack.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '摊开' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '手术' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '解剖' assets/images/
+assets/images/trajectory-dissection-diagram.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '逆向' assets/images/
+assets/images/paradigm-radar-agent-trust-img05.svg
+assets/images/terminal-universe-trajectory-env.svg
+assets/images/paradigm-radar-offline-recheck-bars.svg
+assets/images/paradigm-radar-offline-reverse-flow.svg
+assets/images/provenance-verification-gap.svg
+assets/images/cybersecurity-superintelligence-evolution.svg
+assets/images/offline-sovereignty-wave.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '白盒' assets/images/
+assets/images/beyond-transcript-latent-collusion.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '黑盒' assets/images/
+assets/images/beyond-transcript-latent-collusion.svg
+assets/images/user-model-extraction-umpeek.svg
+assets/images/paradigm-radar-agent-safety-rationale-enhanced.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '齿轮' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '电路' assets/images/
+assets/images/alphaevolve-breakthrough.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '剖面' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '引擎' assets/images/
+assets/images/innovation-brief-kv-cache-serving-patents.svg
+assets/images/qiushi-autonomous-discovery.svg
+assets/images/gameenginebench.svg
+assets/images/article-82-agentcibench.svg
+assets/images/paradigm-radar-harness-agent-long-horizon.svg
+assets/images/agentic-coding-before-after-flow.svg
+assets/images/sable-dmta-computational-twin.svg
+assets/images/innovation-brief-browser-extension-inventory-gap.svg
+assets/images/paradigm-radar-agent-os-openshell-flow.svg
+assets/images/paradigm-radar-agentdog-deployment-architecture.svg
+assets/images/paradigm-radar-agent-beats-a2a-flow.svg
+assets/images/paradigm-radar-agent-beats-judge-arch.svg
+assets/images/paradigm-radar-agentdog-safety-guardrail.svg
+assets/images/paradigm-radar-agent-safety-guardrail.svg
+assets/images/paradigm-radar-ai-coding-feature-bloat-fvs-framework.svg
+assets/images/structureclaw-workflow.svg
+assets/images/paradigm-radar-agent-os-local-stack.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '齿轮箱' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '拆机' assets/images/
+assets/images/paradigm-radar-heat-shift-four-hours.svg
+assets/images/paradigm-radar-mirror-verification-coverage.svg
+assets/images/paradigm-radar-offline-reverse-flow.svg
+assets/images/paradigm-radar-lean-proves-false.svg
+assets/images/paradigm-radar-three-acts-forty-eight-hours.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '透视' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'x光' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'X光' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '盖碗' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '装箱' assets/images/
+assets/images/paradigm-radar-agent-as-workload.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '拆箱' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '保险' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '律师' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '法庭' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '法院' assets/images/
+assets/images/paradigm-radar-opensource-license-crisis.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '诉讼' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '版权' assets/images/
+assets/images/panel-commitment-action-gate.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '净室' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '洁净室' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'clean-room' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'cleanroom' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'clean' assets/images/
+assets/images/paradigm-radar-markdown-negotiation.svg
+assets/images/article-agentic-sts.svg
+assets/images/paradigm-radar-agent-beats.svg
+assets/images/paradigm-radar-agentgym2-de-idealized.svg
+assets/images/paradigm-radar-distribution-heat-gap.svg
+assets/images/paradigm-radar-followon-wave-ledger.svg
+rc=0
+### grep -r -l --include='*.svg' -iF 'room' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '盖印' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '基因' assets/images/
+assets/images/star-architecture-overview.svg
+assets/images/metaskill-evolve.svg
+assets/images/alphaevolve-marl-algorithm-discovery.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '血统' assets/images/
+assets/images/paradigm-radar-lineage-precedents-ecosystem.svg
+assets/images/paradigm-radar-weight-space-astra-split.svg
+assets/images/paradigm-radar-lineage-two-layers.svg
+assets/images/paradigm-radar-lineage-procurement-tax.svg
+assets/images/paradigm-radar-decision-model-lineage.svg
+assets/images/paradigm-radar-lineage-heat-shape.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '蜂群' assets/images/
+assets/images/scaling-mas-framework.svg
+assets/images/paradigm-radar-three-acts-forty-eight-hours.svg
+assets/images/paradigm-radar-heat-shift-six-threads.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '清算' assets/images/
+assets/images/paradigm-radar-invisible-intervention-trust-reckoning.svg
+assets/images/paradigm-radar-agent-tax-heat-shape.svg
+assets/images/paradigm-radar-trust-reckoning-before-after.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '摊牌' assets/images/
+assets/images/paradigm-radar-invisible-intervention-trust-reckoning.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '赌桌' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '筹码' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '雷达' assets/images/
+assets/images/paradigm-radar-opensource-license-crisis.svg
+assets/images/paradigm-radar-skill-md-standard.svg
+assets/images/paradigm-radar-epca-provable-guardrail.svg
+assets/images/paradigm-radar-system-one-models.svg
+assets/images/paradigm-radar-ai-bug-supply-chain-cost.svg
+assets/images/paradigm-radar-harness-agent-long-horizon.svg
+assets/images/paradigm-radar-orchrm.svg
+assets/images/paradigm-radar-prove-tool-orchestration.svg
+assets/images/paradigm-radar-agentic-rag-paradigm-shift.svg
+assets/images/paradigm-radar-agent-os-era.svg
+assets/images/paradigm-radar-pi-agent-practice.svg
+assets/images/paradigm-radar-agent-forensics-cover.svg
+assets/images/paradigm-radar-agentgym2-de-idealized.svg
+assets/images/paradigm-radar-agent-as-workload.svg
+assets/images/paradigm-radar-decision-model-lineage.svg
+assets/images/paradigm-radar-ai-coding-feature-bloat-interaction.svg
+assets/images/paradigm-radar-ai-coding-feature-bloat.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '探针' assets/images/
+assets/images/paradigm-radar-hidden-cost-blindspot.svg
+assets/images/infradev-coding-agents-ai-infra.svg
+assets/images/paradigm-radar-scalecua-verifiable-data.svg
+assets/images/trajectory-budget-confounds.svg
+assets/images/ctxgap-report-gap.svg
+assets/images/sdp-reasoning-induced-misalignment.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '望远镜' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '显微镜' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '光谱' assets/images/
+assets/images/nested-learning-google-ai.svg
+assets/images/arxiv-paper-nested-learning.svg
+assets/images/paradigm-radar-apb-evaluation-spectrum.svg
+assets/images/paradigm-radar-apb-five-settings.svg
+assets/images/paradigm-radar-aws-emulator-img04.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '断层' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '地震仪' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '温度计' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '压力表' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF '水位' assets/images/
+assets/images/paradigm-radar-opensource-license-crisis.svg
+assets/images/infradev-coding-agents-ai-infra.svg
+assets/images/paradigm-radar-agent-workload-timeline.svg
+assets/images/e-means-epochs-curve.svg
+assets/images/compaction-cliff-agent-memory.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '堤坝' assets/images/
+assets/images/paradigm-radar-opensource-license-crisis.svg
+assets/images/compaction-cliff-agent-memory.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '电网' assets/images/
+assets/images/ai-agents-tribalism.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '调度' assets/images/
+assets/images/innovation-brief-kv-cache-serving-patents.svg
+assets/images/externalization-framework.svg
+assets/images/paradigm-radar-harness-agent-long-horizon.svg
+assets/images/test-time-compute-for-agents-framework.svg
+assets/images/innovation-brief-agent-guardrail-patents.svg
+assets/images/paradigm-radar-agent-beats-judge-arch.svg
+assets/images/paradigm-radar-agent-as-workload.svg
+assets/images/paradigm-radar-agent-beats-ecosystem.svg
+rc=0
+
+===== FAMILY 关键词查重补充 2026-12-01T06:32:36Z：净室/洁净室/cleanroom/reimplementation/nouveau/GPU/driver/驱动 =====
+### grep -r -l --include='*.svg' -iF '净室' assets/images/
+assets/images/paradigm-radar-clean-room-gpu-driver-pricing.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-cleanroom-dispute.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '洁净室' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'cleanroom' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'reimplementation' assets/images/
+rc=1
+### grep -r -l --include='*.svg' -iF 'nouveau' assets/images/
+assets/images/paradigm-radar-clean-room-gpu-driver-cleanroom-dispute.svg
+rc=0
+### grep -r -l --include='*.svg' -iF 'GPU' assets/images/
+assets/images/prime.svg
+assets/images/researcharena-framework.svg
+assets/images/halting-head-compute-gap.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-pricing.svg
+assets/images/innovation-brief-speaker-diarization-patents.svg
+assets/images/innovation-brief-voice-agent-turn-taking-patents.svg
+assets/images/nubank-cx-agent-simulation.svg
+assets/images/innovation-brief-meeting-minutes-local-deploy.svg
+assets/images/hrm-architecture.svg
+assets/images/paradigm-radar-agent-os-spark-architecture.svg
+rc=0
+### grep -r -l --include='*.svg' -iF 'driver' assets/images/
+assets/images/decompile-diverge-llm-decompiler.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-pricing.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-cleanroom-dispute.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-perf-selfreported.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-heat.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '驱动' assets/images/
+assets/images/omni-decision-evidence-state-agent.svg
+assets/images/paradigm-radar-einsteinarena-architecture.svg
+assets/images/world-model-unified-framework-2.svg
+assets/images/paradigm-radar-agent-daemon-version-divergence.svg
+assets/images/shutdown-sabotage-multi-agent.svg
+assets/images/paradigm-radar-protocols-four-layers.svg
+assets/images/paradigm-radar-harness-agent-long-horizon.svg
+assets/images/structagent.svg
+assets/images/paradigm-radar-webswarm-recursive-search.svg
+assets/images/article-38-agentflow.svg
+assets/images/bitter-lesson-tool-calling.svg
+assets/images/resu-neural-network.svg
+assets/images/ChatGPT-Prompt-Patterns-for-Improving-Code-Quality.svg
+assets/images/paradigm-radar-apb-planning-refinement.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-pricing.svg
+assets/images/paradigm-radar-token-consumption-economics.svg
+assets/images/nubank-cx-agent-simulation.svg
+assets/images/innovation-brief-agent-operation-permission-gap.svg
+assets/images/world-model-unified-framework-1.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-cleanroom-dispute.svg
+assets/images/arxiv-paper-chatgpt-prompt-patterns.svg
+assets/images/paradigm-radar-ai-coding-feature-bloat-interaction.svg
+assets/images/agi-nations-future-scenarios.svg
+assets/images/paradigm-radar-token-consumption-breakdown.svg
+assets/images/alphaevolve-marl-algorithm-discovery.svg
+assets/images/lean4agent.svg
+assets/images/paradigm-radar-control-plane-forgetting.svg
+assets/images/agentic-coding-github-early-adoption.svg
+assets/images/paradigm-radar-agent-mcp-ecosystem-2026.svg
+rc=0
+### grep -r -l --include='*.svg' -iF '内核' assets/images/
+assets/images/paradigm-radar-same-name-local-auditability.svg
+assets/images/paradigm-radar-same-name-three-mechanisms.svg
+assets/images/paradigm-radar-agent-forensics-observe-gap.svg
+assets/images/paradigm-radar-vm-containment.svg
+assets/images/paradigm-radar-vm-ladder.svg
+assets/images/paradigm-radar-hyperlight-architecture.svg
+assets/images/paradigm-radar-clean-room-gpu-driver-pricing.svg
+assets/images/alphaevolve-breakthrough.svg
+rc=0
+### grep -r -l --include='*.svg' -iF 'kernel' assets/images/
+assets/images/paradigm-radar-protocols-four-layers.svg
+assets/images/researcharena-framework.svg
+assets/images/paradigm-radar-agent-framework-selection.svg
+assets/images/paradigm-radar-agent-mcp-ecosystem-2026.svg
+rc=0
+
+### grep -r -l --include='*.md' -iF 'nvdriver' _posts/
+rc=1（排除本期文件后）
+### grep -r -l --include='*.md' -iF 'TrojanMaxxing' _posts/
+rc=1（排除本期文件后）

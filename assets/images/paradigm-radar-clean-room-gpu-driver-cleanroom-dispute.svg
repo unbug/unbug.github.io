@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">仓库文本同时写着「反编译原驱动函数」与「我们在做 clean-room」：净室争议的四类质疑各有文本落点</text>
+
+  <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="104" font-size="14" fill="#555555">质疑方向 × 宿主帖评论规模：主锚帖 50698903 全树 418 条（实测 2026-12-01 13:4x GMT+8）</text>
+
+  <line x1="380" y1="130" x2="380" y2="292" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="380" y1="292" x2="1080" y2="292" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="380" y="314" font-size="12.5" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="730" y="314" font-size="12.5" fill="#1A1B1E" text-anchor="middle">200</text>
+  <text x="1080" y="314" font-size="12.5" fill="#1A1B1E" text-anchor="middle">400</text>
+  <line x1="730" y1="292" x2="730" y2="296" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1080" y1="292" x2="1080" y2="296" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="730" y="342" font-size="14" fill="#555555" text-anchor="middle">全树评论数（条）</text>
+  <rect x="380" y="146" width="700" height="24" fill="#999999"/>
+  <text x="1092" y="163" font-size="12" fill="#1A1B1E" text-anchor="end">418 条（首采全树）</text>
+  <text x="370" y="163" font-size="13" fill="#1A1B1E" text-anchor="end">讨论总量</text>
+  <rect x="380" y="184" width="4" height="24" fill="#D55E00"/>
+  <text x="392" y="201" font-size="12" fill="#1A1B1E">4 条被本期逐字引用（每条含 id，均为反方口径）</text>
+  <text x="370" y="201" font-size="13" fill="#1A1B1E" text-anchor="end">逐字引用</text>
+
+  <text x="60" y="392" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="392" font-size="14" fill="#555555">四类质疑与仓库文本的对应：逐字引语见正文，此处只标方向与出处</text>
+
+  <text x="60" y="430" font-size="13" fill="#1A1B1E">1. 标签含义派（crote 50700091）：净室是为诉讼把侵权定义性排除，LLM 疑问悬着则宣称无价值</text>
+  <text x="60" y="456" font-size="13" fill="#1A1B1E">2. 污染源派（szmarczak 50709402）：从专有代码改写的规格书仍是专有代码改写，实现仍基于反编译码</text>
+  <text x="60" y="482" font-size="13" fill="#1A1B1E">3. 可比先例派（cowlevel 50704151）：nouveau 的纪律是看过专有驱动的人不许提交，「让 LLM 净室」不是同级保证</text>
+  <text x="60" y="508" font-size="13" fill="#1A1B1E">4. 流程证据派（petterroea 50701277）：多数净室宣称项目没读过 transcript、harness 也未设成无法偏离净室</text>
+
+  <text x="60" y="548" font-size="13" fill="#555555">仓库文本落点（raw HEAD ref 实测 2026-12-01）：AGENTS.md 逐字「Decompile/disassemble the original 580.178.04 function」；同文件逐字「We are building a clean-room Rust driver that matches the exact behavior of NVIDIA 580.178.04」；README 首段逐字「is a clean-room, open-source …」。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">数据：hn.algolia.com items API 全树递归口径（讨论总量），评论逐字引语经子项接口与全树双通道 substring 实测命中，实测 2026-12-01 GMT+8。四类划分为本期编辑口径，非平台标签。</text>
+</svg>

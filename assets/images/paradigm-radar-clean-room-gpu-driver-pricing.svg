@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">能力分配的两种定价：一边交付确定性并隐藏判断，一边公开判断并要求你自担验证</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">项目可核项计数：替代层四项全部 API / 原文可核（个）</text>
+
+  <line x1="380" y1="134" x2="380" y2="290" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="380" y1="290" x2="1080" y2="290" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="380" y="312" font-size="12.5" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="730" y="312" font-size="12.5" fill="#1A1B1E" text-anchor="middle">2</text>
+  <text x="1080" y="312" font-size="12.5" fill="#1A1B1E" text-anchor="middle">4</text>
+  <line x1="730" y1="290" x2="730" y2="294" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1080" y1="290" x2="1080" y2="294" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="730" y="336" font-size="14" fill="#555555" text-anchor="middle">可核项（项）</text>
+
+  <text x="370" y="160" font-size="13" fill="#1A1B1E" text-anchor="end">替代层（本期实测）</text>
+  <rect x="380" y="144" width="700" height="22" fill="#0072B2"/>
+  <text x="1092" y="160" font-size="12" fill="#1A1B1E" text-anchor="end">4：源码 / MIT / dkms + MOK / 可回退参数</text>
+  <text x="370" y="196" font-size="13" fill="#1A1B1E" text-anchor="end">闭源裁定层</text>
+  <rect x="380" y="180" width="4" height="22" fill="#999999"/>
+  <text x="396" y="196" font-size="12" fill="#1A1B1E">0：以上四项均不公开</text>
+  <text x="370" y="232" font-size="13" fill="#1A1B1E" text-anchor="end">NVIDIA 官方开源模块</text>
+  <rect x="380" y="216" width="525" height="22" fill="#56B4E9"/>
+  <text x="917" y="232" font-size="12" fill="#1A1B1E">3：源码公开，裁定权与许可仍在厂商</text>
+
+  <text x="60" y="386" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="386" font-size="14" fill="#555555">两侧各自交付与要求（计数面板外推论一律来自正文口径，不引入新数字）</text>
+
+  <text x="60" y="426" font-size="14" font-weight="bold" fill="#0072B2">闭源裁定层（NVIDIA 专有内核驱动）</text>
+  <text x="80" y="452" font-size="13" fill="#1A1B1E">交付：厂商支持与安全响应、发行节奏、跨发行版兼容承诺</text>
+  <text x="80" y="476" font-size="13" fill="#1A1B1E">要求：接受不可见的产品档位裁定（P2P / NVENC 会话 / CMP 算力 / vGPU 白名单），判断写在二进制里</text>
+
+  <text x="60" y="520" font-size="14" font-weight="bold" fill="#D55E00">可审计替代层（nvdriver，本期样本）</text>
+  <text x="80" y="546" font-size="13" fill="#1A1B1E">交付：可读源码、MIT 许可、dkms 即装即验、运行时可回退参数（归零即退回 stock 877.5 MHz，README 逐字）</text>
+  <text x="80" y="570" font-size="13" fill="#1A1B1E">要求：自担净室法律边界、自担性能数字核验（全部为项目自述）、自担维护持续性；43 架构矩阵中仅 Volta 标物理硅片实测</text>
+
+  <text x="60" y="608" font-size="12" fill="#555555">口径说明：本图不评判任何一侧的法律结论；「可核项」指本期以公开接口（api.github.com、raw.githubusercontent.com、仓库文件树）独立验证通过的项。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">数据：api.github.com 与 raw README / AGENTS.md，实测 2026-12-01 GMT+8；闭源侧能力清单以 NVIDIA 专有驱动许可与公开产品文档为口径，本期未反编译验证。</text>
+</svg>

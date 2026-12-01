@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">主锚帖约 30 分钟内从 849 分涨到 851 分、全树评论从 418 条涨到 419 条：热度仍在逐分钟上行</text>
+
+  <text x="60" y="112" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="112" font-size="14" fill="#555555">讨论热度：主锚帖 50698903 两轮快照（分数 / 全树评论数）</text>
+
+  <line x1="330" y1="150" x2="330" y2="350" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="330" y1="350" x2="334" y2="350" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="780" y1="350" x2="780" y2="150" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="330" y="372" font-size="12.5" fill="#1A1B1E" text-anchor="middle">848</text>
+  <text x="555" y="372" font-size="12.5" fill="#1A1B1E" text-anchor="middle">850</text>
+  <text x="780" y="372" font-size="12.5" fill="#1A1B1E" text-anchor="middle">852</text>
+  <line x1="330" y1="335" x2="334" y2="335" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="555" y1="335" x2="559" y2="335" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="780" y1="335" x2="776" y2="335" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="330" y1="236" x2="780" y2="236" stroke="#D9D9D9" stroke-width="0.5"/>
+  <text x="72" y="240" font-size="14" fill="#555555">分数</text>
+
+  <circle cx="442" cy="178" r="7" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <circle cx="667" cy="160" r="7" fill="#0072B2"/>
+  <text x="442" y="152" font-size="12" fill="#1A1B1E" text-anchor="middle">849 分（首采 13:4x）</text>
+  <text x="667" y="140" font-size="12" fill="#1A1B1E">851 分（复测 14:1x）</text>
+
+  <line x1="330" y1="270" x2="780" y2="270" stroke="#999999" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="442" cy="270" r="7" fill="#FFFFFF" stroke="#999999" stroke-width="2"/>
+  <circle cx="667" cy="258" r="7" fill="#999999"/>
+  <text x="442" y="312" font-size="12" fill="#1A1B1E" text-anchor="middle">418 条（首采）</text>
+  <text x="667" y="298" font-size="12" fill="#1A1B1E">419 条（复测）</text>
+
+  <text x="80" y="420" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="420" font-size="14" fill="#555555">仓库热度：QuixiAI/nvdriver 星数与 fork 数两轮快照（星数轴自 2,140 起）</text>
+
+  <text x="80" y="462" font-size="13.5" fill="#1A1B1E">星数（个，轴自 2,140 起）</text>
+  <rect x="230" y="446" width="720" height="24" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="962" y="463" font-size="12" fill="#1A1B1E">2,153（简报 13:4x 实测）</text>
+  <rect x="230" y="482" width="734" height="24" fill="#0072B2"/>
+  <text x="976" y="499" font-size="12" fill="#1A1B1E">2,195（CEO 14:1x 复测）</text>
+  <text x="80" y="545" font-size="13.5" fill="#1A1B1E">fork 数（个）</text>
+  <rect x="230" y="529" width="69" height="24" fill="#999999"/>
+  <text x="311" y="546" font-size="12" fill="#1A1B1E">202（简报口径）· 207（CEO 复测）</text>
+
+  <text x="60" y="592" font-size="12" fill="#555555">Δ 分数 = +2；Δ 全树评论 = +1；Δ 星数 = +42。两轮快照间隔约 30 分钟，方向一致、全部上涨；正文热度与星数引用一律取首采值，差值登记为上涨量而非误差。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">数据：Hacker News Algolia items API 全树口径 + api.github.com 仓库接口，实测 2026-12-01 GMT+8（13:4x 首采 / 14:1x 复测）。空心 = 首采、实心 = 复测；分数与评论数口径为同一次全树递归。</text>
+</svg>
