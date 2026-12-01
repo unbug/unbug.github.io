@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI 范式雷达 第 40 期：《审查员的血统：17 个决策模型、一发补丁与没人记账的供应链》"
+title: "AI 范式雷达：《审查员的血统：17 个决策模型、一发补丁与没人记账的供应链》"
 author: unbug
 categories: [AI, ParadigmRadar]
 image: assets/images/paradigm-radar-decision-model-lineage.svg

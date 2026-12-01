@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI 范式雷达 第 38 期：《Agent 访问权开始单独计价：入口、身份与价签同时换轴》"
+title: "AI 范式雷达：《Agent 访问权开始单独计价：入口、身份与价签同时换轴》"
 author: unbug
 categories: [AI, ParadigmRadar, Agent]
 image: assets/images/paradigm-radar-agent-access-agent-tax.svg

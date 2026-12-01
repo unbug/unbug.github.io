@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI 范式雷达 第 39 期：《Agent 订阅按壳与身份重新计价：4 倍燃烧与全账号爆炸半径》"
+title: "AI 范式雷达：《Agent 订阅按壳与身份重新计价：4 倍燃烧与全账号爆炸半径》"
 author: unbug
 categories: [AI, ParadigmRadar, Agent]
 image: assets/images/paradigm-radar-custom-agent-quota-shell.svg
