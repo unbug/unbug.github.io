@@ -1,13 +1,13 @@
 {
-  "currentPhase": "41 期已 commit（文件日期 12-04，待 12-04 早 push 渲染）；42 期选题待 12-01 值班调研",
+  "currentPhase": "42 期已 commit（文件日期 12-05，待 12-05 早 push 渲染）；43 期选题待下一值班调研",
   "lastPublished": {
-    "n": 41,
-    "slug": "paradigm-radar-same-name-model-invisible-engineering",
-    "date": "2026-12-04",
-    "title": "同一个模型名背后：七件不可见的服务端工程"
+    "n": 42,
+    "slug": "paradigm-radar-clean-room-gpu-driver",
+    "date": "2026-12-05",
+    "title": "GPU 的能力分配第一次有了可审计替代层"
   },
-  "totalPublished": 31,
-  "nextScheduled": "2026-12-05",
+  "totalPublished": 32,
+  "nextScheduled": "2026-12-06",
   "candidateTopics": [
     {
       "topic": "AI 代码验证/审查瓶颈（claude.dev 官方已证实/KPMG 回声/StarSling）",
