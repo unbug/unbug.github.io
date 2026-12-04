@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">买断件被云端熄火，到期体检成了小生意</text>
+  <text x="60" y="96" font-size="19" fill="#555555">同一周三件事：买断软件停激活、备份厂商交出文件名、用户自写工具对抗平台（母题：你买的东西被厂商从云上收回）</text>
+
+  <text x="60" y="150" font-size="22" font-weight="bold" fill="#1A1B1E">上：主锚热度（Hacker News 分值 / 全树评论，items API 全树口径，实测 2026-12-04 10:08 GMT+8）</text>
+  <text x="60" y="196" font-size="18" fill="#555555">50747415 Acrobat Pro 2020 买断件停止支持（主锚）</text>
+  <rect x="470" y="178" width="380" height="26" rx="4" fill="#D55E00"/>
+  <text x="862" y="198" font-size="20" font-weight="bold" fill="#D55E00">297 / 214</text>
+  <text x="60" y="244" font-size="18" fill="#555555">50717723 Backblaze 把 B2 文件名送广告追踪方（同族）</text>
+  <rect x="470" y="226" width="490" height="26" rx="4" fill="#0072B2"/>
+  <text x="972" y="246" font-size="20" font-weight="bold" fill="#0072B2">377 / 65</text>
+  <text x="60" y="290" font-size="18" fill="#555555">口径打架：官方页只说停止支持 vs 经销商邮件写明 2026-12-01 许可到期失效</text>
+
+  <text x="60" y="352" font-size="22" font-weight="bold" fill="#1A1B1E">中：反制面热度（同口径实测 2026-12-04 10:08 GMT+8）</text>
+  <text x="60" y="398" font-size="18" fill="#555555">50657530 YouTube Ad Punisher 自动重载广告页</text>
+  <rect x="470" y="380" width="640" height="26" rx="4" fill="#009E73"/>
+  <text x="60" y="444" font-size="18" fill="#555555">559 分 / 全树 698 评论；仓库 11 天 350 星（GitHub API 实测 2026-12-04 10:0x GMT+8）</text>
+
+  <text x="60" y="496" font-size="22" font-weight="bold" fill="#1A1B1E">下：一个人能做的三层</text>
+  <text x="60" y="534" font-size="18" fill="#555555">买断件到期体检（政策页 vs 经销商邮件对照表）</text>
+  <text x="600" y="534" font-size="18" fill="#555555">备份元数据外壳（restic/borg 定长密文块）</text>
+
+  <line x1="60" y1="572" x2="1140" y2="572" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="608" font-size="19" fill="#1A1B1E">结论：到期体检与元数据外壳起步远低于 2 万元，1 人 4 周内可交付；Google Patents 检索面今日不可用，本期零公开号</text>
+</svg>
