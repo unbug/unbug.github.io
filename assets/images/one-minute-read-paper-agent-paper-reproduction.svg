@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="31" font-weight="bold" fill="#1A1B1E">423 次回现论文，只成两成半</text>
+  <text x="60" y="92" font-size="18" fill="#555555">arXiv 2612.03381v1（清华大学团队，2026-12-02 提交）；47 个论文复现任务 × 9 种模型-框架配置 × 5 个基座模型</text>
+
+  <text x="60" y="150" font-size="21" font-weight="bold" fill="#1A1B1E">上：423 次长程运行的执行成功口径（全配置平均）</text>
+  <rect x="60" y="176" width="253" height="52" rx="4" fill="#D55E00"/>
+  <rect x="313" y="176" width="891" height="52" rx="4" fill="#D9D9D9"/>
+  <text x="186" y="209" font-size="22" font-weight="bold" text-anchor="middle" fill="#FFFFFF">23.9%</text>
+  <text x="758" y="209" font-size="20" font-weight="bold" text-anchor="middle" fill="#1A1B1E">未达执行成功标准 76.1%</text>
+  <text x="60" y="264" font-size="18" fill="#555555">另两个口径不得混写：四阶段全过 157/423（37.2%）；最强单配置只过 61.7% 任务</text>
+  <text x="60" y="296" font-size="18" fill="#555555">失败归因：执行阶段占失败集 50.6%</text>
+
+  <text x="60" y="358" font-size="21" font-weight="bold" fill="#1A1B1E">下：最强与最快配置对照（快不等于好）</text>
+  <rect x="60" y="384" width="452" height="46" rx="4" fill="#1A1B1E"/>
+  <text x="72" y="414" font-size="19" font-weight="bold" fill="#FFFFFF">GPT-5.6-sol–Codex</text>
+  <text x="524" y="414" font-size="22" font-weight="bold" text-anchor="end" fill="#FFFFFF">PGap 38.1%</text>
+  <text x="60" y="454" font-size="18" fill="#555555">过全阶段 61.7%（47 任务）；平均 input token 最高：82.49 百万 / 运行</text>
+
+  <rect x="60" y="486" width="740" height="46" rx="4" fill="#D55E00"/>
+  <text x="72" y="516" font-size="19" font-weight="bold" fill="#FFFFFF">Claude Opus 4.8–Claude Code</text>
+  <text x="788" y="516" font-size="22" font-weight="bold" text-anchor="end" fill="#FFFFFF">PGap 62.2%</text>
+  <text x="60" y="556" font-size="18" fill="#555555">平均运行时长最短：2.12 小时；PGap 条越长差距越大（含惩罚项，无有效指标记最大值）</text>
+
+  <text x="60" y="604" font-size="18" fill="#555555">27/47 任务预先降低算力规模；安全违规 16.9% 分母为可评估运行（confident 69 / possible 15）；仓库 2026-10-26 新建，无 license、star 0</text>
+</svg>
