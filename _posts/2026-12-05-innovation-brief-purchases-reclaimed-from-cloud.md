@@ -38,7 +38,7 @@ Hacker News 帖 `50747415`《Adobe Acrobat Pro 2020 perpetual license no longer 
 
 - 首批客户就在帖里：JamesHist 自述公司持有多份 Acrobat Pro 2020 许可且服务已中断；dabinat（`50720274`）自述正从 Backblaze 迁移，转述厂商回应 `their response to that thread was that they didn't know it was happening`（转述，非厂商声明）。反制成本已明码：freeli（`50721152`）`Their MacOS desktop app creates a world-readable (and writable; it's 0777) directory with a world-readable (and writable) file that contains the name of EVERY file backed up on the system.`
 - 账号面同族：Apple 开发者账号悬置 69 天无人响应（`50697631` 703 分）、Anthropic 高峰期停号（`50716345` 507 分，search_by_date API 字段口径）。监管入口由社区一致指认：ajxs（`50751552`）`Talking to your country's consumer affairs regulator is the only way you can make Adobe behave.` accc.gov.au 实测 `403` 本机不可达，只写入口存在性。
-- 三场景付钱的人不同：被停权者付迁移钱，备份用户付时间钱，广告对抗者替厂商付工程税。体检与外壳为域名与服务器费量级，远低于 2 万元，1 人 4 周内可交付；门槛是厂商口径再变，风险是云端改约。与上一篇（[站内：已购音频取回体检]({{ site.baseurl }}/innovation-brief-purchased-audio-portability-check/)）不同：那篇问文件在哪，本篇问许可还活着吗。
+- 三场景付钱的人不同：被停权者付迁移钱，备份用户付时间钱，广告对抗者替厂商付工程税。体检与外壳为域名与服务器费量级，远低于 2 万元，1 人 4 周内可交付；门槛是厂商口径再变，风险是云端改约。与上一篇（[站内：已购音频取不回]({{ site.baseurl }}/innovation-brief-purchased-audio-portability-check/)）不同：那篇问文件在哪，本篇问许可还活着吗。
 
 ## References
 
@@ -49,7 +49,7 @@ Hacker News 帖 `50747415`《Adobe Acrobat Pro 2020 perpetual license no longer 
 - [antonpictures/youtube-punisher（GitHub API 实测 2026-12-04）][repo]
 - [对照帖 50697631、50716345、50687973（search_by_date API 字段口径）][cmp]
 - [accc.gov.au（实测 403，仅入口存在性）][accc]
-- [站内：已购音频取回体检][b46]
+- [站内：已购音频取不回][b46]
 
 
 [hn1]: https://news.ycombinator.com/item?id=50747415
