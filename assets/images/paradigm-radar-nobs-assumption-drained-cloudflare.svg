@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">Cloudflare 同周两篇博文：安全定性不变（theoretical / still safe），行动阈值提前（2029→2027）——结论没变，阈值变了</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">两篇博文的时间序列与逐字结论（均为 Cloudflare 自述口径）</text>
+
+  <line x1="120" y1="280" x2="1120" y2="280" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="120" y1="280" x2="120" y2="286" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="420" y1="280" x2="420" y2="286" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="720" y1="280" x2="720" y2="286" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1020" y1="280" x2="1020" y2="286" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="120" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">11-30</text>
+  <text x="420" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-01</text>
+  <text x="720" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-02</text>
+  <text x="1020" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-03</text>
+
+  <circle cx="120" cy="230" r="7" fill="#D55E00"/>
+  <text x="120" y="206" font-size="12" fill="#1A1B1E" text-anchor="middle">Anthropic 格密码论文发布</text>
+  <line x1="120" y1="237" x2="120" y2="280" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <circle cx="420" cy="170" r="7" fill="#0072B2"/>
+  <text x="420" y="146" font-size="12" fill="#1A1B1E" text-anchor="middle">「still safe」文：purely theoretical（Q-CF2）</text>
+  <line x1="420" y1="177" x2="420" y2="280" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <circle cx="720" cy="230" r="7" fill="#009E73"/>
+  <text x="720" y="206" font-size="12" fill="#1A1B1E" text-anchor="middle">NSA 公告 + 八家联署</text>
+  <line x1="720" y1="237" x2="720" y2="280" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <circle cx="1020" cy="170" r="7" fill="#CC79A7"/>
+  <text x="1020" y="146" font-size="12" fill="#1A1B1E" text-anchor="middle">「Quantum Leap」文：2029→2027（Q-CF3）</text>
+  <line x1="1020" y1="177" x2="1020" y2="280" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <text x="60" y="352" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="352" font-size="14" fill="#555555">「结论没变，行动阈值变了」的逐字证据（Q-CF10，旧文顶部追加更新）</text>
+
+  <rect x="80" y="376" width="1040" height="72" rx="6" fill="#FFFFFF" stroke="#CC79A7" stroke-width="2"/>
+  <text x="100" y="404" font-size="13.5" fill="#1A1B1E">「Dec. 3, 2026: Based on our own risk analysis and the NSA's joint statement, we have accelerated our</text>
+  <text x="100" y="428" font-size="13.5" fill="#1A1B1E">timeline to be fully post-quantum from 2029 to 2027. The results we discuss below are still accurate.」</text>
+
+  <text x="60" y="486" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
+  <text x="80" y="486" font-size="14" fill="#555555">安全定性的量级证据（Q-CF11，原文上标被去标签打平，2 x 实为 2^x）</text>
+
+  <rect x="80" y="510" width="500" height="80" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="100" y="538" font-size="13" fill="#1A1B1E" font-weight="bold">攻击 ML-DSA 的实际复杂度</text>
+  <text x="100" y="562" font-size="12.5" fill="#555555">2^x 量级，x &gt; 1,000（Q-CF11 逐字）</text>
+
+  <rect x="620" y="510" width="500" height="80" rx="6" fill="#FFFFFF" stroke="#009E73" stroke-width="2"/>
+  <text x="640" y="538" font-size="13" fill="#1A1B1E" font-weight="bold">目标安全等级</text>
+  <text x="640" y="562" font-size="12.5" fill="#555555">2^128（较小 ML-DSA 实例，Q-CF11 逐字）</text>
+
+  <text x="60" y="652" font-size="11" fill="#767676">数据：引语编号 Q-CF2/Q-CF3/Q-CF10/Q-CF11 均经 verify_quotes.py 逐字校验（48/48 PASS，实测 2026-12-05）。Cloudflare 数字为自述口径；73% 双口径（Q-CF8/Q-CF9）文中并存，本文只登记不合并。</text>
+</svg>

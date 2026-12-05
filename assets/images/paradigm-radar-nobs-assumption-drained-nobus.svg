@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">NOBUS 假设的两次击穿：AI 实验室论文披露（11-30）与 NSA 公告行为（12-02），方向不同、效果相同</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">NOBUS 假设的原始逻辑链（支撑 WebPKI 信任基础）</text>
+
+  <rect x="80" y="130" width="300" height="64" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="230" y="156" font-size="13" fill="#1A1B1E" text-anchor="middle" font-weight="bold">公开标准无后门</text>
+  <text x="230" y="178" font-size="12" fill="#555555" text-anchor="middle">NIST P-256 / Curve25519</text>
+
+  <line x1="380" y1="162" x2="440" y2="162" stroke="#1A1B1E" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="440" y="130" width="300" height="64" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="590" y="156" font-size="13" fill="#1A1B1E" text-anchor="middle" font-weight="bold">若藏后门，全球社区早该发现</text>
+  <text x="590" y="178" font-size="12" fill="#555555" text-anchor="middle">几万个密码学家的搜索能力</text>
+
+  <line x1="740" y1="162" x2="800" y2="162" stroke="#1A1B1E" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="800" y="130" width="300" height="64" rx="6" fill="#FFFFFF" stroke="#009E73" stroke-width="2"/>
+  <text x="950" y="156" font-size="13" fill="#1A1B1E" text-anchor="middle" font-weight="bold">没被发现 = 大概率不存在</text>
+  <text x="950" y="178" font-size="12" fill="#555555" text-anchor="middle">「保密即安全」的密码学版本</text>
+
+  <text x="60" y="248" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="248" font-size="14" fill="#555555">本周的两个击穿方向（各自独立、逐字证据）</text>
+
+  <rect x="80" y="272" width="500" height="150" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="100" y="300" font-size="14" fill="#1A1B1E" font-weight="bold">方向一：AI 实验室论文披露（2026-11-30）</text>
+  <text x="100" y="326" font-size="12.5" fill="#555555">Cloudflare 逐字（Q-CF1）：Anthropic 发布四篇格密码</text>
+  <text x="100" y="346" font-size="12.5" fill="#555555">数学论文 + Lean 形式化。CIRG 逐字（Q-CIRG2）：攻击</text>
+  <text x="100" y="366" font-size="12.5" fill="#555555">所需计算量「vastly more」 than 此前最佳攻击——</text>
+  <text x="100" y="386" font-size="12.5" fill="#555555">结果不实用，但「AI 能产出新结果」本身已成立。</text>
+  <text x="100" y="410" font-size="12" fill="#D55E00">含义：发现弱点的主体多了一类——AI 实验室。</text>
+
+  <rect x="620" y="272" width="500" height="150" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="640" y="300" font-size="14" fill="#1A1B1E" font-weight="bold">方向二：NSA 公告行为（2026-12-02）</text>
+  <text x="640" y="326" font-size="12.5" fill="#555555">Tailscale 逐字（Q-TS2）：NSA 称前沿 AI 实验室私下</text>
+  <text x="640" y="346" font-size="12.5" fill="#555555">披露了影响在用密码系统安全的近期发现。一个机构</text>
+  <text x="640" y="366" font-size="12.5" fill="#555555">公开要求离开某类算法 = 承认继续用的风险大于保密</text>
+  <text x="640" y="386" font-size="12.5" fill="#555555">的收益。Valsorda 逐字（Q-FV3）：这指向经典攻击。</text>
+  <text x="640" y="410" font-size="12" fill="#0072B2">含义：「没人披露 = 没有弱点」的等式断了。</text>
+
+  <text x="60" y="472" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
+  <text x="80" y="472" font-size="14" fill="#555555">击穿后的制度后果：披露成为默认动作</text>
+
+  <rect x="80" y="496" width="1040" height="80" rx="6" fill="#FFFFFF" stroke="#CC79A7" stroke-width="2"/>
+  <text x="100" y="524" font-size="13" fill="#1A1B1E">tptacek 逐字（H-1，评论 50763052）：「There is no such thing as a legally binding "gag order" on non-nuclear secrets;</text>
+  <text x="100" y="548" font-size="13" fill="#1A1B1E">NSA has no mechanism to "gag" a frontier lab about cryptography releases...」——对非核机密不存在保密令，</text>
+  <text x="100" y="568" font-size="12.5" fill="#555555">当披露成为默认动作，「没人披露」不再携带任何信息量。这是信息经济学的反转，不是技术突破。</text>
+
+  <text x="60" y="652" font-size="11" fill="#767676">数据：引语编号 Q-CF1/Q-CIRG2/Q-TS2/Q-FV3/H-1 均经 verify_quotes.py / verify_hn_quotes.py 逐字校验（48/48 + 9/9 PASS，实测 2026-12-05）。NSA 原文 Access Denied，措辞为厂商二手引述。</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1A1B1E"/>
+    </marker>
+  </defs>
+</svg>
