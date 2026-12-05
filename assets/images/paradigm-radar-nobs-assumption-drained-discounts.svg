@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">三条硬折扣逐字可查：AI 没破任何东西、P-256 被破只是推测、NSA 措辞全是二手；中间立场：不知道破了什么，但知道前提没了</text>
+
+  <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="108" font-size="14" fill="#555555">三条硬折扣与逐字证据（引语编号均经 verify_quotes.py / verify_hn_quotes.py 校验）</text>
+
+  <rect x="60" y="132" width="1080" height="96" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="80" y="160" font-size="13.5" fill="#1A1B1E" font-weight="bold">折扣一：「AI 破了密码」没破任何东西</text>
+  <text x="80" y="184" font-size="12" fill="#555555">CIRG 定性 asymptotic / galactic（Q-CIRG2/Q-CIRG3）；Cloudflare 定性 purely theoretical，量级 2^x, x&gt;1000 vs 2^128（Q-CF2/Q-CF11）</text>
+  <text x="80" y="206" font-size="12" fill="#767676">两个独立第三方，结论一致：结果本身不实用。</text>
+
+  <rect x="60" y="244" width="1080" height="96" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="80" y="272" font-size="13.5" fill="#1A1B1E" font-weight="bold">折扣二：「P-256 已被破」是推测，不是事实</text>
+  <text x="80" y="296" font-size="12" fill="#555555">Valsorda 自陈 likely broken or significantly weaker than we thought（Q-FV1）；HN mikece 质疑证据链（H-5）、free_bip 定性恐慌（H-6）</text>
+  <text x="80" y="318" font-size="12" fill="#767676">独立博客 Unmitigated Risk 唱反调：旧指引本就指定 P-384 / RSA≥3072（Q-UR3）。</text>
+
+  <rect x="60" y="356" width="1080" height="96" rx="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <text x="80" y="384" font-size="13.5" fill="#1A1B1E" font-weight="bold">折扣三：NSA 原文不可达，所有措辞都是二手</text>
+  <text x="80" y="408" font-size="12" fill="#555555">nsa.gov 两次抓取均 Access Denied（存档 off_nsa.html / off_nsa2.html）；本文只引 Tailscale / Mozilla / Cloudflare 文内已校验转述句</text>
+  <text x="80" y="430" font-size="12" fill="#767676">不出现任何自造的 NSA 逐字句。</text>
+
+  <text x="60" y="492" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="492" font-size="14" fill="#555555">中间立场：perrygeo（HN 评论 50736305，H-7）——时机、「立即」语气、刻意省略 256-bit ECC，本身就是强信号</text>
+
+  <rect x="80" y="512" width="1040" height="60" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
+  <text x="100" y="536" font-size="12.5" fill="#1A1B1E">「But the timing, the "Immediate" tone, and explicit omission of 256 bit ECC is a strong signal that something is up.」</text>
+  <text x="100" y="558" font-size="12" fill="#555555">NOBUS 假设作废后的社区真实心态：不知道具体破了什么，但知道「保密即安全」这个前提没了。</text>
+
+  <text x="60" y="612" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
+  <text x="80" y="612" font-size="14" fill="#555555">证据链结构：第三方定性（折扣一）→ 推测与事实之分（折扣二）→ 来源可达性（折扣三）→ 中间立场（b 面板）</text>
+
+  <text x="60" y="652" font-size="11" fill="#767676">数据：引语编号 Q-CIRG2/Q-CIRG3/Q-CF2/Q-CF11/Q-FV1/Q-UR3/H-5/H-6/H-7 均经逐字校验（verify_quotes.py total=49 pass=49、verify_hn_quotes.py total=9 fail=0，实测 2026-12-05）。HN 评论 ID：mikece=50734994、free_bip=50735393、perrygeo=50736305。数据色相：朱=D55E00（折扣）、蓝=0072B2（中间立场）。</text>
+</svg>

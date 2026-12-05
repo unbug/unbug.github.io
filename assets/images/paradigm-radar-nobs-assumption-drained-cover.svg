@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif">
   <rect width="1200" height="675" fill="#FFFFFF"/>
-  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">封面：NSA 公告帖 2763 分 / 全树 1268 评（实测 2026-12-05 09:56 GMT+8）；GitHub 公告后两天新建 172 个 PQC 仓</text>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">封面：NSA 公告帖 2763 分 / 全树 1268 评（实测 2026-12-05 09:56 GMT+8）；GitHub 公告后两天新建 169 个 PQC 仓、三天并集 172</text>
 
   <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
   <text x="80" y="108" font-size="14" fill="#555555">本周热度矩阵（Hacker News items API 全树口径，条长按分数等比，实测 2026-12-05 09:56 GMT+8）</text>
@@ -16,26 +16,26 @@
 
   <text x="420" y="160" font-size="12.5" fill="#1A1B1E" text-anchor="end">NSA 公告帖 50730738</text>
   <rect x="430" y="146" width="637" height="20" fill="#D55E00"/>
-  <text x="1077" y="160" font-size="12" fill="#1A1B1E">2,763 分 / 1,268 评</text>
+  <text x="1077" y="160" font-size="12" fill="#FFFFFF">2,763 分 / 1,268 评</text>
 
   <text x="420" y="192" font-size="12.5" fill="#1A1B1E" text-anchor="end">Valsorda 解读帖 50734452</text>
   <rect x="430" y="178" width="265" height="20" fill="#0072B2"/>
   <text x="705" y="192" font-size="12" fill="#1A1B1E">1,148 分 / 330 评</text>
 
   <text x="420" y="224" font-size="12.5" fill="#1A1B1E" text-anchor="end">WireGuard 邮件列表帖 50736464</text>
-  <rect x="430" y="210" width="229" height="20" fill="#009E73"/>
+  <rect x="430" y="210" width="229" height="20" fill="#999999"/>
   <text x="669" y="224" font-size="12" fill="#1A1B1E">993 分 / 220 评</text>
 
   <text x="420" y="256" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cloudflare Quantum Leap 帖 50744609</text>
-  <rect x="430" y="242" width="210" height="20" fill="#CC79A7"/>
+  <rect x="430" y="242" width="210" height="20" fill="#999999"/>
   <text x="650" y="256" font-size="12" fill="#1A1B1E">910 分 / 455 评</text>
 
   <text x="420" y="288" font-size="12.5" fill="#1A1B1E" text-anchor="end">CIRG 首份声明帖 50707834</text>
-  <rect x="430" y="274" width="188" height="20" fill="#E69F00"/>
+  <rect x="430" y="274" width="188" height="20" fill="#999999"/>
   <text x="628" y="288" font-size="12" fill="#1A1B1E">813 分 / 440 评</text>
 
   <text x="420" y="320" font-size="12.5" fill="#1A1B1E" text-anchor="end">an.dywa.ng ECC 帖 50762585</text>
-  <rect x="430" y="306" width="178" height="20" fill="#56B4E9"/>
+  <rect x="430" y="306" width="178" height="20" fill="#999999"/>
   <text x="618" y="320" font-size="12" fill="#1A1B1E">770 分 / 523 评（较简报 +12 分 / +5 评）</text>
 
   <text x="60" y="420" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
@@ -46,20 +46,20 @@
   <text x="650" y="622" font-size="12.5" fill="#1A1B1E" text-anchor="middle">60</text>
   <text x="1100" y="622" font-size="12.5" fill="#1A1B1E" text-anchor="middle">120</text>
 
-  <rect x="290" y="452" width="385" height="34" fill="#D55E00"/>
+  <rect x="290" y="452" width="700" height="34" fill="#D55E00"/>
   <text x="280" y="474" font-size="13" fill="#1A1B1E" text-anchor="end">12-03</text>
-  <text x="685" y="474" font-size="12.5" fill="#1A1B1E">105 个仓</text>
+  <text x="998" y="474" font-size="12.5" fill="#FFFFFF" text-anchor="end">105 个仓</text>
 
-  <rect x="290" y="500" width="235" height="34" fill="#0072B2"/>
+  <rect x="290" y="500" width="427" height="34" fill="#0072B2"/>
   <text x="280" y="522" font-size="13" fill="#1A1B1E" text-anchor="end">12-04</text>
-  <text x="535" y="522" font-size="12.5" fill="#1A1B1E">64 个仓</text>
+  <text x="725" y="522" font-size="12.5" fill="#FFFFFF">64 个仓</text>
 
-  <rect x="290" y="548" width="14" height="34" fill="#009E73"/>
+  <rect x="290" y="548" width="20" height="34" fill="#999999"/>
   <text x="280" y="570" font-size="13" fill="#1A1B1E" text-anchor="end">12-05</text>
-  <text x="314" y="570" font-size="12.5" fill="#1A1B1E">3 个仓（截至实测时刻）</text>
+  <text x="318" y="570" font-size="12.5" fill="#1A1B1E">3 个仓（截至实测时刻）· 两天 169 / 三天并集 172</text>
 
   <line x1="290" y1="440" x2="290" y2="600" stroke="#999999" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="290" y="436" font-size="12" fill="#555555" text-anchor="middle">NSA 公告 2026-12-02</text>
 
-  <text x="60" y="652" font-size="11" fill="#767676">数据：Hacker News Algolia items API 全树口径 + GitHub Search API（q=pqc/post-quantum, in:name,description, created:&gt;2026-12-02，并集 top-100），实测 2026-12-05 09:56 GMT+8。NSA 原文 Access Denied，公告措辞均为厂商二手引述；星数/分数为可变值。</text>
+  <text x="60" y="652" font-size="11" fill="#767676">数据：Hacker News Algolia items API 全树口径 + GitHub Search API（q=pqc/post-quantum, in:name,description, created:&gt;2026-12-02，并集 top-100；聚类存档 gh_dec_cluster.txt），实测 2026-12-05 09:56 GMT+8。NSA 原文 Access Denied，公告措辞均为厂商二手引述；分数/仓数为可变值。</text>
 </svg>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif">
   <rect width="1200" height="675" fill="#FFFFFF"/>
   <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">行动阈值重写：一周内六个主体各自改时间表或交付实现；NCSC 单列为「重申已有时间表」而非提速</text>
 
   <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
-  <text x="80" y="108" font-size="14" fill="#555555">各主体动作与逐字依据（横轴为日期，2026-11-30 至 12-04）</text>
+  <text x="80" y="108" font-size="14" fill="#555555">各主体动作与逐字依据（横轴为日期，2026-11-30 至 12-05）</text>
 
   <line x1="120" y1="360" x2="1120" y2="360" stroke="#1A1B1E" stroke-width="0.75"/>
   <line x1="120" y1="360" x2="120" y2="366" stroke="#1A1B1E" stroke-width="0.75"/>
@@ -11,15 +11,13 @@
   <line x1="520" y1="360" x2="520" y2="366" stroke="#1A1B1E" stroke-width="0.75"/>
   <line x1="720" y1="360" x2="720" y2="366" stroke="#1A1B1E" stroke-width="0.75"/>
   <line x1="920" y1="360" x2="920" y2="366" stroke="#1A1B1E" stroke-width="0.75"/>
-  <line x1="1120" y1="360" x2="1120" y2="366" stroke="#1A1B1E" stroke-width="0.75"/>
   <text x="120" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">11-30</text>
   <text x="320" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-01</text>
   <text x="520" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-02</text>
   <text x="720" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-03</text>
-  <text x="920" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-04</text>
-  <text x="1120" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-05</text>
+  <text x="920" y="388" font-size="12.5" fill="#1A1B1E" text-anchor="middle">12-04/05</text>
 
-  <circle cx="120" cy="310" r="7" fill="#D55E00"/>
+  <circle cx="120" cy="310" r="7" fill="#999999"/>
   <text x="120" y="286" font-size="12" fill="#1A1B1E" text-anchor="middle">Anthropic 四篇格密码论文（Q-CF1）</text>
   <line x1="120" y1="317" x2="120" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
@@ -27,23 +25,23 @@
   <text x="320" y="226" font-size="12" fill="#1A1B1E" text-anchor="middle">Cloudflare「still safe」文（Q-CF6）</text>
   <line x1="320" y1="257" x2="320" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
-  <circle cx="520" cy="310" r="7" fill="#009E73"/>
+  <circle cx="520" cy="310" r="7" fill="#D55E00"/>
   <text x="520" y="286" font-size="12" fill="#1A1B1E" text-anchor="middle">NSA 公告 + 八家联署（Q-TS2/Q-OAI1）</text>
   <line x1="520" y1="317" x2="520" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
-  <circle cx="720" cy="250" r="7" fill="#CC79A7"/>
+  <circle cx="720" cy="250" r="7" fill="#D55E00"/>
   <text x="720" y="226" font-size="12" fill="#1A1B1E" text-anchor="middle">Cloudflare 2029→2027（Q-CF3）+ Mozilla 加速（Q-MZ1）</text>
   <line x1="720" y1="257" x2="720" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
-  <circle cx="720" cy="190" r="7" fill="#E69F00"/>
+  <circle cx="720" cy="190" r="7" fill="#999999"/>
   <text x="720" y="166" font-size="12" fill="#1A1B1E" text-anchor="middle">Tailscale v1.106 ML-KEM-768（Q-TS3）</text>
   <line x1="720" y1="197" x2="720" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
-  <circle cx="920" cy="310" r="7" fill="#56B4E9"/>
+  <circle cx="920" cy="310" r="7" fill="#999999"/>
   <text x="920" y="286" font-size="12" fill="#1A1B1E" text-anchor="middle">Chrome P-256 CA 硬日期 2027-03-15（Q-CR1）</text>
   <line x1="920" y1="317" x2="920" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
-  <circle cx="920" cy="190" r="7" fill="#999999"/>
+  <circle cx="920" cy="190" r="7" fill="#0072B2" stroke="#1A1B1E" stroke-width="1.5"/>
   <text x="920" y="166" font-size="12" fill="#1A1B1E" text-anchor="middle">NCSC 重申 2031-01-01（Q-NC1，非提速）</text>
   <line x1="920" y1="197" x2="920" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="3 3"/>
 
@@ -62,9 +60,9 @@
   <text x="640" y="480" font-size="13" fill="#1A1B1E" font-weight="bold">Chrome：2027-03-15 CA 密钥硬日期</text>
   <text x="640" y="500" font-size="12" fill="#555555">逐字 Q-CR1：「stop trusting Certification Authority (CA) keys using ECDSA P-256」</text>
 
-  <rect x="620" y="524" width="500" height="56" rx="6" fill="#FFFFFF" stroke="#009E73" stroke-width="2"/>
+  <rect x="620" y="524" width="500" height="56" rx="6" fill="#FFFFFF" stroke="#0072B2" stroke-width="2"/>
   <text x="640" y="548" font-size="13" fill="#1A1B1E" font-weight="bold">OpenSSH：10.1 告警 / 10.0 默认 mlkem768x25519</text>
   <text x="640" y="568" font-size="12" fill="#555555">逐字 Q-OS1：「OpenSSH 10.1 started warning users when connections use...」</text>
 
-  <text x="60" y="652" font-size="11" fill="#767676">数据：引语编号 Q-CF1/Q-CF3/Q-CF6/Q-TS2/Q-TS3/Q-OAI1/Q-MZ1/Q-CR1/Q-OS1/Q-NC1 均经 verify_quotes.py 逐字校验（48/48 PASS，实测 2026-12-05）。NSA 原文 Access Denied，措辞为厂商二手引述。</text>
+  <text x="60" y="652" font-size="11" fill="#767676">数据：引语编号 Q-CF1/Q-CF3/Q-CF6/Q-TS2/Q-TS3/Q-OAI1/Q-MZ1/Q-CR1/Q-OS1/Q-NC1 均经 verify_quotes.py 逐字校验（49/49 PASS，实测 2026-12-05）。NSA 原文 Access Denied，措辞为厂商二手引述。数据色相：朱=D55E00（加速动作）、蓝=0072B2（硬日期/交付）、灰=999999（背景事件）。</text>
 </svg>

@@ -4,12 +4,12 @@ title: AI 范式雷达：《AI 把密码学的保密优势抽干了》
 author: unbug
 categories: [AI, ParadigmRadar]
 image: assets/images/paradigm-radar-nobs-assumption-drained-cover.svg
-image_alt: "封面：上段为本周热度矩阵（主锚帖 NSA 公告 2763 分/全树 1268 评，Hacker News items API 全树口径，实测 2026-12-05 09:56 GMT+8）；下段为 GitHub 新建 PQC 仓库按创建日聚类（12-03 = 105、12-04 = 64、12-05 = 3，Search API 并集 top-100 口径）；底注：NSA 原文 Access Denied，公告措辞全部为厂商二手引述"
+image_alt: "封面：上段为本周热度矩阵（主锚帖 NSA 公告 2763 分/全树 1268 评，Hacker News items API 全树口径，实测 2026-12-05 09:56 GMT+8）；下段为 GitHub 新建 PQC 仓库按创建日聚类（两天 169、三天并集 172，Search API 并集 top-100 口径）；底注：NSA 原文 Access Denied，公告措辞全部为厂商二手引述"
 tags: [post-quantum-cryptography, trust-infrastructure, ai-discovery, webpki, responsible-disclosure]
 description: "NSA 公告、八家联署与一周内的时间表改写共同作废了密码学的 NOBUS 假设：AI 产出的攻击并不实用，但披露制度反转让保密不再等于安全。"
 ---
 
-`2026-12-02`，美国国家安全局（NSA）发布了一份公告，标题逐字是「NSA advises immediate transition to post-quantum cryptography」。它在 Hacker News 上对应的帖子 `50730738`，实测 `2026-12-05 09:56` GMT+8 为 **2763 分 / 全树 1268 条评论**——本周全站第一。公告本身没有点名任何算法，也没有给出任何可复现的攻击细节；真正让这一周成为范式事件的，是围绕它发生的一连串动作：八家厂商同日联署、Cloudflare 把全面后量子的时间表从 `2029` 拉到 `2027`、Chrome 给出 `2027-03-15` 的硬日期、Tailscale 与 OpenSSH 各自交付了抗量子的密钥协商、GitHub 上三天内冒出上百个 PQC 审计工具仓。
+`2026-12-02`，美国国家安全局（NSA）发布了一份公告，标题逐字是「NSA advises immediate transition to post-quantum cryptography」。它在 Hacker News 上对应的帖子 `50730738`，实测 `2026-12-05 09:56` GMT+8 为 **2763 分 / 全树 1268 条评论**——本周全站第一。公告本身没有点名任何算法，也没有给出任何可复现的攻击细节；真正让这一周成为范式事件的，是围绕它发生的一连串动作：八家厂商同日联署、Cloudflare 把全面后量子的时间表从 `2029` 拉到 `2027`、Chrome 给出 `2027-03-15` 的硬日期、Tailscale 本周交付 v1.106 抗量子密钥协商（OpenSSH 则是 `10.1` 起对非抗量子连接告警，其抗量子默认早在 `10.0`/`2025-04` 就已落地）、GitHub 上三天内冒出上百个 PQC 相关仓库。
 
 把这些动作串起来的那根线，不是「量子计算机快来了」，也不是「AI 破了密码」。本文的因果链只有三段，每一段都有逐字证据：**AI 产出了密码学结果 → 结果本身不实用（两个独立第三方已定性）→ 但披露制度反转了，一个支撑了十年的假设被作废**。第三段才是范式变化本身。
 
@@ -80,7 +80,7 @@ CIRG 的声明（Q-CIRG4）甚至反过来呼吁更多披露：「Finally, we ur
 
 ## 生态层：GitHub 三天冒出的不是新算法，是审计工具
 
-波不只在厂商博客里。按 GitHub Search API 实测（`2026-12-05`，口径：`q=pqc+in:name,description+created:>2026-12-02` 与 `post-quantum` 同式取并集 top-100），NSA 公告后两天内新建了 **172 个** PQC 相关仓库，按创建日聚类：**12-03 = 105 个、12-04 = 64 个、12-05 = 3 个**。作为对照，公告前一周（`created:2026-11-25..2026-12-01`）的同类仓总量是 pqc=152、post-quantum=369——**公告后三天的增量超过了前一周整周**。这是教科书级的「同日 created_at 聚类」波形证据。
+波不只在厂商博客里。按 GitHub Search API 实测（`2026-12-05 09:40` GMT+8，口径：`q=pqc+in:name,description+created:>2026-12-02` 与 `post-quantum` 同式取并集 top-100），NSA 公告（`12-02`）后两天内新建了 **169 个** PQC 相关仓库（`12-03 = 105` + `12-04 = 64`），三天并集共 **172 个**（含 `12-05 = 3`，截至实测时刻）。作为对照，公告前一周（`created:2026-11-25..2026-12-01`，同 query 形式）的 total_count 是 pqc=152、post-quantum=369；同一批重测（`2026-12-05 10:21` GMT+8，存档 `gh_baseline_remeasure.txt`）的 12 月窗已漂到 pqc=210、post-quantum=474——无论取哪一组同批数字，**公告后三天的增量都超过了前一周整周**（210>152、474>369）。这是教科书级的「同日 created_at 聚类」波形证据。
 
 最有信息量的是这 172 个仓长什么样：**59 个**命中 readiness/checker/audit/inventory 类关键词，**15 个**直接做成了 coding-agent skill（`count_gh_pqc.py` 输出，关键词判定大小写不敏感、不去重词干）。也就是说，这波长出来的不是「新密码算法」，而是**大量「查你自己哪里还在用旧算法」的审计工具**。两个 repo description 字段逐字（Q-GH1 / Q-GH2）：
 
@@ -89,7 +89,7 @@ CIRG 的声明（Q-CIRG4）甚至反过来呼吁更多披露：「Finally, we ur
 
 这里必须与雷达 `38`/`39` 两期的「接入权计价」切割清楚：那些期讲的是 agent 访问被单独计费，是**计费层**；本期这批 skill 是**免费开源的合规检查器**，不是计费层。两者唯一的表面交集是「agent skill」这个形态，机制完全不同。
 
-![GitHub 建仓聚类与工具形态：172 仓、59 审计类、15 agent-skill；实测 2026-12-05]({{ site.baseurl }}/assets/images/paradigm-radar-nobs-assumption-drained-github.svg)
+![GitHub 建仓聚类与工具形态：两天 169 / 三天并集 172 仓、59 审计类、15 agent-skill；实测 2026-12-05]({{ site.baseurl }}/assets/images/paradigm-radar-nobs-assumption-drained-github.svg)
 
 ## 反方与折扣：三条必须摆出来的硬折扣
 
@@ -103,6 +103,8 @@ CIRG 的声明（Q-CIRG4）甚至反过来呼吁更多披露：「Finally, we ur
 
 还有一条中间立场值得记录：perrygeo（评论 `50736305`，H-7）逐字写道「But the timing, the "Immediate" tone, and explicit omission of 256 bit ECC is a strong signal that something is up.」——公告本身没说任何新威胁，但时机、「立即」的语气、以及对 256-bit ECC 的刻意省略，本身就是强信号。这正是 NOBUS 假设被作废后，社区的真实心态：**不知道具体破了什么，但知道「保密即安全」这个前提没了**。
 
+![三条硬折扣与中间立场：每条折扣的逐字证据与提出者；引语均经逐字校验]({{ site.baseurl }}/assets/images/paradigm-radar-nobs-assumption-drained-discounts.svg)
+
 ## Cloudflare 的两篇博文：结论没变，行动阈值变了
 
 本期最好的成稿素材，是 Cloudflare 在同两周内发了两篇结论相反的博文。
@@ -115,9 +117,7 @@ CIRG 的声明（Q-CIRG4）甚至反过来呼吁更多披露：「Finally, we ur
 
 ![Cloudflare 两篇博文：结论与安全定性不变、行动阈值提前；引语经逐字校验]({{ site.baseurl }}/assets/images/paradigm-radar-nobs-assumption-drained-cloudflare.svg)
 
-## 与相邻各期的切割线
-
-这一期跳出了雷达 `36`–`42` 连续七期的 agent/经济层家族，是七期以来第一次。为避免读者混淆，把切割线写明：
+与相邻各期的切割线也在这里写明。这一期跳出了雷达 `36`–`42` 连续七期的 agent/经济层家族，是七期以来第一次：
 
 - **vs 雷达 42（[《GPU 的能力分配第一次有了可审计替代层》]({{ site.baseurl }}/paradigm-radar-clean-room-gpu-driver/)）**：两期唯一交集词是「可审计」。但 42 审的是**驱动行为**（把别人的闭源实现重写一份变成可审计的），本期盘点的是**自己系统里的算法清单**。42 属「开源替换」家族，本期不属。
 - **vs 雷达 41（[《同一个模型名背后：七件不可见的服务端工程》]({{ site.baseurl }}/paradigm-radar-same-name-model-invisible-engineering/)）**：41 的不透明主体是**模型供应商对使用者**；本期的「不透明」主体是**情报机构对全世界**，且本周的动作是反向的——把藏着的东西登记进国家安全议程。机制层不同。

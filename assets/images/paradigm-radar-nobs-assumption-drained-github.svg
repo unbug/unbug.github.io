@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
   <rect width="1200" height="675" fill="#FFFFFF"/>
-  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">生态层：NSA 公告后两天新建 172 个 PQC 仓，其中 59 个审计类、15 个 agent-skill——长出的不是新算法，是盘点工具</text>
+  <text x="60" y="52" font-size="16" font-weight="bold" fill="#1A1B1E">生态层：NSA 公告后两天新建 169 个 PQC 仓（三天并集 172），其中 59 个审计类、15 个 agent-skill——长出的不是新算法，是盘点工具</text>
 
   <text x="60" y="108" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
   <text x="80" y="108" font-size="14" fill="#555555">GitHub Search API 新建仓聚类（q=pqc/post-quantum, in:name,description, created:&gt;2026-12-02，并集 top-100，实测 2026-12-05）</text>
