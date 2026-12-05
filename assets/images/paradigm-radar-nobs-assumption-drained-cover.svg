@@ -16,7 +16,7 @@
 
   <text x="420" y="160" font-size="12.5" fill="#1A1B1E" text-anchor="end">NSA 公告帖 50730738</text>
   <rect x="430" y="146" width="637" height="20" fill="#D55E00"/>
-  <text x="1077" y="160" font-size="12" fill="#FFFFFF">2,763 分 / 1,268 评</text>
+  <text x="1057" y="160" font-size="12" fill="#FFFFFF" text-anchor="end">2,763 分 / 1,268 评</text>
 
   <text x="420" y="192" font-size="12.5" fill="#1A1B1E" text-anchor="end">Valsorda 解读帖 50734452</text>
   <rect x="430" y="178" width="265" height="20" fill="#0072B2"/>
@@ -48,11 +48,11 @@
 
   <rect x="290" y="452" width="700" height="34" fill="#D55E00"/>
   <text x="280" y="474" font-size="13" fill="#1A1B1E" text-anchor="end">12-03</text>
-  <text x="998" y="474" font-size="12.5" fill="#FFFFFF" text-anchor="end">105 个仓</text>
+  <text x="982" y="474" font-size="12.5" fill="#FFFFFF" text-anchor="end">105 个仓</text>
 
   <rect x="290" y="500" width="427" height="34" fill="#0072B2"/>
   <text x="280" y="522" font-size="13" fill="#1A1B1E" text-anchor="end">12-04</text>
-  <text x="725" y="522" font-size="12.5" fill="#FFFFFF">64 个仓</text>
+  <text x="725" y="522" font-size="12.5" fill="#1A1B1E">64 个仓</text>
 
   <rect x="290" y="548" width="20" height="34" fill="#999999"/>
   <text x="280" y="570" font-size="13" fill="#1A1B1E" text-anchor="end">12-05</text>
