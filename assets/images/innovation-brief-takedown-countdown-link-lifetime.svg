@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
   <rect width="1200" height="630" fill="#FFFFFF"/>
-  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">图书馆剔旧书架：一封限期信之后，谁的链接先下架</text>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">快递代收点：包裹还在架上，取件码先失效</text>
   <text x="60" y="96" font-size="18" fill="#555555">热度与站点状态均为实测 2026-12-06；本期专利检索面不可用，全文零公开号（诚实缺口）</text>
 
   <text x="60" y="150" font-size="22" font-weight="bold" fill="#1A1B1E">架上轨迹：期限公告 → 期限已过 → 横幅撤下 → 页面仍在（快照字节实测）</text>
@@ -26,7 +26,7 @@
   <rect x="470" y="366" width="470" height="26" rx="4" fill="#D9D9D9"/>
   <text x="762" y="386" font-size="19" font-weight="bold" fill="#1A1B1E">832 分 / 450 条全树评论</text>
 
-  <text x="60" y="448" font-size="22" font-weight="bold" fill="#1A1B1E">剔旧记录：谁被记住了（Wayback CDX 实测 2026-12-06）</text>
+  <text x="60" y="448" font-size="22" font-weight="bold" fill="#1A1B1E">滞留记录：谁被记住了（Wayback CDX 实测 2026-12-06）</text>
   <text x="60" y="484" font-size="18" fill="#555555">arm.jonpalmisc.com</text>
   <rect x="470" y="466" width="470" height="26" rx="4" fill="#D55E00"/>
   <text x="762" y="486" font-size="19" font-weight="bold" fill="#FFFFFF">74 次抓取（html 47 次）</text>
@@ -34,5 +34,5 @@
   <rect x="470" y="510" width="470" height="26" rx="4" fill="#D9D9D9"/>
   <text x="762" y="530" font-size="19" font-weight="bold" fill="#1A1B1E">最近抓取 20261023 / 快照全 0</text>
 
-  <text x="60" y="586" font-size="20" font-weight="bold" fill="#D55E00">付费位：永久短链加公开状态页，替这条链接的存在负责</text>
+  <text x="60" y="586" font-size="20" font-weight="bold" fill="#D55E00">付费位：永久取件码加公开状态页，替这条链接的存在负责</text>
 </svg>
