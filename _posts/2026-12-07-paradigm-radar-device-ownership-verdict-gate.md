@@ -25,7 +25,7 @@ description: "同一周内苹果权限闸门改名、加州人工客服法案推
 
 **立法与监管（互不隶属主体）**：加州要求企业开放人工客服通道的法案在推进（HN 帖 `50771319`，`2026-12-05`）。原文页面被 Cloudflare 拦截，本文只能按**社区报告/HN 帖子称**口径转述，不写「法案规定」。同周巴西方面就 YouTube 假 AI 医生向 Google 开单，同样是社区报告口径（HN 帖 `50777949`）。
 
-**用户侧清算串**：`2026-12-04`，一个 GCP 用户在 reddit 报告 AI 告警迟到 `10` 小时、账单冲到约 `76K` 美元、本人被送进催收（HN 帖 `50760520`，实测 `613` 分 / 全树 `344`，社区报告口径，不写「谷歌承认」）；`2026-12-05` 的 Ask HN「如何联系到 Microsoft 的真人解决问题」（HN 帖 `50773852`，实测 `53` 分 / 全树 `31`）把同一情绪说成了公共问题。
+**用户侧清算串**：`2026-12-04`，一个 GCP 用户在 reddit 报告 AI 告警迟到 `10` 小时、账单冲到约 `76K` 美元、本人被送进催收（HN 帖 `50760520`，实测 `613` 分 / 全树 `344`，社区报告口径，不写「谷歌承认」）；`2026-12-05` 的 Ask HN「如何联系到 Microsoft 的真人解决问题（题面中文为转述）」（HN 帖 `50773852`，实测 `53` 分 / 全树 `31`）把同一情绪说成了公共问题。
 
 **独立研究者（可复现实验）**：同一周，安全研究者发出第一人称实验（原文英文，标题逐字「My second-hand 5G router came with a Tailscale backdoor named after me」）：「When it showed up, I SSH'd in to see what was running and noticed it was already connected to someone else's Tailscale network — configured as an exit node , advertising my home LAN ( 192.168.1.0/24 ) as a subnet route, with key expiry turned off. The machine name in that tailnet was telstra-black- followed by my surname. The node was created on 25 November at 13:59 Czech time.」二手设备出厂即带着前卖家配的 exit node、密钥永不过期、tailnet 节点名甚至带上了**买家**的姓氏——「backdoor」是作者自己的定性，本文保持「作者称」口径。Tailscale 是一种尾网（tailnet）组网工具，这台路由器的出厂信任绑定随二手流转原样交给了陌生人，这是「设备-云信任绑定不可见」最具体的一次复现。
 
@@ -64,7 +64,7 @@ GrapheneOS 自己的主张也要带主体归属。其官方兼容指南逐字：
 
 **反方二（替代方案也是新看门人）**：评论 `50772514`，作者 izacus（主锚帖）：「Last I checked GrapheneOS was very much against building an independent attestation database (essentially "safe, audited ROM releases" DB) that they'd be beholden to. So they practically want every app to add their keys specifically as an exception (which obviously doesn't include other opensource ROMs).」——这与上节 GrapheneOS 对 Unified Attestation 的批评形成镜像：谁签发白名单，谁就是新的 gatekeeper。
 
-**争议中的合规主张**：评论 `50772003`，作者 cowlevel：「For example, attestation is mandatory by law for banking apps in the EU. Given that, why shouldn't GrapheneOS be on the list?」——但这条「欧盟法律强制银行 app 用 attestation」在同树被 izacus（`50772512`）质疑并要求给出法规出处，又被 holgerschurig（`50773988`）直接指为「This untrue.」。**它是帖内未证实主张，本文只呈现争议两侧，不采信任一侧。**
+**争议中的合规主张**：评论 `50772003`，作者 cowlevel：「For example, attestation is mandatory by law for banking apps in the EU. Given that, why shouldn't GrapheneOS be on the list?」——但这条「欧盟法律强制银行 app 用 attestation（转述）」在同树被 izacus（`50772512`）质疑并要求给出法规出处，又被 holgerschurig（`50773988`）直接指为「This untrue.」。**它是帖内未证实主张，本文只呈现争议两侧，不采信任一侧。**
 
 **反方三（证明与安全脱钩）**：评论 `50773201`，作者 realusername（主锚帖）：「Play Integrity in practice just means "Google approved"」——机制输出的从来不是「安全」，是「已获批准」。
 
@@ -92,7 +92,7 @@ GrapheneOS 自己的主张也要带主体归属。其官方兼容指南逐字：
 
 本节的数字全部实测 `2026-12-06`，口径先行，避免互串。
 
-Hacker News 全部为 items API 递归 children 全树口径（不是侧栏 Firebase 口径、也不是 search API 的 num_comments 字段口径），终版复跑 `12:55` GMT+8：主锚 `50770970` 为 `818` 分 / `424` 条（侧栏同时显示 `435`，两口径不混用；CEO 复测出现 `819`，漂移 `+1` 以内）；加州法案帖 `652` / `387`（复测 `654`，漂移 `+2` 以内）；GCP 催收帖 `613` / `344`；macOS 权限帖 `362` / `264`；第三 OS 帖 `172` / `133`；巴西开单帖 `175` / `68`；Ask HN `53` / `31`。
+Hacker News 全部为 items API 递归 children 全树口径（不是侧栏 Firebase 口径、也不是 search API 的 num_comments 字段口径），终版复跑 `12:55` GMT+8：主锚 `50770970` 为 `818` 分 / `424` 条（侧栏同时显示 `435`，两口径不混用；另一次实测为 `819`，漂移 `+1` 以内）；加州法案帖 `652` / `387`（复测 `654`，漂移 `+2` 以内）；GCP 催收帖 `613` / `344`；macOS 权限帖 `362` / `264`；第三 OS 帖 `172` / `133`；巴西开单帖 `175` / `68`；Ask HN `53` / `31`。
 
 主锚评论词频（全树按评论 id 去重、text 字段小写子串匹配）：bank `81`、Graphene `43`、attestation `39`、Play Integrity `23`、Volkswagen `6`、Germany `4`。`81` 条谈到 bank，说明社区自己已经把「证明=准入」连到了银行场景——这是判断这条轴热度的最好侧写。
 
@@ -138,6 +138,7 @@ GitHub 侧：PrivSec-dev/banking-apps-compat-report 跟踪仓（仓描述逐字�
 - [GitHub 仓：PrivSec-dev/banking-apps-compat-report][links-23]
 - [GitHub 仓：german-national-wallet/de-eudi-wallet-android（issue #6）][links-24]
 - [Hacker News 评论直链：Spivak 50771395][links-25]
+- [Hacker News 评论直链：izacus 50772514（反方二）][links-26]
 - [Hacker News 评论直链：izacus 50772512（质疑方，要求给出法规出处）][links-36]
 - [Hacker News 评论直链：cowlevel 50772003（争议中主张）][links-27]
 - [Hacker News 评论直链：realusername 50773201][links-28]
@@ -146,7 +147,7 @@ GitHub 侧：PrivSec-dev/banking-apps-compat-report 跟踪仓（仓描述逐字�
 - [站内：AI 把密码学的保密优势抽干了（切割线联动）][links-31]
 - [站内：GPU 的能力分配第一次有了可审计替代层（切割线联动）][links-32]
 - [站内：Agent 订阅按壳与身份重新计价：4 倍燃烧与全账号爆炸半径（切割线联动）][links-33]
-- [站内：不可见干预的信任清算：模型、能力包与服务器三层同时摊牌（雷达 37，切割线联动）][links-35]
+- [站内：不可见干预的信任清算：模型、能力包与服务器三层同时摊牌（切割线联动）][links-35]
 
 
 [links-1]: https://news.ycombinator.com/item?id=50770970
@@ -164,7 +165,6 @@ GitHub 侧：PrivSec-dev/banking-apps-compat-report 跟踪仓（仓描述逐字�
 [links-13]: https://blog.ovalerio.net/archives/3359
 [links-14]: https://news.ycombinator.com/item?id=50390124
 [links-15]: https://news.ycombinator.com/item?id=50570479
-- [GrapheneOS mastodon：向 OEM 施压指控原帖（HN 故事源页，JSON）][links-34]
 [links-16]: https://grapheneos.social/@GrapheneOS/117645038299496084
 [links-17]: https://grapheneos.social/@GrapheneOS/117718998797502202
 [links-18]: https://www.androidauthority.com/grapheneos-google-war-pixel-bootloader-3624918/
