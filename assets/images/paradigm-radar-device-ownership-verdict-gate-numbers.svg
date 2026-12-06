@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="16" font-weight="bold" fill="#1A1B1E">数字怎么读：主锚热度、评论词频、跟踪仓增员（Hacker News items API 全树 + GitHub REST API，实测 2026-12-06）</text>
+
+  <line x1="60" y1="66" x2="1140" y2="66" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="102" font-size="14" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="102" font-size="13" fill="#555555">主锚帖 50770970 评论词频（全树按评论 id 去重、text 字段小写子串匹配；条长按条数等比）</text>
+
+  <line x1="420" y1="122" x2="420" y2="300" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="420" y1="300" x2="1130" y2="300" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="420" y="322" font-size="12" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="775" y="322" font-size="12" fill="#1A1B1E" text-anchor="middle">40</text>
+  <text x="1130" y="322" font-size="12" fill="#1A1B1E" text-anchor="middle">80</text>
+  <line x1="775" y1="300" x2="775" y2="304" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1130" y1="300" x2="1130" y2="304" stroke="#1A1B1E" stroke-width="0.75"/>
+
+  <text x="410" y="146" font-size="12" fill="#1A1B1E" text-anchor="end">bank</text>
+  <rect x="420" y="132" width="692" height="20" fill="#D55E00"/>
+  <text x="1094" y="146" font-size="11.5" fill="#FFFFFF" text-anchor="end">81 条</text>
+
+  <text x="410" y="176" font-size="12" fill="#1A1B1E" text-anchor="end">Graphene</text>
+  <rect x="420" y="162" width="367" height="20" fill="#555555"/>
+  <text x="787" y="176" font-size="11.5" fill="#1A1B1E">43 条</text>
+
+  <text x="410" y="206" font-size="12" fill="#1A1B1E" text-anchor="end">attestation</text>
+  <rect x="420" y="192" width="333" height="20" fill="#555555"/>
+  <text x="753" y="206" font-size="11.5" fill="#1A1B1E">39 条</text>
+
+  <text x="410" y="236" font-size="12" fill="#1A1B1E" text-anchor="end">Play Integrity</text>
+  <rect x="420" y="222" width="197" height="20" fill="#555555"/>
+  <text x="617" y="236" font-size="11.5" fill="#1A1B1E">23 条</text>
+
+  <text x="410" y="266" font-size="12" fill="#1A1B1E" text-anchor="end">Volkswagen</text>
+  <rect x="420" y="252" width="51" height="20" fill="#555555"/>
+  <text x="481" y="266" font-size="11.5" fill="#1A1B1E">6 条</text>
+
+  <text x="410" y="296" font-size="12" fill="#1A1B1E" text-anchor="end">Germany</text>
+  <rect x="420" y="282" width="34" height="20" fill="#555555"/>
+  <text x="464" y="296" font-size="11.5" fill="#1A1B1E">4 条</text>
+
+  <text x="60" y="352" font-size="12.5" fill="#555555">424 条评论里 81 条谈到 bank：社区自己已经把「证明 = 准入」连到了银行场景。这是判断这条轴热度最好的侧写。</text>
+
+  <line x1="60" y1="372" x2="1140" y2="372" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="408" font-size="14" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="408" font-size="13" fill="#555555">口径对照与跟踪仓（引用一律带实测日期；分数与星数为可变值）</text>
+
+  <rect x="60" y="428" width="520" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="60" y="428" width="520" height="28" fill="#1A1B1E"/>
+  <text x="76" y="447" font-size="12.5" font-weight="bold" fill="#FFFFFF">热度口径：三套数字不可互串</text>
+  <text x="76" y="478" font-size="11.5" fill="#1A1B1E">全树口径（本文唯一口径）：主锚 818 分 / 424 评。</text>
+  <text x="76" y="500" font-size="11.5" fill="#555555">侧栏同时显示 435（Firebase 口径），两口径不混用；</text>
+  <text x="76" y="520" font-size="11.5" fill="#555555">CEO 复测 819，漂移 +1 以内。</text>
+  <text x="76" y="542" font-size="11.5" fill="#555555">加州法案帖 652 / 387（复测 654，漂移 +2 以内）。</text>
+  <text x="76" y="562" font-size="11.5" fill="#555555">search API 的 num_comments 字段口径一律不用。</text>
+
+  <rect x="607" y="428" width="533" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="607" y="428" width="533" height="28" fill="#1A1B1E"/>
+  <text x="623" y="447" font-size="12.5" font-weight="bold" fill="#FFFFFF">跟踪仓：银行兼容性台账（社区报告层）</text>
+  <text x="623" y="478" font-size="11.5" fill="#1A1B1E">PrivSec-dev/banking-apps-compat-report：383 stars。</text>
+  <text x="623" y="500" font-size="11.5" fill="#1A1B1E">2026-11-29 至 12-04 新增 5 个 issue（#1180 至 #1184），</text>
+  <text x="623" y="520" font-size="11.5" fill="#1A1B1E">全部为社区报障，报障主体是个体用户。</text>
+  <text x="623" y="542" font-size="11.5" fill="#555555">例：#1181「Transactions declined on Android 16」</text>
+  <text x="623" y="562" font-size="11.5" fill="#555555">由 DeHaos 于 12-02 创建（原文英文）。</text>
+
+  <text x="60" y="608" font-size="12.5" fill="#1A1B1E">Unified Attestation 组织 9 个仓（创建集中在 2026-01-26）；德国官方钱包仓 39 stars、创建 2026-08-17、issue #6 创建 2026-10-22（GitHub REST API 实测 2026-12-06）。</text>
+  <text x="60" y="634" font-size="11.5" fill="#555555">仓描述逐字（原文英文）：「Report and track banking app compatibility with GrapheneOS, including which workarounds may be required.」</text>
+  <text x="60" y="658" font-size="11" fill="#555555">派生统计口径：items API 全树、按评论 id 去重、小写子串匹配；计数脚本随调研存档，输出 rc=0。所有数字实测 2026-12-06，引用时带「实测 2026-12-06」口径。</text>
+</svg>

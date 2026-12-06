@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="16" font-weight="bold" fill="#1A1B1E">四条反方带评论 id 与作者，一条合规主张标注为争议中（Hacker News items API 全树，实测 2026-12-06）</text>
+
+  <line x1="60" y1="66" x2="1140" y2="66" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="86" width="360" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="60" y="86" width="360" height="28" fill="#1A1B1E"/>
+  <text x="76" y="105" font-size="12.5" font-weight="bold" fill="#FFFFFF">反方一 · 诉求本身被批评</text>
+  <text x="76" y="136" font-size="11.5" fill="#1A1B1E">Spivak（评论 50771395）：GrapheneOS 的论证</text>
+  <text x="76" y="154" font-size="11.5" fill="#1A1B1E">是「let me in the exclusive club」，而非指认</text>
+  <text x="76" y="172" font-size="11.5" fill="#1A1B1E">证明机制对用户敌对；一旦承认硬件证明与</text>
+  <text x="76" y="190" font-size="11.5" fill="#1A1B1E">签名白名单有用，就总得有人做认证。</text>
+  <rect x="76" y="204" width="150" height="20" fill="#555555"/>
+  <text x="88" y="218" font-size="11" fill="#FFFFFF">GraphineOS 为原作者拼写</text>
+
+  <rect x="447" y="86" width="360" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="447" y="86" width="360" height="28" fill="#1A1B1E"/>
+  <text x="463" y="105" font-size="12.5" font-weight="bold" fill="#FFFFFF">反方二 · 替代方案也是新看门人</text>
+  <text x="463" y="136" font-size="11.5" fill="#1A1B1E">izacus（评论 50772514）：GrapheneOS 也反对</text>
+  <text x="463" y="154" font-size="11.5" fill="#1A1B1E">建独立证明数据库，实际诉求是让每个 app</text>
+  <text x="463" y="172" font-size="11.5" fill="#1A1B1E">把它们的密钥列为例外——这不包括其他</text>
+  <text x="463" y="190" font-size="11.5" fill="#1A1B1E">开源 ROM。谁签发白名单，谁是看门人。</text>
+  <rect x="463" y="204" width="228" height="20" fill="#555555"/>
+  <text x="475" y="218" font-size="10.5" fill="#FFFFFF">与 Unified Attestation 批评成镜像</text>
+
+  <rect x="834" y="86" width="306" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="834" y="86" width="306" height="28" fill="#D55E00"/>
+  <text x="850" y="105" font-size="12.5" font-weight="bold" fill="#FFFFFF">争议中 · 合规反证（不采信任一侧）</text>
+  <text x="850" y="136" font-size="11.5" fill="#1A1B1E">cowlevel（评论 50772003）称欧盟法律</text>
+  <text x="850" y="154" font-size="11.5" fill="#1A1B1E">强制银行 app 使用 attestation。</text>
+  <text x="850" y="176" font-size="11.5" fill="#555555">同树被 izacus（50772512）质疑并</text>
+  <text x="850" y="194" font-size="11.5" fill="#555555">要求给出法规出处，又被</text>
+  <text x="850" y="212" font-size="11.5" fill="#555555">holgerschurig（50773988）指为不实。</text>
+
+  <rect x="60" y="262" width="530" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="60" y="262" width="530" height="28" fill="#1A1B1E"/>
+  <text x="76" y="281" font-size="12.5" font-weight="bold" fill="#FFFFFF">反方三 · 「证明」与「安全」脱钩</text>
+  <text x="76" y="312" font-size="11.5" fill="#1A1B1E">realusername（评论 50773201）：「Play Integrity in</text>
+  <text x="76" y="330" font-size="11.5" fill="#1A1B1E">practice just means "Google approved"」（原文英文）。</text>
+  <text x="76" y="352" font-size="11.5" fill="#555555">机制输出的不是安全判定，而是批准状态；</text>
+  <text x="76" y="370" font-size="11.5" fill="#555555">这条折扣同时削弱「为了安全」与「被恶意封锁」</text>
+  <text x="76" y="388" font-size="11.5" fill="#555555">两种叙事。</text>
+
+  <rect x="617" y="262" width="523" height="150" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="617" y="262" width="523" height="28" fill="#1A1B1E"/>
+  <text x="633" y="281" font-size="12.5" font-weight="bold" fill="#FFFFFF">反方四 · 政府侧同样没开门</text>
+  <text x="633" y="312" font-size="11.5" fill="#1A1B1E">riedel（评论 50772714）：德国官方钱包也未支持</text>
+  <text x="633" y="330" font-size="11.5" fill="#1A1B1E">GrapheneOS，并附官方仓链接。该仓实测 39 stars、</text>
+  <text x="633" y="348" font-size="11.5" fill="#1A1B1E">创建于 2026-08-17，issue #6 创建于 2026-10-22。</text>
+  <text x="633" y="370" font-size="11.5" fill="#555555">社区评论与官方仓 issue 互证：公共身份软件</text>
+  <text x="633" y="388" font-size="11.5" fill="#555555">同样按签名门槛排人。</text>
+
+  <text x="60" y="446" font-size="13.5" font-weight="bold" fill="#1A1B1E">同周重浮素材的时间口径（禁止包装成「本周新文」）</text>
+  <text x="60" y="476" font-size="12" fill="#1A1B1E">Gonçalo Valério《第三 OS 必要论》：页面 datetime 元数据实证撰写于 2026-10-25，2026-12-05 被重新提交 HN 才重浮。</text>
+  <text x="60" y="500" font-size="12" fill="#555555">HN 帖 50776982 实测 172 分 / 全树 133 评（实测 2026-12-06 12:55 GMT+8）。逐字观察：alternative ROMs are being blocked（原文英文）。</text>
+
+  <line x1="60" y1="524" x2="1140" y2="524" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="560" font-size="13" fill="#1A1B1E">读法：这四条反方不推翻机制位移本身，但它们把「谁是坏人」的问题换成了「闸门能不能去中心化签发」的问题。</text>
+  <text x="60" y="588" font-size="13" fill="#555555">Spivak 与 izacus 共同指向：如果硬件证明本身被认为有价值，那么签发权必须有个归属，替代方案也在制造新的签发方。</text>
+  <text x="60" y="616" font-size="12" fill="#555555">评论 id 全部为 Hacker News items API 全树唯一 id（实测 2026-12-06）；引语经归一化校验（标签转空格、双重 unescape、折叠空白）。</text>
+  <text x="60" y="652" font-size="11" fill="#555555">分数与星数为可变值；本页数字实测 2026-12-06 12:55 GMT+8。争议中主张只呈现两侧，本文不采信任何一方。</text>
+</svg>

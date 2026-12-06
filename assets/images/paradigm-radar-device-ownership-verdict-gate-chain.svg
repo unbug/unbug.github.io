@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="16" font-weight="bold" fill="#1A1B1E">Play Integrity 准入机制解剖：一次毫秒级验签决定 app 放不放行（实测 2026-12-06）</text>
+
+  <line x1="60" y1="66" x2="1140" y2="66" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="90" width="220" height="110" fill="#D9D9D9"/>
+  <text x="170" y="118" font-size="13.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">你的设备</text>
+  <text x="170" y="142" font-size="11" fill="#1A1B1E" text-anchor="middle">第三方 OS（GrapheneOS 等）</text>
+  <text x="170" y="160" font-size="11" fill="#1A1B1E" text-anchor="middle">bootloader 已解锁 / 改过 ROM</text>
+  <text x="170" y="178" font-size="11" fill="#555555" text-anchor="middle">硬件密钥仍在，签名记录不同</text>
+
+  <line x1="280" y1="145" x2="370" y2="145" stroke="#1A1B1E" stroke-width="1.25"/>
+  <polygon points="370,145 358,139 358,151" fill="#1A1B1E"/>
+  <text x="325" y="132" font-size="11" fill="#555555" text-anchor="middle">app 发起请求</text>
+
+  <rect x="370" y="90" width="240" height="110" fill="#555555"/>
+  <text x="490" y="118" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Play Integrity API</text>
+  <text x="490" y="142" font-size="11" fill="#FFFFFF" text-anchor="middle">Google 签发的 verdicts（判定）</text>
+  <text x="490" y="160" font-size="11" fill="#FFFFFF" text-anchor="middle">MEETS_DEVICE_INTEGRITY</text>
+  <text x="490" y="178" font-size="11" fill="#FFFFFF" text-anchor="middle">MEETS_STRONG_INTEGRITY</text>
+
+  <line x1="610" y1="145" x2="700" y2="145" stroke="#1A1B1E" stroke-width="1.25"/>
+  <polygon points="700,145 688,139 688,151" fill="#1A1B1E"/>
+  <text x="655" y="132" font-size="11" fill="#555555" text-anchor="middle">signed response</text>
+
+  <rect x="700" y="90" width="240" height="110" fill="#D9D9D9"/>
+  <text x="820" y="118" font-size="13.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">app 服务端</text>
+  <text x="820" y="142" font-size="11" fill="#1A1B1E" text-anchor="middle">银行 / 官方钱包 / 车企 app</text>
+  <text x="820" y="160" font-size="11" fill="#1A1B1E" text-anchor="middle">自行设定最低判定要求</text>
+  <text x="820" y="178" font-size="11" fill="#555555" text-anchor="middle">放行或拒绝发生在这一格</text>
+
+  <rect x="960" y="90" width="190" height="110" fill="#D55E00"/>
+  <text x="1055" y="118" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">准入结果</text>
+  <text x="1055" y="142" font-size="10.5" fill="#FFFFFF" text-anchor="middle">verdict 通过 → 可用</text>
+  <text x="1055" y="160" font-size="10.5" fill="#FFFFFF" text-anchor="middle">verdict 不过 → 拒绝</text>
+  <text x="1055" y="178" font-size="10.5" fill="#FFFFFF" text-anchor="middle">无申诉入口</text>
+
+  <text x="60" y="230" font-size="12" fill="#555555">据 Consumer Rights Wiki 条目逐字（原文英文）：「any applications requiring MEETS_DEVICE_INTEGRITY or MEETS_STRONG_INTEGRITY</text>
+  <text x="60" y="250" font-size="12" fill="#555555">are only allowed on operating systems that Google allows.」——准入判定由 Google 签发、由 app 服务端消费。</text>
+
+  <line x1="60" y1="270" x2="1140" y2="270" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="304" font-size="14" font-weight="bold" fill="#1A1B1E">这条链不是本周发生的：跨月逐站（每站标日期，禁止写成「本周」）</text>
+
+  <line x1="90" y1="348" x2="1130" y2="348" stroke="#1A1B1E" stroke-width="1"/>
+
+  <rect x="90" y="370" width="196" height="86" fill="#D9D9D9"/>
+  <text x="188" y="392" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2026-10-22</text>
+  <text x="188" y="412" font-size="10.5" fill="#1A1B1E" text-anchor="middle">德国官方钱包 issue #6</text>
+  <text x="188" y="430" font-size="10.5" fill="#555555" text-anchor="middle">请求接受其 SELF_SIGNED</text>
+  <text x="188" y="446" font-size="10.5" fill="#555555" text-anchor="middle">verified boot keys</text>
+
+  <rect x="306" y="370" width="196" height="86" fill="#D9D9D9"/>
+  <text x="404" y="392" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2026-11-06</text>
+  <text x="404" y="412" font-size="10.5" fill="#1A1B1E" text-anchor="middle">ASN Bank 660 / 441</text>
+  <text x="404" y="430" font-size="10.5" fill="#555555" text-anchor="middle">荷兰银行封锁</text>
+  <text x="404" y="446" font-size="10.5" fill="#555555" text-anchor="middle">非 Google Android</text>
+
+  <rect x="522" y="370" width="196" height="86" fill="#D9D9D9"/>
+  <text x="620" y="392" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2026-11-20</text>
+  <text x="620" y="412" font-size="10.5" fill="#1A1B1E" text-anchor="middle">OEM 施压指控 513 / 212</text>
+  <text x="620" y="430" font-size="10.5" fill="#555555" text-anchor="middle">GrapheneOS 主张口径</text>
+  <text x="620" y="446" font-size="10.5" fill="#555555" text-anchor="middle">经媒体转述</text>
+
+  <rect x="738" y="370" width="196" height="86" fill="#D9D9D9"/>
+  <text x="836" y="392" font-size="11.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2026-11-29 至 12-04</text>
+  <text x="836" y="412" font-size="10.5" fill="#1A1B1E" text-anchor="middle">跟踪仓 5 个新 issue</text>
+  <text x="836" y="430" font-size="10.5" fill="#555555" text-anchor="middle">#1180 至 #1184</text>
+  <text x="836" y="446" font-size="10.5" fill="#555555" text-anchor="middle">全部为社区报障</text>
+
+  <rect x="954" y="370" width="176" height="86" fill="#1A1B1E"/>
+  <text x="1042" y="392" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2026-12-05</text>
+  <text x="1042" y="412" font-size="10.5" fill="#FFFFFF" text-anchor="middle">wiki 条目冲上主锚</text>
+  <text x="1042" y="430" font-size="10.5" fill="#FFFFFF" text-anchor="middle">818 分 / 全树 424 评</text>
+  <text x="1042" y="446" font-size="10.5" fill="#FFFFFF" text-anchor="middle">叙事固化完成</text>
+
+  <text x="60" y="492" font-size="12" fill="#555555">链条方向：闸门采纳（银行 → 政府身份 → 车企）逐月加码；反对与替代（GrapheneOS 兼容指南、Unified Attestation 基础设施）同步生长。这是趋势链，不是浪潮。</text>
+
+  <line x1="60" y1="512" x2="1140" y2="512" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="546" font-size="13.5" font-weight="bold" fill="#1A1B1E">替代基础设施（不是本周产物）</text>
+  <text x="60" y="574" font-size="11.5" fill="#1A1B1E">Unified Attestation：GitHub 组织 9 个仓，创建集中在 2026-01-26（另 1 个 2026-02-01、1 个 2026-09-02，实测 2026-12-06）——已存在超过 10 个月。</text>
+  <text x="60" y="600" font-size="11.5" fill="#555555">厂商（Volla Systeme GmbH）自述：「a free, open-source alternative to Google Play Integrity」（原文英文，标自述）。</text>
+  <text x="60" y="626" font-size="11.5" fill="#555555">GrapheneOS 对该方案的批评（wiki/社区口径）：会「replace Google's gatekeeping with a new vendor-managed allow-list」——换签发人，不拆闸门。</text>
+  <text x="60" y="656" font-size="10.5" fill="#555555">据 Consumer Rights Wiki 引 Motorola 公告：2026 年 3 月与 GrapheneOS Foundation 宣布合作机型，双方未承诺发布日期。数据均为 items API 全树口径与 GitHub REST API，实测 2026-12-06。</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="16" font-weight="bold" fill="#1A1B1E">三条切割线：本篇的轴是设备控制权的技术执行层，落点钉在 verdicts、签名、残留密钥（实测 2026-12-06）</text>
+
+  <line x1="60" y1="66" x2="1140" y2="66" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="104" font-size="13.5" font-weight="bold" fill="#1A1B1E">同词不同轴：「不可见」「密码学」「准入」三个共享词，各自指向完全不同的机制</text>
+
+  <rect x="60" y="124" width="360" height="34" fill="#1A1B1E"/>
+  <text x="240" y="146" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">近邻母题</text>
+  <rect x="428" y="124" width="330" height="34" fill="#555555"/>
+  <text x="593" y="146" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">那一篇的轴</text>
+  <rect x="766" y="124" width="374" height="34" fill="#D55E00"/>
+  <text x="953" y="146" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">本篇的轴（本文）</text>
+
+  <rect x="60" y="166" width="360" height="96" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1"/>
+  <text x="76" y="192" font-size="12.5" fill="#1A1B1E">买断件被云端熄火（简报线）</text>
+  <text x="76" y="214" font-size="11.5" fill="#555555">轴 = 服务依赖</text>
+  <text x="76" y="234" font-size="11.5" fill="#555555">落点 = 到期与取回</text>
+  <text x="76" y="252" font-size="11.5" fill="#555555">滑向「服务到期」叙事即撞车</text>
+
+  <rect x="428" y="166" width="330" height="96" fill="#D9D9D9"/>
+  <text x="444" y="192" font-size="11.5" fill="#1A1B1E">你买断的内容因云端停止支持失效：</text>
+  <text x="444" y="214" font-size="11.5" fill="#1A1B1E">东西曾经属于你，后来不属于你。</text>
+  <text x="444" y="236" font-size="11.5" fill="#555555">问的是「许可还活着吗」。</text>
+
+  <rect x="766" y="166" width="374" height="96" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.5"/>
+  <text x="782" y="192" font-size="11.5" fill="#1A1B1E">设备控制权的技术执行层：你不是「东西到期了」，</text>
+  <text x="782" y="214" font-size="11.5" fill="#1A1B1E">而是设备从出厂起就没被完整交到你手里。</text>
+  <text x="782" y="236" font-size="11.5" fill="#1A1B1E">路由器残留入文只因其是密码学化的所有权问题</text>
+  <text x="782" y="254" font-size="11.5" fill="#1A1B1E">（key expiry 关闭的密钥绑定），不是「旧东西失联」。</text>
+
+  <rect x="60" y="276" width="360" height="96" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1"/>
+  <text x="76" y="302" font-size="12.5" fill="#1A1B1E">密码学保密优势（雷达 43）</text>
+  <text x="76" y="324" font-size="11.5" fill="#555555">轴 = 算法可信性与披露激励</text>
+  <text x="76" y="344" font-size="11.5" fill="#555555">谁宣布你的加密被破了</text>
+  <text x="76" y="362" font-size="11.5" fill="#555555">碰密码攻击 / 披露制度 / 后量子时间表</text>
+
+  <rect x="428" y="276" width="330" height="96" fill="#D9D9D9"/>
+  <text x="444" y="302" font-size="11.5" fill="#1A1B1E">密码学是叙事主体：</text>
+  <text x="444" y="324" font-size="11.5" fill="#1A1B1E">一个支撑十年的假设被作废。</text>
+  <text x="444" y="346" font-size="11.5" fill="#555555">讨论对象是算法与制度。</text>
+
+  <rect x="766" y="276" width="374" height="96" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.5"/>
+  <text x="782" y="302" font-size="11.5" fill="#1A1B1E">密码学只是执行手段：attestation 签名、</text>
+  <text x="782" y="324" font-size="11.5" fill="#1A1B1E">tailnet 密钥。叙事轴是设备准入。</text>
+  <text x="782" y="346" font-size="11.5" fill="#1A1B1E">本文不碰密码攻击、不碰披露制度、</text>
+  <text x="782" y="364" font-size="11.5" fill="#1A1B1E">不碰后量子时间表。</text>
+
+  <rect x="60" y="386" width="360" height="96" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1"/>
+  <text x="76" y="412" font-size="12.5" fill="#1A1B1E">Agent 访问权计价（雷达 36 至 40）</text>
+  <text x="76" y="434" font-size="11.5" fill="#555555">轴 = agent 为访问权付费、被按壳连坐</text>
+  <text x="76" y="454" font-size="11.5" fill="#555555">有计价层、有席位、有主体是程序</text>
+  <text x="76" y="472" font-size="11.5" fill="#555555">净室重写（雷达 42）= 供给侧替代实现</text>
+
+  <rect x="428" y="386" width="330" height="96" fill="#D9D9D9"/>
+  <text x="444" y="412" font-size="11.5" fill="#1A1B1E">谁在为「能不能访问」付钱：</text>
+  <text x="444" y="434" font-size="11.5" fill="#1A1B1E">价签、席位、账号爆炸半径。</text>
+  <text x="444" y="456" font-size="11.5" fill="#555555">替代实现再多，闸门照排。</text>
+
+  <rect x="766" y="386" width="374" height="96" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.5"/>
+  <text x="782" y="412" font-size="11.5" fill="#1A1B1E">终端用户的设备被 app 排除在外：</text>
+  <text x="782" y="434" font-size="11.5" fill="#1A1B1E">没有 agent、没有计价层、没有席位。</text>
+  <text x="782" y="456" font-size="11.5" fill="#1A1B1E">共同词汇只有「准入」，机制层无重叠。</text>
+
+  <line x1="60" y1="502" x2="1140" y2="502" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="540" font-size="13.5" font-weight="bold" fill="#1A1B1E">判别器：验签结果由谁签发，准入就由谁决定</text>
+  <text x="60" y="572" font-size="12.5" fill="#1A1B1E">条款可以谈判、可以仲裁、可以投诉；verdict 只在毫秒级返回一个通过或不通过，且不因你是机主而改变。</text>
+  <text x="60" y="598" font-size="12.5" fill="#555555">本篇全部落点均为机制证据：verdicts（判定）、签名白名单、出厂残留密钥、权限闸门改名——不写「服务到期」叙事，不写「密码被破」叙事。</text>
+  <text x="60" y="624" font-size="12" fill="#555555">「不可见」家族的另一支（雷达 41）主体是托管方与评测者，本篇主体是 OS 厂商与终端用户；「清算」家族（雷达 37）清算内容/模型层改动，本篇清算设备所有权。</text>
+  <text x="60" y="654" font-size="11" fill="#555555">切割线内容为本文正文「这条轴不是「服务到期」，也不是「密码被破」」一节；数据与事实全部实测 2026-12-06。</text>
+</svg>

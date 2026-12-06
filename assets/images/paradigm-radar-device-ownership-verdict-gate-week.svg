@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="16" font-weight="bold" fill="#1A1B1E">本周五个互不隶属主体的同轴行动：出厂信任绑定不随转卖、权限改名、用户申辩而失效（实测 2026-12-06）</text>
+
+  <line x1="60" y1="66" x2="1140" y2="66" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="86" width="520" height="176" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="60" y="86" width="520" height="30" fill="#1A1B1E"/>
+  <text x="76" y="106" font-size="13" font-weight="bold" fill="#FFFFFF">苹果 · macOS 27.3 权限闸门改名</text>
+  <text x="76" y="142" font-size="12" fill="#1A1B1E">Accessibility（27.0 起改名 Device Control and Data</text>
+  <text x="76" y="160" font-size="12" fill="#1A1B1E">Access）自 27.3 起改名 System &amp; App Protection</text>
+  <text x="76" y="178" font-size="12" fill="#1A1B1E">Override，并新增授权流程（产品事实）。</text>
+  <text x="76" y="200" font-size="12" fill="#555555">「sounds scary and confusing」为作者 Wojciech</text>
+  <text x="76" y="218" font-size="12" fill="#555555">Kulik 个人评价。博文 2026-11-30，HN 帖 12-03。</text>
+  <rect x="76" y="230" width="130" height="20" fill="#D55E00"/>
+  <text x="88" y="244" font-size="11.5" fill="#FFFFFF">362 分 / 264 评</text>
+
+  <rect x="620" y="86" width="520" height="176" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="620" y="86" width="520" height="30" fill="#1A1B1E"/>
+  <text x="636" y="106" font-size="13" font-weight="bold" fill="#FFFFFF">社区基础设施 · Consumer Rights Wiki 新条目</text>
+  <text x="636" y="142" font-size="12" fill="#1A1B1E">用户 Sojourna 于 2026-12-05 新建条目并同日连改 6 次，</text>
+  <text x="636" y="160" font-size="12" fill="#1A1B1E">冲上 HN 主锚 50770970。条目逐字：要求</text>
+  <text x="636" y="178" font-size="12" fill="#1A1B1E">MEETS_DEVICE_INTEGRITY 的 app 只能跑在 Google</text>
+  <text x="636" y="196" font-size="12" fill="#1A1B1E">允许的操作系统上。</text>
+  <text x="636" y="218" font-size="12" fill="#555555">注：Google 机构级收紧动作在窗口外（跨月链）。</text>
+  <rect x="636" y="230" width="176" height="20" fill="#D55E00"/>
+  <text x="646" y="244" font-size="10.5" fill="#FFFFFF">818 分 / 424 评（主锚帖）</text>
+
+  <rect x="60" y="292" width="366" height="176" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="60" y="292" width="366" height="30" fill="#1A1B1E"/>
+  <text x="76" y="312" font-size="13" font-weight="bold" fill="#FFFFFF">立法与监管 · 加州法案 + 巴西开单</text>
+  <text x="76" y="348" font-size="12" fill="#1A1B1E">加州法案要求企业开放人工客服</text>
+  <text x="76" y="366" font-size="12" fill="#1A1B1E">通道；巴西就假 AI 医生向 Google 开单。</text>
+  <text x="76" y="388" font-size="12" fill="#555555">两篇原文均不可达（Cloudflare 拦截），</text>
+  <text x="76" y="406" font-size="12" fill="#555555">一律「社区报告/HN 帖子称」口径，</text>
+  <text x="76" y="424" font-size="12" fill="#555555">禁写「法案规定」。</text>
+  <rect x="76" y="436" width="130" height="20" fill="#D55E00"/>
+  <text x="88" y="450" font-size="11.5" fill="#FFFFFF">652 分 / 387 评</text>
+
+  <rect x="477" y="292" width="366" height="176" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="477" y="292" width="366" height="30" fill="#1A1B1E"/>
+  <text x="493" y="312" font-size="13" font-weight="bold" fill="#FFFFFF">用户清算串 · GCP 催收 + Ask HN</text>
+  <text x="493" y="348" font-size="12" fill="#1A1B1E">reddit 报告：AI 告警迟到 10 小时、</text>
+  <text x="493" y="366" font-size="12" fill="#1A1B1E">账单约 76K 美元、用户被送催收；</text>
+  <text x="493" y="384" font-size="12" fill="#1A1B1E">Ask HN 问怎么联系微软真人。</text>
+  <text x="493" y="406" font-size="12" fill="#555555">均为社区报告口径，禁写「谷歌承认」。</text>
+  <text x="493" y="424" font-size="12" fill="#555555">主体是被自动化误伤的个体用户。</text>
+  <rect x="493" y="436" width="130" height="20" fill="#D55E00"/>
+  <text x="505" y="450" font-size="11.5" fill="#FFFFFF">613 分 / 344 评</text>
+
+  <rect x="894" y="292" width="246" height="176" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.25"/>
+  <rect x="894" y="292" width="246" height="30" fill="#1A1B1E"/>
+  <text x="910" y="312" font-size="13" font-weight="bold" fill="#FFFFFF">独立研究者 · 路由器实验</text>
+  <text x="910" y="348" font-size="12" fill="#1A1B1E">二手 5G 路由器出厂已注册进</text>
+  <text x="910" y="366" font-size="12" fill="#1A1B1E">前卖家 tailnet、作 exit node、</text>
+  <text x="910" y="384" font-size="12" fill="#1A1B1E">key expiry 关闭，节点名为</text>
+  <text x="910" y="402" font-size="12" fill="#1A1B1E">telstra-black- 加买家姓氏，</text>
+  <text x="910" y="420" font-size="12" fill="#1A1B1E">节点建于 11-25 13:59 Czech time。</text>
+  <rect x="910" y="436" width="130" height="20" fill="#D55E00"/>
+  <text x="922" y="450" font-size="11.5" fill="#FFFFFF">226 分 / 112 评</text>
+
+  <text x="60" y="500" font-size="12.5" fill="#555555">「backdoor」是路由器作者自己的定性，本文保持「作者称」口径；macOS 博文的「故弄玄虚」是作者个人评价。</text>
+
+  <line x1="60" y1="520" x2="1140" y2="520" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="556" font-size="14" font-weight="bold" fill="#1A1B1E">主体独立性核对：厂商（苹果）· 社区基础设施（wiki）· 立法与监管（加州议会 / 巴西监管）· 社区报告（云用户清算串）· 个人实验（独立研究者）</text>
+  <text x="60" y="584" font-size="13" fill="#555555">互不隶属且可回查的机构级或可复现行动 ≥3，覆盖产品变更 / 社区基础设施 / 监管 / 用户清算 / 个人实验五个层——判定为「波」，不是「单帖」。</text>
+  <text x="60" y="612" font-size="12" fill="#555555">巴西开单帖 50777949（175 分 / 68 评）为同族监管旁证；Ask HN 50773852（53 分 / 31 评）为清算串尾部。</text>
+  <text x="60" y="652" font-size="11" fill="#555555">全部数字为 Hacker News items API 全树口径，实测 2026-12-06 12:55 GMT+8；分数为可变值，引用带实测日期。</text>
+</svg>
