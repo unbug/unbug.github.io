@@ -26,7 +26,7 @@
   <text x="60" y="474" font-size="21" font-weight="bold" fill="#1A1B1E">下：每百万 agent 步骤成本（顾问输入 $2.50/M token，只计输入 token）</text>
   <text x="60" y="512" font-size="18" fill="#555555">逐轮审查</text>
   <rect x="250" y="492" width="600" height="30" fill="#D9D9D9"/>
-  <text x="860" y="513" font-size="18" fill="#1A1B1E">$1,735</text>
+  <text x="860" y="513" font-size="18" fill="#1A1B1E">$1735</text>
   <text x="60" y="550" font-size="18" fill="#555555">哨兵阈值 30</text>
   <rect x="250" y="530" width="160" height="30" fill="#D55E00"/>
   <text x="420" y="551" font-size="18" font-weight="bold" fill="#1A1B1E">$463</text>
