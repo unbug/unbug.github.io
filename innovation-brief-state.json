@@ -1,14 +1,14 @@
 {
-  "currentPhase": "46 期已 push（12-03 文件日期）；47 期已 commit（12-05 文件日期，本次 push）；41-47 期均走非专利赛道（GP 检索面持续不可用），coveredPatentFamilies 维持 182",
+  "currentPhase": "48 期已 push（12-07 文件日期，a26a9bb..09619f7）并于 12-07 09:0x 线上 200 验证；41-48 期均走非专利赛道（GP 检索面持续不可用），coveredPatentFamilies 维持 182",
   "lastPublished": {
-    "n": 47,
-    "slug": "innovation-brief-purchases-reclaimed-from-cloud",
-    "date": "2026-12-05",
-    "title": "买断件被云端熄火，到期体检成了小生意",
+    "n": 48,
+    "slug": "innovation-brief-takedown-countdown-link-lifetime",
+    "date": "2026-12-07",
+    "title": "信到了，链接先死",
     "patents": []
   },
-  "totalPublished": 47,
-  "nextScheduled": "2026-12-07",
+  "totalPublished": 48,
+  "nextScheduled": "2026-12-09",
   "coveredPatentFamilies": [
     "AU2022273947",
     "AU2026906209A0",
