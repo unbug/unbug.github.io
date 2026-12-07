@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="16" font-weight="bold" fill="#1A1B1E">本窗热度账：两个强主体、一个弱第三方媒体（Hacker News items API 全树递归口径，实测 2026-12-07 GMT+8）</text>
+  <line x1="60" y1="70" x2="1140" y2="70" stroke="#D9D9D9" stroke-width="1"/>
+
+  <line x1="430" y1="96" x2="430" y2="292" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="430" y1="292" x2="1110" y2="292" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="430" y="314" font-size="12.5" fill="#1A1B1E" text-anchor="middle">0</text>
+  <text x="770" y="314" font-size="12.5" fill="#1A1B1E" text-anchor="middle">400</text>
+  <text x="1110" y="314" font-size="12.5" fill="#1A1B1E" text-anchor="middle">800</text>
+  <line x1="770" y1="292" x2="770" y2="296" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1110" y1="292" x2="1110" y2="296" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="770" y="338" font-size="14" fill="#555555" text-anchor="middle">分数（条长按分数等比）</text>
+
+  <text x="420" y="120" font-size="12.5" fill="#1A1B1E" text-anchor="end">HyMath 主帖 50784883（厂商 B 动作）</text>
+  <rect x="430" y="106" width="656" height="20" fill="#D55E00"/>
+  <text x="1076" y="120" font-size="12" fill="#FFFFFF" text-anchor="end">772 分 / 287 评 · 社区报告口径</text>
+
+  <text x="420" y="152" font-size="12.5" fill="#1A1B1E" text-anchor="end">庞加莱论文帖 50769342（厂商 A 动作）</text>
+  <rect x="430" y="138" width="220" height="20" fill="#D55E00"/>
+  <text x="660" y="152" font-size="12" fill="#1A1B1E">259 分 / 156 评</text>
+
+  <text x="420" y="184" font-size="12.5" fill="#1A1B1E" text-anchor="end">New Scientist 帖 50767519（弱媒体）</text>
+  <rect x="430" y="170" width="207" height="20" fill="#555555"/>
+  <text x="647" y="184" font-size="12" fill="#1A1B1E">244 分 / 48 评</text>
+
+  <text x="420" y="216" font-size="12.5" fill="#1A1B1E" text-anchor="end">仓库跟进帖 50769076（同厂跟进）</text>
+  <rect x="430" y="202" width="83" height="20" fill="#555555"/>
+  <text x="523" y="216" font-size="12" fill="#1A1B1E">98 分 / 1 评</text>
+
+  <text x="430" y="254" font-size="12.5" fill="#555555">橙色 = 两个强主体（OpenAI 与腾讯互不隶属，各一个动作）；灰色 = 弱第三方媒体与同厂跟进，不计入波强度</text>
+  <text x="430" y="278" font-size="11.5" fill="#555555">HyMath 主帖多轮实测：研究员 770/286、CEO 09:38 复测 772/287、编辑 09:54 与 11:38 再测 779/289 与 819/289，正文取 CEO 终版</text>
+
+  <line x1="60" y1="356" x2="1140" y2="356" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="386" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="386" font-size="14" fill="#555555">主体强度判定（逐条标注性质；缺失项如实列出，不硬凑）</text>
+
+  <rect x="60" y="406" width="340" height="130" fill="#D55E00"/>
+  <text x="230" y="432" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">强主体 A：OpenAI</text>
+  <text x="230" y="456" font-size="11.5" fill="#FFFFFF" text-anchor="middle">openai/math 仓库出货单</text>
+  <text x="230" y="476" font-size="11.5" fill="#FFFFFF" text-anchor="middle">PR #7 合并 12-05，README 自认边界</text>
+  <text x="230" y="502" font-size="11.5" fill="#FFFFFF" text-anchor="middle">发布物形态：仓库 + 随货工件</text>
+
+  <rect x="430" y="406" width="340" height="130" fill="#D55E00"/>
+  <text x="600" y="432" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">强主体 B：腾讯混元</text>
+  <text x="600" y="456" font-size="11.5" fill="#FFFFFF" text-anchor="middle">HyMath 评测页 12-06 发布</text>
+  <text x="600" y="476" font-size="11.5" fill="#FFFFFF" text-anchor="middle">评测轴为 140 个未解问题</text>
+  <text x="600" y="502" font-size="11.5" fill="#FFFFFF" text-anchor="middle">发布物形态：厂商研究博客</text>
+
+  <rect x="800" y="406" width="340" height="130" fill="#D9D9D9"/>
+  <text x="970" y="432" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="middle">弱第三方：媒体评论</text>
+  <text x="970" y="456" font-size="11.5" fill="#1A1B1E" text-anchor="middle">New Scientist 转述溢出效应</text>
+  <text x="970" y="476" font-size="11.5" fill="#1A1B1E" text-anchor="middle">不产生新的评测或验证工件</text>
+  <text x="970" y="502" font-size="11.5" fill="#555555" text-anchor="middle">因此不计入强度，只作旁证</text>
+
+  <text x="60" y="576" font-size="13" fill="#555555">窗口内缺失（如实记录）：监管与标准机构动作未见；第三方评测机构复测未见；学界回应帖未找到（Aaronson 十二月新帖实测 404）。</text>
+  <text x="60" y="604" font-size="13" fill="#555555">口径提示：New Scientist 帖全树评论数研究员脚本与 CEO 复测一致为 48（简报 §1 表内 52 为旧值，已作废）。</text>
+</svg>

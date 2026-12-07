@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="16" font-weight="bold" fill="#1A1B1E">换轴对照：从饱和基准分数到未解问题命中（口径见每格标注，实测 2026-12-07）</text>
+  <line x1="60" y1="70" x2="1140" y2="70" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="96" width="520" height="230" fill="#D9D9D9"/>
+  <text x="320" y="126" font-size="14" font-weight="bold" fill="#1A1B1E" text-anchor="middle">旧尺：饱和基准分数</text>
+  <text x="320" y="156" font-size="12.5" fill="#1A1B1E" text-anchor="middle">刻度右端挤满：题目都被做过，名次难分高下</text>
+  <text x="320" y="182" font-size="12.5" fill="#1A1B1E" text-anchor="middle">厂商只需报一个数，外部无法逐项点验</text>
+  <text x="320" y="208" font-size="12.5" fill="#1A1B1E" text-anchor="middle">「解决了多少题」不等于「解决了没做过的题」</text>
+  <rect x="90" y="240" width="460" height="22" fill="#555555"/>
+  <text x="100" y="232" font-size="12" fill="#1A1B1E">成绩挤到满分区右端 →</text>
+  <text x="320" y="296" font-size="12" fill="#555555" text-anchor="middle">示意条：仅表达「挤在右端」，不是实测数值</text>
+
+  <rect x="620" y="96" width="520" height="230" fill="#1A1B1E"/>
+  <text x="880" y="126" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">新尺：未解问题 × 验证状态</text>
+  <text x="880" y="156" font-size="12.5" fill="#FFFFFF" text-anchor="middle">腾讯侧刻度：140 个明确提出的未解问题</text>
+  <text x="880" y="182" font-size="12" fill="#FFFFFF" text-anchor="middle">（社区报告口径，出自 HN 评论者 50788026 所引）</text>
+  <text x="880" y="208" font-size="12.5" fill="#FFFFFF" text-anchor="middle">OpenAI 侧刻度：736 篇手稿 / 376 个家族（自述）</text>
+  <text x="880" y="234" font-size="12.5" fill="#FFFFFF" text-anchor="middle">随货带 Lean 目标，覆盖边界写在单子上</text>
+  <text x="880" y="278" font-size="12.5" fill="#FFFFFF" text-anchor="middle">满分自证失效：考不好也公开可见</text>
+  <text x="880" y="302" font-size="11.5" fill="#FFFFFF" text-anchor="middle">数字口径：README 自述与社区报告分别标注，不互相冒充</text>
+
+  <line x1="60" y1="356" x2="1140" y2="356" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="386" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="386" font-size="14" fill="#555555">量尺的两类刻度（本窗事实，逐条带口径；实测 2026-12-07 GMT+8）</text>
+
+  <rect x="60" y="406" width="340" height="120" fill="#D9D9D9"/>
+  <text x="230" y="432" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="middle">未解题清单</text>
+  <text x="230" y="456" font-size="11.5" fill="#1A1B1E" text-anchor="middle">腾讯 HyMath：140 个未解问题</text>
+  <text x="230" y="476" font-size="11.5" fill="#1A1B1E" text-anchor="middle">题目出自文献并咨询领域专家</text>
+  <text x="230" y="502" font-size="11.5" fill="#555555" text-anchor="middle">社区报告口径（原页直连 567）</text>
+
+  <rect x="430" y="406" width="340" height="120" fill="#D9D9D9"/>
+  <text x="600" y="432" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="middle">带验证状态的目录</text>
+  <text x="600" y="456" font-size="11.5" fill="#1A1B1E" text-anchor="middle">openai/math：手稿 + 证明工件同仓</text>
+  <text x="600" y="476" font-size="11.5" fill="#1A1B1E" text-anchor="middle">目录 736 / 376 为 OpenAI 自述</text>
+  <text x="600" y="502" font-size="11.5" fill="#555555" text-anchor="middle">目录实测 767 条目、6 个十二月目录</text>
+
+  <rect x="1000" y="406" width="140" height="120" fill="#D55E00"/>
+  <text x="1070" y="432" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">共同代价</text>
+  <text x="1070" y="456" font-size="11" fill="#FFFFFF" text-anchor="middle">公开尺子的同时</text>
+  <text x="1070" y="476" font-size="11" fill="#FFFFFF" text-anchor="middle">也公开考不好的</text>
+  <text x="1070" y="496" font-size="11" fill="#FFFFFF" text-anchor="middle">可能性</text>
+
+  <text x="60" y="580" font-size="13" fill="#555555">评测轴换轨的判断只在「计价单位」这一层：本期不断言任何一家已解决这些未解问题，也不断言庞加莱猜想的真假。</text>
+  <text x="60" y="608" font-size="13" fill="#555555">术语：基准饱和 = 测试题被刷到接近满分后失去区分能力；Lean = 把证明写成机器可检验代码的证明助手。</text>
+</svg>

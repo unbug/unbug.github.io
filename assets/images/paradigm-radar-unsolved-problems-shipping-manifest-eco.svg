@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="16" font-weight="bold" fill="#1A1B1E">生态账：星数、fork 时间簇与复现缺口（GitHub API 实测 2026-12-07 GMT+8）</text>
+  <line x1="60" y1="70" x2="1140" y2="70" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="96" width="255" height="180" fill="#D55E00"/>
+  <text x="187" y="124" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">openai/math 星数</text>
+  <text x="187" y="150" font-size="11.5" fill="#FFFFFF" text-anchor="middle">19008 stars / 2102 forks</text>
+  <text x="187" y="172" font-size="11.5" fill="#FFFFFF" text-anchor="middle">created 2026-10-06T21:47:02Z</text>
+  <text x="187" y="194" font-size="11.5" fill="#FFFFFF" text-anchor="middle">pushed 2026-12-05T01:03:57Z</text>
+  <text x="187" y="220" font-size="11" fill="#FFFFFF" text-anchor="middle">11-27 基线 18409（简报口径）</text>
+  <text x="187" y="242" font-size="11" fill="#FFFFFF" text-anchor="middle">10 天约 +599，只作趋势背景</text>
+
+  <rect x="345" y="96" width="255" height="180" fill="#D9D9D9"/>
+  <text x="472" y="124" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="middle">fork 时间簇</text>
+  <text x="472" y="150" font-size="11.5" fill="#1A1B1E" text-anchor="middle">最新一批密集在 12-05 至 12-07</text>
+  <text x="472" y="172" font-size="11" fill="#1A1B1E" text-anchor="middle">编辑 09:57 复测：最新 10 个全在窗内</text>
+  <text x="472" y="194" font-size="11" fill="#1A1B1E" text-anchor="middle">研究员上午快照为 10 中 8 个</text>
+  <text x="472" y="220" font-size="11" fill="#555555" text-anchor="middle">两处差异为抓取时刻不同</text>
+  <text x="472" y="242" font-size="11" fill="#555555" text-anchor="middle">fork 是复制存档，不等于复现</text>
+
+  <rect x="630" y="96" width="255" height="180" fill="#D9D9D9"/>
+  <text x="757" y="124" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="middle">复现缺口</text>
+  <text x="757" y="150" font-size="11.5" fill="#1A1B1E" text-anchor="middle">独立形式化复现仓：未找到</text>
+  <text x="757" y="172" font-size="11.5" fill="#1A1B1E" text-anchor="middle">HyMath 无开源工件</text>
+  <text x="757" y="194" font-size="11" fill="#1A1B1E" text-anchor="middle">检索 hymath 68 个同名仓均无关</text>
+  <text x="757" y="220" font-size="11" fill="#555555" text-anchor="middle">formalization + language-model</text>
+  <text x="757" y="242" font-size="11" fill="#555555" text-anchor="middle">近一月新建仓检索仅 1 个</text>
+
+  <rect x="915" y="96" width="225" height="180" fill="#D9D9D9"/>
+  <text x="1027" y="124" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="middle">基建背景行</text>
+  <text x="1027" y="150" font-size="11.5" fill="#1A1B1E" text-anchor="middle">mathlib4 星数 4766</text>
+  <text x="1027" y="172" font-size="11" fill="#1A1B1E" text-anchor="middle">pushed 2026-12-07T01:15:30Z</text>
+  <text x="1027" y="200" font-size="11" fill="#555555" text-anchor="middle">Lean 数学库处于活跃期</text>
+  <text x="1027" y="224" font-size="11" fill="#555555" text-anchor="middle">只作背景，不作波证据</text>
+
+  <line x1="60" y1="306" x2="1140" y2="306" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="336" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="336" font-size="14" fill="#555555">fork 创建时间分布（sort=newest 前 10，UTC 时刻实测 2026-12-07 09:57）</text>
+
+  <line x1="120" y1="386" x2="120" y2="556" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="120" y1="556" x2="1120" y2="556" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="120" y="580" font-size="12" fill="#1A1B1E" text-anchor="middle">12-05 00:00</text>
+  <text x="620" y="580" font-size="12" fill="#1A1B1E" text-anchor="middle">12-06 00:00</text>
+  <text x="1120" y="580" font-size="12" fill="#1A1B1E" text-anchor="middle">12-07 12:00</text>
+  <line x1="620" y1="556" x2="620" y2="562" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="1120" y1="556" x2="1120" y2="562" stroke="#1A1B1E" stroke-width="0.75"/>
+
+  <rect x="134" y="494" width="14" height="20" fill="#D55E00"/>
+  <rect x="143" y="466" width="14" height="20" fill="#D55E00"/>
+  <rect x="166" y="438" width="14" height="20" fill="#D55E00"/>
+  <rect x="175" y="410" width="14" height="20" fill="#D55E00"/>
+  <rect x="212" y="382" width="14" height="20" fill="#D55E00"/>
+  <rect x="228" y="522" width="14" height="20" fill="#D55E00"/>
+  <rect x="460" y="480" width="14" height="20" fill="#D55E00"/>
+  <rect x="483" y="452" width="14" height="20" fill="#D55E00"/>
+  <rect x="536" y="424" width="14" height="20" fill="#D55E00"/>
+  <rect x="808" y="396" width="14" height="20" fill="#D55E00"/>
+  <text x="150" y="606" font-size="12.5" fill="#555555">横轴为 UTC 创建时刻，纵轴仅为排布；10 个最新 fork 全部落在 12-05 至 12-07（12-05 六个、12-06 三个、12-07 一个）</text>
+
+  <text x="60" y="646" font-size="13" fill="#555555">口径提示：星数与 fork 会随时间变化，引用必须带实测时刻；仓库 created 早于本窗口两个月，创建本身不是发布事件。</text>
+</svg>

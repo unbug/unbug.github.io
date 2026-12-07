@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="16" font-weight="bold" fill="#1A1B1E">反方五条：尺子和诚实都可以被反问（评论逐字出自 HN 帖 50784883 全树，实测 2026-12-07 GMT+8）</text>
+  <line x1="60" y1="70" x2="1140" y2="70" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="96" width="340" height="150" fill="#D9D9D9"/>
+  <text x="230" y="122" font-size="12.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">反方一：尺子会贬值</text>
+  <text x="230" y="146" font-size="11" fill="#1A1B1E" text-anchor="middle">评论 50785152 · Apocryphon</text>
+  <text x="230" y="168" font-size="11" fill="#1A1B1E" text-anchor="middle">unsolvable problems aren't</text>
+  <text x="230" y="188" font-size="11" fill="#1A1B1E" text-anchor="middle">what they're cracked up to be</text>
+  <text x="230" y="216" font-size="11" fill="#555555" text-anchor="middle">如果未解题批量可破，</text>
+  <text x="230" y="236" font-size="11" fill="#555555" text-anchor="middle">这把尺子的刻度就有水分</text>
+
+  <rect x="430" y="96" width="340" height="150" fill="#D9D9D9"/>
+  <text x="600" y="122" font-size="12.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">反方二：证据不透明</text>
+  <text x="600" y="146" font-size="11" fill="#1A1B1E" text-anchor="middle">评论 50786510 · thesmtsolver2</text>
+  <text x="600" y="168" font-size="11" fill="#1A1B1E" text-anchor="middle">wrong lean proofs generated</text>
+  <text x="600" y="188" font-size="11" fill="#1A1B1E" text-anchor="middle">and discarded before the final one</text>
+  <text x="600" y="216" font-size="11" fill="#555555" text-anchor="middle">被丢弃的错误证明没有入账，</text>
+  <text x="600" y="236" font-size="11" fill="#555555" text-anchor="middle">只记最终件的账会高估能力</text>
+
+  <rect x="800" y="96" width="340" height="150" fill="#D9D9D9"/>
+  <text x="970" y="122" font-size="12.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">反方三：Lean 非功臣</text>
+  <text x="970" y="146" font-size="11" fill="#1A1B1E" text-anchor="middle">评论 50787730 · QuesnayJr</text>
+  <text x="970" y="168" font-size="11" fill="#1A1B1E" text-anchor="middle">It really doesn't do the heavy lifting</text>
+  <text x="970" y="188" font-size="11" fill="#1A1B1E" text-anchor="middle">多数方案并未附带 Lean 证明</text>
+  <text x="970" y="216" font-size="11" fill="#555555" text-anchor="middle">与 PR #7 自述互证：</text>
+  <text x="970" y="236" font-size="11" fill="#555555" text-anchor="middle">工件是随货说明，不是能力来源</text>
+
+  <rect x="60" y="272" width="340" height="150" fill="#D9D9D9"/>
+  <text x="230" y="298" font-size="12.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">反方四：诚实也是卖点</text>
+  <text x="230" y="322" font-size="11" fill="#1A1B1E" text-anchor="middle">评论 50785052 · Foobar8568</text>
+  <text x="230" y="344" font-size="11" fill="#1A1B1E" text-anchor="middle">this "study" has a level of honesty</text>
+  <text x="230" y="364" font-size="11" fill="#1A1B1E" text-anchor="middle">rarely seen in major LLM labs</text>
+  <text x="230" y="392" font-size="11" fill="#555555" text-anchor="middle">引号系原作者手打；</text>
+  <text x="230" y="412" font-size="11" fill="#555555" text-anchor="middle">把自认不完美当卖点也需怀疑</text>
+
+  <rect x="430" y="272" width="340" height="150" fill="#D9D9D9"/>
+  <text x="600" y="298" font-size="12.5" font-weight="bold" fill="#1A1B1E" text-anchor="middle">反方五：术语在滑动</text>
+  <text x="600" y="322" font-size="11" fill="#1A1B1E" text-anchor="middle">评论 50788026 · Apocryphon</text>
+  <text x="600" y="344" font-size="11" fill="#1A1B1E" text-anchor="middle">宣称 unsolved open problems</text>
+  <text x="600" y="364" font-size="11" fill="#1A1B1E" text-anchor="middle">后文却只称 open</text>
+  <text x="600" y="392" font-size="11" fill="#555555" text-anchor="middle">未解这个词在正文里</text>
+  <text x="600" y="412" font-size="11" fill="#555555" text-anchor="middle">被悄悄用旧了</text>
+
+  <rect x="800" y="272" width="340" height="150" fill="#1A1B1E"/>
+  <text x="970" y="298" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">可核与带折扣的分界</text>
+  <text x="970" y="322" font-size="11" fill="#FFFFFF" text-anchor="middle">可核：仓库动作、README 与 PR 逐字</text>
+  <text x="970" y="344" font-size="11" fill="#FFFFFF" text-anchor="middle">可核：热度数字、fork 时间簇</text>
+  <text x="970" y="372" font-size="11" fill="#FFFFFF" text-anchor="middle">带折扣：未解题被解决到什么程度</text>
+  <text x="970" y="392" font-size="11" fill="#FFFFFF" text-anchor="middle">（悬着：反方一、二、五）</text>
+  <text x="970" y="412" font-size="11" fill="#FFFFFF" text-anchor="middle">带折扣：评测页成绩的含金量</text>
+
+  <text x="60" y="464" font-size="13" fill="#555555">弯引号按归一化规则转写为 ASCII；五条反方的逐字段落均在终版快照同法归一化文本中命中（复验 6/6，实测 2026-12-07 09:36 研究员口径）。</text>
+
+  <line x1="60" y1="486" x2="1140" y2="486" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="516" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="80" y="516" font-size="14" fill="#555555">生态账（GitHub API 实测 2026-12-07）：星数、fork 时间簇与复现缺口</text>
+
+  <rect x="60" y="536" width="240" height="94" fill="#D55E00"/>
+  <text x="180" y="560" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">星数与 fork</text>
+  <text x="180" y="582" font-size="10.5" fill="#FFFFFF" text-anchor="middle">19008 stars / 2102 forks</text>
+  <text x="180" y="602" font-size="10.5" fill="#FFFFFF" text-anchor="middle">pushed 12-05T01:03:57Z</text>
+
+  <rect x="330" y="536" width="240" height="94" fill="#D9D9D9"/>
+  <text x="450" y="560" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">fork 时间簇</text>
+  <text x="450" y="582" font-size="10.5" fill="#1A1B1E" text-anchor="middle">最新一批密集在 12-05 至 12-07</text>
+  <text x="450" y="602" font-size="10.5" fill="#555555" text-anchor="middle">编辑交稿前复测最新 10 个在窗内</text>
+
+  <rect x="600" y="536" width="240" height="94" fill="#D9D9D9"/>
+  <text x="720" y="560" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">复现缺口</text>
+  <text x="720" y="582" font-size="10.5" fill="#1A1B1E" text-anchor="middle">独立形式化复现仓：未找到</text>
+  <text x="720" y="602" font-size="10.5" fill="#555555" text-anchor="middle">fork 是复制存档，不等于复现</text>
+
+  <rect x="870" y="536" width="270" height="94" fill="#D9D9D9"/>
+  <text x="1005" y="560" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">基建背景行</text>
+  <text x="1005" y="582" font-size="10.5" fill="#1A1B1E" text-anchor="middle">mathlib4 星数 4766（12-07 活跃）</text>
+  <text x="1005" y="602" font-size="10.5" fill="#555555" text-anchor="middle">只作背景，不作波证据</text>
+</svg>

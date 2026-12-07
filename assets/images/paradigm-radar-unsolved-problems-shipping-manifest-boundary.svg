@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="50" font-size="16" font-weight="bold" fill="#1A1B1E">出货单上的划线：Lean 覆盖到哪里，边界停在哪一行（PR #7 与 README 逐字，实测 2026-12-07）</text>
+  <line x1="60" y1="70" x2="1140" y2="70" stroke="#D9D9D9" stroke-width="1"/>
+
+  <rect x="60" y="96" width="520" height="230" fill="#1A1B1E"/>
+  <text x="320" y="126" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">划线内：进入形式化目标</text>
+  <text x="320" y="156" font-size="12.5" fill="#FFFFFF" text-anchor="middle">Comparator target = 四维光滑庞加莱猜想的否定</text>
+  <text x="320" y="182" font-size="12.5" fill="#FFFFFF" text-anchor="middle">证明依赖一个与标准四维球同胚、但不同微分胚的流形</text>
+  <text x="320" y="208" font-size="12.5" fill="#FFFFFF" text-anchor="middle">工件路径：lean/ComparatorChallenges/SmoothPoincare.json</text>
+  <text x="320" y="234" font-size="12" fill="#FFFFFF" text-anchor="middle">commit 14ea6cac 固定版本</text>
+  <text x="320" y="262" font-size="12" fill="#FFFFFF" text-anchor="middle">这一格在划线内：机器可检验的目标语句</text>
+  <text x="320" y="292" font-size="12" fill="#FFFFFF" text-anchor="middle">划线由厂商自己写在 PR #7 正文里</text>
+
+  <rect x="620" y="96" width="520" height="230" fill="#D9D9D9"/>
+  <text x="880" y="126" font-size="14" font-weight="bold" fill="#1A1B1E" text-anchor="middle">划线外：手稿主张不被覆盖</text>
+  <text x="880" y="156" font-size="12.5" fill="#1A1B1E" text-anchor="middle">「The exact Yamabe invariant, infinitude and the</text>
+  <text x="880" y="180" font-size="12.5" fill="#1A1B1E" text-anchor="middle">other manuscript claims fall outside this target.」</text>
+  <text x="880" y="206" font-size="12.5" fill="#1A1B1E" text-anchor="middle">Yamabe 不变量的精确值、无穷性、其余手稿主张</text>
+  <text x="880" y="228" font-size="12.5" fill="#1A1B1E" text-anchor="middle">全部落在 Lean 目标之外</text>
+  <text x="880" y="278" font-size="12" fill="#555555" text-anchor="middle">这是本期最硬的逐字证据：边界由厂商亲笔圈出</text>
+
+  <line x1="60" y1="356" x2="1140" y2="356" stroke="#D9D9D9" stroke-width="1"/>
+
+  <text x="60" y="386" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="80" y="386" font-size="14" fill="#555555">README 四句自述（commit 14ea6cac，raw 直拉 200，实测 2026-12-07 09:57 逐字命中）</text>
+
+  <rect x="60" y="406" width="255" height="150" fill="#D9D9D9"/>
+  <text x="187" y="432" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">产物来源自报</text>
+  <text x="187" y="458" font-size="11" fill="#1A1B1E" text-anchor="middle">unnamed internal</text>
+  <text x="187" y="478" font-size="11" fill="#1A1B1E" text-anchor="middle">OpenAI model</text>
+  <text x="187" y="504" font-size="11" fill="#555555" text-anchor="middle">未具名内部模型产出</text>
+  <text x="187" y="528" font-size="11" fill="#555555" text-anchor="middle">不是学术团队的署名论文</text>
+
+  <rect x="345" y="406" width="255" height="150" fill="#D55E00"/>
+  <text x="472" y="432" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">未形式化有折扣</text>
+  <text x="472" y="458" font-size="11" fill="#FFFFFF" text-anchor="middle">unformalized results</text>
+  <text x="472" y="478" font-size="11" fill="#FFFFFF" text-anchor="middle">could have issues</text>
+  <text x="472" y="504" font-size="11" fill="#FFFFFF" text-anchor="middle">可能有问题，承诺尽快修</text>
+  <text x="472" y="528" font-size="11" fill="#FFFFFF" text-anchor="middle">引用前先查这一栏</text>
+
+  <rect x="630" y="406" width="255" height="150" fill="#D9D9D9"/>
+  <text x="757" y="432" font-size="12" font-weight="bold" fill="#1A1B1E" text-anchor="middle">定位是原始数据</text>
+  <text x="757" y="458" font-size="11" fill="#1A1B1E" text-anchor="middle">raw research data</text>
+  <text x="757" y="478" font-size="11" fill="#1A1B1E" text-anchor="middle">not polished papers</text>
+  <text x="757" y="504" font-size="11" fill="#555555" text-anchor="middle">不当同行评审成果引用</text>
+  <text x="757" y="528" font-size="11" fill="#555555" text-anchor="middle">按数据对待更稳妥</text>
+
+  <rect x="915" y="406" width="225" height="150" fill="#1A1B1E"/>
+  <text x="1027" y="432" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">目录规模自述</text>
+  <text x="1027" y="458" font-size="11" fill="#FFFFFF" text-anchor="middle">736 manuscripts</text>
+  <text x="1027" y="478" font-size="11" fill="#FFFFFF" text-anchor="middle">376 families</text>
+  <text x="1027" y="504" font-size="11" fill="#FFFFFF" text-anchor="middle">目录实测 767 条目</text>
+  <text x="1027" y="528" font-size="11" fill="#FFFFFF" text-anchor="middle">两种口径不互冒充</text>
+
+  <text x="60" y="602" font-size="13" fill="#555555">PR #7 还自述「Lean and Comparator were not run as part of preparing this PR」——连这次合并本身都没跑机器检验。</text>
+  <text x="60" y="630" font-size="13" fill="#555555">于是「已验证」从文末客套变成随货字段：覆盖到哪、没覆盖到哪、什么没跑过，三件事都印在单子上。</text>
+</svg>
