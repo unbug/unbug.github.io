@@ -29,7 +29,7 @@ description: "GCP 的封顶只写在厂商文档里，一个开发者自述告�
 
 - **同树四件独立自述**（均当事人自述，非厂商确认）：Bedrock 重试风暴一天冲到 `$6000`（`jusonchan81` `50764646`）；Vertex 超容赔 `$25k`（`steve918` `50762046`）；未获批广告跑量产生 `$500+` 且钱没退（`larodi` `50762675`）；Maps API 死循环对着发票是 `£4k`（`costinu` `50771594`）。
 - **交付物一：封顶开启审计**。逐家核对哪些产品支持硬上限、盖不住哪些，交「哪家能盖、哪家只能告警」清单；Cloudflare 自己写明 `Workers and Durable Objects limits cannot target an individual Worker, Durable Object namespace, or billing metric.`
-- **交付物二：闸门接管**。不改道、不自建代理层，把各家原生 spend cap / spending limit 打开并监工延迟。与站内《一周两记配额重锤，用量账房成了新活计》[用量账房]({{ site.baseurl }}/innovation-brief-usage-quota-gateway/) 分工不同：那篇交付代理层加仪表盘（流量改道过自己的网关），本期交付厂商原生闸门的开启与监工。
+- **交付物二：闸门接管**。不改道、不自建代理层，把各家原生 spend cap / spending limit 打开并监工延迟。与站内[《一周两记配额重锤，用量账房成了新活计》]({{ site.baseurl }}/innovation-brief-usage-quota-gateway/)分工不同：那篇交付代理层加仪表盘（流量改道过自己的网关），本期交付厂商原生闸门的开启与监工。
 - **交付物三：意外账单举证包**。用量时间线、自建计数、告警投递记录导出争议信草稿。价签仅评论者口径：`cowlevel`（`50771924`）逐字 `Any lawyer will happily take $300 or more to write an official sounding letter.`——不是厂商价。起步为服务器加域名量级，远低于 2 万元，1 人 1-3 周交首个交付物。
 
 ## 创业发现
@@ -45,8 +45,8 @@ description: "GCP 的封顶只写在厂商文档里，一个开发者自述告�
 - [Cloudflare 花费上限与告警页（双口径 200）][cf1]
 - [Cloudflare AI Gateway spend limits 页（页首自述 Deprecated）][cf2]
 - [Cloudflare AI Gateway Policies 页（双口径 200）][cf3]
-- [站内：设备所有权执行层][b44]
-- [站内：用量账房][b42]
+- [站内：《你的设备能不能用，谁在执行？》][b44]
+- [站内：《一周两记配额重锤，用量账房成了新活计》][b42]
 
 
 [hn1]: https://news.ycombinator.com/item?id=50760520
