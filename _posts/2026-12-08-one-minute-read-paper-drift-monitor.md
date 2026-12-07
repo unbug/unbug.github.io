@@ -6,7 +6,7 @@ categories: [AI, OneMinuteRead]
 image: assets/images/one-minute-read-paper-drift-monitor.svg
 image_alt: "封面：上为 770 个留出真实会话的判别与误报改善，中为 256 个活体会话的结果与顾问调用量，下为阈值 30 与 40 的百万步成本对比"
 tags: [ai-agents, model-routing, cost-optimization, agent-evaluation]
-description: "Drift Monitor：3.35B 哨兵每步给 agent 跑偏打分，过阈值才叫专家，AUROC 0.552 升至 0.960，顾问调用降为逐轮审查的 29%。"
+description: "Drift Monitor：3.35B 哨兵每步给 agent 跑偏打分，过阈值才叫专家，AUROC 0.552 升至 0.960。"
 ---
 
 Rokode Labs 单人论文[《Drift Monitor》][paper1-url]给出「何时值得叫更贵的模型」的实测账本：`3.35B` 哨兵每步打分、过线才叫专家，`770` 个留出真实会话上 AUROC 从 `0.552` 升到 `0.960`，干净步骤误报从 `100%` 降到 `5.4%`。
