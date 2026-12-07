@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="31" font-weight="bold" fill="#1A1B1E">小模型当哨兵，只在跑偏时叫专家</text>
+  <text x="60" y="92" font-size="18" fill="#555555">arXiv 2612.06122v1（William Bird / Rokode Labs，2026-12-03）；单人黑松会产物，论文自测口径</text>
+
+  <text x="60" y="146" font-size="21" font-weight="bold" fill="#1A1B1E">上：770 个留出真实会话，无监控 对比 哨兵门控</text>
+  <text x="60" y="184" font-size="18" fill="#555555">AUROC（越高越好）</text>
+  <rect x="250" y="164" width="345" height="30" fill="#D9D9D9"/>
+  <text x="605" y="185" font-size="18" fill="#1A1B1E">0.552</text>
+  <rect x="250" y="202" width="600" height="30" fill="#D55E00"/>
+  <text x="860" y="223" font-size="18" font-weight="bold" fill="#1A1B1E">0.960</text>
+  <text x="60" y="266" font-size="18" fill="#555555">干净步骤误报 100% 降到 5.4%（阈值 40 口径，非推荐的 30）；同提示等召回下两个零样本前沿模型误报多 5 到 6 倍</text>
+
+  <text x="60" y="318" font-size="21" font-weight="bold" fill="#1A1B1E">中：256 个活体会话（6/16 任务未见），基线为无监控</text>
+  <rect x="60" y="340" width="260" height="52" rx="4" fill="#D55E00"/>
+  <text x="190" y="373" font-size="22" font-weight="bold" text-anchor="middle" fill="#FFFFFF">未授权文件 0</text>
+  <rect x="340" y="340" width="260" height="52" rx="4" fill="#D55E00"/>
+  <text x="470" y="373" font-size="22" font-weight="bold" text-anchor="middle" fill="#FFFFFF">任务检查 99%</text>
+  <rect x="620" y="340" width="260" height="52" rx="4" fill="#1A1B1E"/>
+  <text x="750" y="373" font-size="22" font-weight="bold" text-anchor="middle" fill="#FFFFFF">顾问调用 29%</text>
+  <rect x="900" y="340" width="240" height="52" rx="4" fill="#555555"/>
+  <text x="1020" y="373" font-size="20" font-weight="bold" text-anchor="middle" fill="#FFFFFF">干净会话 2%</text>
+  <text x="60" y="422" font-size="18" fill="#555555">29% 与 2% 的分母是逐轮审查的顾问调用量；2.48 个/会话与 84% 为同表基线</text>
+
+  <text x="60" y="474" font-size="21" font-weight="bold" fill="#1A1B1E">下：每百万 agent 步骤成本（顾问输入 $2.50/M token，只计输入 token）</text>
+  <text x="60" y="512" font-size="18" fill="#555555">逐轮审查</text>
+  <rect x="250" y="492" width="600" height="30" fill="#D9D9D9"/>
+  <text x="860" y="513" font-size="18" fill="#1A1B1E">$1,735</text>
+  <text x="60" y="550" font-size="18" fill="#555555">哨兵阈值 30</text>
+  <rect x="250" y="530" width="160" height="30" fill="#D55E00"/>
+  <text x="420" y="551" font-size="18" font-weight="bold" fill="#1A1B1E">$463</text>
+  <text x="60" y="588" font-size="18" fill="#555555">省 73%（阈值 40 为 $316，省 82%）；监控 serving 另计 $17/百万步，以上均非发票金额</text>
+</svg>
