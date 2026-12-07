@@ -54,7 +54,7 @@ PR #7 把「边界」写得更细。标题逐字「Add six manuscripts on exotic
 
 ## 和《数学工厂把验证搬进流水线》不是一回事
 
-这条母题本栏目写过。`11-28` 那期[《数学工厂把验证搬进流水线》]({{ site.baseurl }}/paradigm-radar-math-factory-validation-pipeline/)写的是 OpenAI 单家把 Lean 随文出货变成流水线工序；本期视角完全不同：那期看生产线怎么建，本期看尺子和验收边界怎么重写——而且是两家互不隶属的公司同一周各自动手。一句话角度差：**34 写验证的工业化，本期写评测轴换轨与自证义务的边界自认。**
+这条母题本栏目写过。`11-28` 那期[《数学工厂把验证搬进流水线》]({{ site.baseurl }}/paradigm-radar-math-factory-validation-pipeline/)写的是 OpenAI 单家把 Lean 随文出货变成流水线工序；本期视角完全不同：那期看生产线怎么建，本期看尺子和验收边界怎么重写——而且是两家互不隶属的公司同一周各自动手。一句话角度差：**那期写单家厂商验证的工业化流水线，本期写跨厂商评测轴换轨与自证义务的边界自认。**
 
 同族其余几期不重复展开：`11-22` 的[《1700万行证明的盖章时刻》]({{ site.baseurl }}/paradigm-radar-machine-checked-proof/)是机构给一份 `1700` 万行证明盖章，`11-25` 的[《盖章机旁边，拆机人也派出了机器人》]({{ site.baseurl }}/paradigm-radar-mirror-verification-swarm/)是社区反向拆机，`11-26` 的[《84条假命题裁决与规模查表》]({{ site.baseurl }}/paradigm-radar-verified-refutations-scale-table/)是反方勘误的规模账——都是一家一事的攻防，本期是跨厂商的计价单位变化。
 
