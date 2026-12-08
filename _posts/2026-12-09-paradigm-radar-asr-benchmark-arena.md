@@ -6,7 +6,7 @@ categories: [AI, ParadigmRadar, SpeechRecognition]
 image: assets/images/paradigm-radar-asr-benchmark-arena-cover.svg
 image_alt: "封面：a 面板为本窗三帖热度条形（微软发布帖 426 分/全树 130 评、Cohere 发布帖 261/93、Cohere Hugging Face 模型卡帖 22/5 为强主体计数，第三方评测机构 Artificial Analysis 帖 76/40 为相邻证据不计强度；Hacker News items API 全树递归口径，终版快照实测 2026-12-08 10:46 GMT+8）；b 面板为旧场地（厂商自家发布页与对比表）与新场地（公开第三方榜单页与评测机构口径页）对照；底注为缺失项与口径限定"
 tags: [speech-recognition, benchmark-integrity, open-asr-leaderboard, artificial-analysis, benchmaxxing]
-description: "48 小时里微软与 Cohere 两家互不隶属的厂商各自把第三方榜单名写进发布页，社区在评论区互相对表并质疑分数可信：语音模型的计价单位正从厂商自报对比表换成公开第三方榜单排名。"
+description: "微软与 Cohere 两家厂商把第三方榜单名写进发布页，社区互相对表并质疑分数可信：语音模型计价单位正从厂商自报对比表换成公开榜单排名。"
 ---
 
 `2026-12-06` 到 `12-08` 的约 `48` 小时里，三家互不隶属的主体各自把「语音识别模型怎么算好」这件事挪到了同一块场地上：微软（Microsoft）发布 MAI Transcribe 2.5，页内把成绩锚在 Google 的公开多语语音集 FLEURS 与独立评测机构 Artificial Analysis 的公开口径上（自述：「MAI Transcribe 2.5 ranks first on FLEURS across 64 languages」，页面日期标注 Dec 3, 2026）；Cohere 发布 Transcribe 2，页内直接把榜单名当标题级卖点（自述：「Transcribe 2 is now the highest-ranked open-weight model on the Hugging Face Open ASR Leaderboard, across both English and multilingual evaluation tracks.」），并把竞品连同上代模型逐格印成 WER 表；同窗社区在两个发布帖下面自发拿第三方基准口径互相对表，`52` 位独立评论者在 `55` 条评论里点名跨厂商模型（Hacker News 全树口径，实测 `2026-12-08`）。三个动作共同指向：**专用模态模型的计价单位，正在从「自家演示比上代强」换成「能不能在公开第三方榜单上排上名、榜单页可逐项复核」——榜单场本身成了被争夺的对象，而榜单可信度第一次成为发布帖评论区的主战场。**
