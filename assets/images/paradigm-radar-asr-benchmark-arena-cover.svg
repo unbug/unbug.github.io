@@ -80,7 +80,7 @@
 
   <!-- arrow: old venue -> new venue -->
   <line x1="572" y1="504" x2="620" y2="504" stroke="#1A1B1E" stroke-width="1.5"/>
-  <polygon points="620,504 610,499 610,509" fill="#1A1B1E"/>
+  <polygon points="620 504 610 499 610 509" fill="#1A1B1E"/>
 
   <!-- footnote -->
   <text x="60" y="612" font-size="11" fill="#555555">数据：Hacker News items API 全树递归口径，终版快照实测 2026-12-08 10:46 GMT+8（第三行为 12-04 发帖、窗内唯一第三方评测机构动作，仅相邻证据）。</text>
