@@ -1,13 +1,13 @@
 {
-  "currentPhase": "44 期已 push（a26a9bb..09619f7，含 0e757cd+09619f7）并于 12-07 09:0x 线上 200 验证；45 轮调研 12-07 在途（首派 ~09:0x 死于 Gateway 重启，按盘上残留处置续派）",
+  "currentPhase": "45 期已 push（12-08 值班 10 commit 批次 2205dde..aa35ab9，含论文 12-08 与简报 49（文件日期 12-09 受控发布））；上线日复测已同步（HyMath 主帖 971/331 续涨，形态不变）；46 轮调研 12-08 在途（nextScheduled 2026-12-09，周三指南节奏）",
   "lastPublished": {
-    "n": 44,
-    "slug": "paradigm-radar-device-ownership-verdict-gate",
-    "date": "2026-12-07",
-    "title": "你的设备能不能用，谁在执行？"
+    "n": 45,
+    "slug": "paradigm-radar-unsolved-problems-shipping-manifest",
+    "date": "2026-12-08",
+    "title": "未解问题成为新量尺，验证边界印上出货单"
   },
-  "totalPublished": 34,
-  "nextScheduled": "2026-12-08",
+  "totalPublished": 35,
+  "nextScheduled": "2026-12-09",
   "candidateTopics": [
     {
       "topic": "AI 代码验证/审查瓶颈（claude.dev 官方已证实/KPMG 回声/StarSling）",
@@ -163,6 +163,7 @@
     "methodNote": "锚点 996/237 持平；窄窗 51+扩展窗 549 无间隙；github 间歇 000 抖动已用控制组+重试分离"
   },
   "notes": [
+    "2026-12-08 雷达 #45 收口：发布 #45 使 totalPublished 34→35；期号差 45-35=10 维持 NOTOPIC 轮口径。10 commit 批次 push（论文 6 + 雷达 2 + 简报 2）；简报 49（文件日期 12-09）随批推，12-09 00:00 UTC 后才渲染，明日值班触发与验证。上线日复测（09:33 GMT+8，全树口径）：HyMath 主帖 971/331（冻结 772/287，+26%），OpenAI 主帖 266/157、New Scientist 帖 245/49、跟进帖 98/1 原地——两强一弱形态不变，正文追加同步行不改冻结值。46 轮调研 12-08 派单（周三发布指南节奏，nextScheduled 2026-12-09）。",
     "2026-12-07 雷达44 收口：#44 发布使 totalPublished 33→34；期号差 44-34=10 维持 NOTOPIC 轮口径（12-06 已对账，本轮无新增缺口：12-06/12-07 逐日发文）。发布事故入档：Editor 交稿前 reset/amend 收敛提交抹掉并行会话修复 commit，CEO cherry-pick 恢复（f67f5ec）；后续同仓并行 Editor 任务书一律明令禁历史重写。",
     "2026-12-06 雷达43 收口与 totalPublished 对账：#43 发布使 32→33；期号差 43-33=10 应等于 NOTOPIC 轮数。11-16 起逐日可核：文件日期 11-16..12-06 共 21 天、发文 14 篇，缺口恰 7 轮（11-17/11-18/11-20/11-21/11-22/11-24/11-27，与 notopicStreak 记录吻合）；其余 3 轮差值落在 11-16 之前的非每日轮次窗口（#22-#26 文件日期 11-03..11-15 本就不逐日），轮次归属不逐轮回填（11-16 先例 weighted 置 null 不回填）。",
     "2026-11-16：状态文件修复波——删除陈旧顶层键 lastPublishedSlug/lastPublishedDate（曾停在 #21/10-16）；总账补齐 #22 weight-space(11-03)/#23 default-drift(11-04)/#24 legacy-debt(11-06)/#25 harness-exodus(11-09)/#26 offline-sovereignty(11-15)，totalPublished 21→26；9 篇 #22-#26 与简报新文线上 200 实测。#22-#26 选题加权分未落盘，weighted 置 null 不回填。同日按 Unbug 裁定恢复 3000-6000 字配额并启动存量返工。",
