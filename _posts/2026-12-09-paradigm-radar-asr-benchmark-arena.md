@@ -43,7 +43,7 @@ Cohere 页引的是第一个。三句逐字（自述，partial 存档已接收�
 - 「On the seven public English datasets, Transcribe 2 achieves a WER of 4.39% — a 1.87 percentage point reduction from the original Cohere Transcribe (03-2026) and 3.45 percentage points from open-source heavyweights like OpenAI Whisper large-v3.」——分母是七个公开英语数据集，两个降幅分别是 `1.87` 与 `3.45` 个百分点。
 - 「released under Apache 2.0, with weights on Hugging Face」——许可证与权重位置自述。
 
-Cohere 页最值得注意的是竞品表：表内逐格印着对手的成绩，包括「Microsoft MAI-Transcribe-2 2.79 2.92 2.59 3.14 2.22 2.42 3.42」、「NVIDIA Nemotron 3.5 Transcribe 3.42 …」、「OpenAI Whisper large-v3 4.50 …」。也就是说，**厂商把裁判席上的对手（含厂商 A 的上代模型）逐个印成了表**。两家动作形态不同（一个引口径、一个印表），指向同一件事：发布页里那格「我比谁强」的说明，不再由自家演示视频担任，而是交给一个别人维护、别人打分的场地。
+Cohere 页最值得注意的是竞品表：表内逐格印着对手的成绩，包括「Microsoft MAI-Transcribe-2 2.79 2.92 2.59 3.14 2.22 2.42 3.42」、「NVIDIA Nemotron 3.5 Transcribe 3.65 …」、「OpenAI Whisper large-v3 4.50 …」。也就是说，**厂商把裁判席上的对手（含厂商 A 的上代模型）逐个印成了表**。两家动作形态不同（一个引口径、一个印表），指向同一件事：发布页里那格「我比谁强」的说明，不再由自家演示视频担任，而是交给一个别人维护、别人打分的场地。
 
 ![两家发布页各引哪个场名：微软引 Artificial Analysis 口径与 FLEURS 分母，Cohere 引 Open ASR Leaderboard 赛道与七个英语数据集；全部为厂商自述口径]({{ site.baseurl }}/assets/images/paradigm-radar-asr-benchmark-arena-venues.svg)
 
@@ -55,7 +55,7 @@ Cohere 页最值得注意的是竞品表：表内逐格印着对手的成绩，�
 
 对表不是个别人的动作。两个发布帖的评论树里，点名跨厂商模型（Nemotron、Parakeet、Canary、Whisper、Qwen、Voxtral、Gemini）的评论去重后是 **`55` 条 / `52` 位独立作者**（脚本 `count-ecosystem.sh`，实测 `2026-12-08 10:3x`，可复跑）。`130` 条与 `93` 条里各有一到两成评论在做横向对比——社区没有接受任何一家的自述排法，而是自己拿第三方口径重排一次。这是「场地归属被争夺」的第二层证据：厂商换了裁判，社区连厂商递过来的记分方式也不接。
 
-生态位上还得补一句：社区点名最多的第三家公司（NVIDIA）本窗仍在活跃提交——`NVIDIA-NeMo/Speech` 仓库 `18,822` 星、pushed_at `2026-12-07T23:36:13Z`（GitHub API，实测 `2026-12-08 10:3x`）。也就是说，对表层不是围观者在起哄，被点名的三家都还在场上。
+生态位上还得补一句：社区点名最多的第三家公司（NVIDIA）本窗仍在活跃提交——`NVIDIA-NeMo/Speech` 仓库 `18822` 星、pushed_at `2026-12-07T23:36:13Z`（GitHub API，实测 `2026-12-08 10:3x`）。也就是说，对表层不是围观者在起哄，被点名的三家都还在场上。
 
 ![对表层计数：两帖评论总数 130 与 93，其中点名跨厂商模型的对表评论 55 条 / 52 位作者；HN items API 全树脚本计数，实测 2026-12-08 10:3x]({{ site.baseurl }}/assets/images/paradigm-radar-asr-benchmark-arena-crossref.svg)
 
@@ -89,25 +89,25 @@ Cohere 页最值得注意的是竞品表：表内逐格印着对手的成绩，�
 
 生态层三个实测数字，各说一件事。
 
-`openai/whisper`：**`114,392` 星**，created_at `2022-09-16T20:02:54Z`，pushed_at `2026-08-31T17:19:19Z`，仓库描述逐字「Robust Speech Recognition via Large-Scale Weak Supervision」（GitHub API，实测 `2026-12-08 10:2x`）。一个 `2022` 年 `9` 月创建的仓库，四年后仍被两个发布帖的评论区当现役基线引用——nxtfari 的原话是拿 Whisper v3 去压新模型（「still get beaten by gpt-oss - or in this use case, Whisper v3 - from like four years ago」）。**旧基线未退位、新场地开席**，这两件事同时成立，正是本期生态读数。
+`openai/whisper`：**`114397` 星**，created_at `2022-09-16T20:02:54Z`，pushed_at `2026-08-31T17:19:19Z`，仓库描述逐字「Robust Speech Recognition via Large-Scale Weak Supervision」（GitHub API，实测 `2026-12-08 10:2x`）。一个 `2022` 年 `9` 月创建的仓库，四年后仍被两个发布帖的评论区当现役基线引用——nxtfari 的原话是拿 Whisper v3 去压新模型（「still get beaten by gpt-oss - or in this use case, Whisper v3 - from like four years ago」）。**旧基线未退位、新场地开席**，这两件事同时成立，正是本期生态读数。
 
-`NVIDIA-NeMo/Speech`：`18,822` 星、created_at `2019-08-05T20:16:42Z`、pushed_at `2026-12-07T23:36:13Z`（实测 `2026-12-08 10:3x`）——社区点名的第三家仍活跃。
+`NVIDIA-NeMo/Speech`：`18822` 星、created_at `2019-08-05T20:16:42Z`、pushed_at `2026-12-07T23:36:13Z`（实测 `2026-12-08 10:3x`）——社区点名的第三家仍活跃。
 
-新建仓侧：GitHub 搜索 `asr created:>2026-11-01` 返回 **`total` `2,683`**（实测 `2026-12-08 10:3x`，存档 `github-search-asr-created-1101.json`），头部绝大多数是窗口外创建的垂直与语种微调仓（粤语、越南语、波斯语、台语微调等）。**波心在评测层，不在仓层**：本窗没有任何新建仓库成为爆款，长尾生态围着第三方开源权重自发生长，和榜单归属是两条线，本文不把它当波证据。
+新建仓侧：GitHub 搜索 `asr created:>2026-11-01` 返回 **`total` `2683`**（实测 `2026-12-08 10:3x`，存档 `github-search-asr-created-1101.json`），头部绝大多数是窗口外创建的垂直与语种微调仓（粤语、越南语、波斯语、台语微调等）。**波心在评测层，不在仓层**：本窗没有任何新建仓库成为爆款，长尾生态围着第三方开源权重自发生长，和榜单归属是两条线，本文不把它当波证据。
 
-![生态位时间轴：Whisper 创建 2022-09-16（114,392 星）到最近 push 2026-08-31，与 NeMo Speech push 2026-12-07、asr 新建仓 total 2,683；GitHub API 实测 2026-12-08]({{ site.baseurl }}/assets/images/paradigm-radar-asr-benchmark-arena-eco.svg)
+![生态位时间轴：Whisper 创建 2022-09-16（114397 星）到最近 push 2026-08-31，与 NeMo Speech push 2026-12-07、asr 新建仓 total 2683；GitHub API 实测 2026-12-08]({{ site.baseurl }}/assets/images/paradigm-radar-asr-benchmark-arena-eco.svg)
 
 读这些数字时记三件事。星数和热度会动，引用必须带实测时刻；模型卡侧的一切参数是社区报告口径，别当厂商原文；本窗未见机构复测，所以任何「新模型已经超过旧基线」的说法目前只有厂商自述与社区粘贴两个来源。
 
 ## 你现在可以做的
 
-范式一句话回顾：**语音识别模型的计价单位，正在从厂商自报对比表换成公开第三方榜单排名，而榜单可信度本身成了发布讨论的主战场。**以下四个动作今天就能做完，全部基于本文已核实的事实，不含效果承诺。
+范式一句话回顾：**语音识别模型的计价单位，正在从厂商自报对比表换成公开第三方榜单排名，而榜单可信度本身成了发布讨论的主战场。**以下五个动作今天就能做完，全部基于本文已核实的事实，不含效果承诺。
 
 1. **读厂商发布页先找「口径由谁定义」**：微软页那句「Speed comparisons are based on Artificial Analysis speed factors.」是范本。找得到这句话，倍数与分数就按「厂商自述 + 指定口径」引用；找不到，整张表按厂商自述处理。
 2. **看到「榜单第一」先核对赛道和分母**：Cohere 页的写法是「across both English and multilingual evaluation tracks」加「seven public English datasets」。三个字段缺一不可：哪个场名、哪条赛道、几个数据集。分母不同的两个分数不能互比。
 3. **引用社区粘贴的表时降级口径**：yalok 那张表（评论 `50781433`）没有任何官方背书，且被同帖 `50782192` 判为过时。转述任何评论区表格时，写「社区报告口径」并附评论 id，别写成榜单原文。
 4. **给「开放权重」这类定性词留反方案**：本期反方四（评论 `50801125`）否认 Cohere 的「open」定性，而模型卡本身不可达。遇到厂商定性词，正文同时带一条带 id 的反方案，并说明该定性能否独立核验——本期答案是不能。
-5. **自建语音评测时先固定公开场**：如果你自己的产品要换 ASR 模型，先用一个公开榜单口径跑基线（Whisper 系至今仍是社区默认参照，`114,392` 星为实测），再谈新模型的自报提升；这一步同时防住反方一和反方五那类「榜单 `2%`、体感 `8-10%`」的落差。
+5. **自建语音评测时先固定公开场**：如果你自己的产品要换 ASR 模型，先用一个公开榜单口径跑基线（Whisper 系至今仍是社区默认参照，`114397` 星为实测），再谈新模型的自报提升；这一步同时防住反方一和反方五那类「榜单 `2%`、体感 `8-10%`」的落差。
 
 ![行动清单：四道核对项与四类口径标签；数字全部出自本文白名单]({{ site.baseurl }}/assets/images/paradigm-radar-asr-benchmark-arena-actions.svg)
 
@@ -130,9 +130,9 @@ Cohere 页最值得注意的是竞品表：表内逐格印着对手的成绩，�
 - [HN 评论直链：50801125（反方四，lostmsu 否认 open 定性）][links-15]
 - [HN 评论直链：50801194（反方五，nostrebored 的体感落差）][links-16]
 - [HN 评论直链：50781009 / 50782653 / 50782891（需求侧接入行为三条）][links-17]
-- [GitHub 仓库：openai/whisper（114,392 星，created 2022-09-16）][links-18]
-- [GitHub 仓库：NVIDIA-NeMo/Speech（18,822 星，pushed 2026-12-07）][links-19]
-- [GitHub 搜索：asr created:>2026-11-01（total 2,683）][links-20]
+- [GitHub 仓库：openai/whisper（114397 星，created 2022-09-16）][links-18]
+- [GitHub 仓库：NVIDIA-NeMo/Speech（18822 星，pushed 2026-12-07）][links-19]
+- [GitHub 搜索：asr created:>2026-11-01（total 2683）][links-20]
 
 
 [links-1]: https://news.ycombinator.com/item?id=50780836

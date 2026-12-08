@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
   <rect width="1200" height="675" fill="#FFFFFF"/>
 
   <!-- conclusion line -->
@@ -47,11 +47,11 @@
   <text x="970" y="205" font-size="12" fill="#555">6 条 benchmaxx 系（含 50800331、50801194）</text>
 
   <text x="288" y="252" font-size="12.5" fill="#1A1B1E" text-anchor="end">对比对象选择</text>
-  <rect x="300" y="238" width="110" height="20" fill="#0072B2"/>
+  <rect x="300" y="238" width="110" height="20" fill="#D55E00"/>
   <text x="420" y="253" font-size="12" fill="#555">1 条（50800116）</text>
 
   <text x="288" y="300" font-size="12.5" fill="#1A1B1E" text-anchor="end">「open」定性</text>
-  <rect x="300" y="286" width="110" height="20" fill="#0072B2"/>
+  <rect x="300" y="286" width="110" height="20" fill="#D55E00"/>
   <text x="420" y="301" font-size="12" fill="#555">1 条（50801125）</text>
 
   <!-- ============ panel b: gap ============ -->
@@ -99,13 +99,13 @@
   <text x="914" y="527" font-size="12" fill="#555">约 8 至 10</text>
 
   <!-- right: preexisting precedent note -->
-  <rect x="960" y="440" width="180" height="120" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
+  <rect x="960" y="440" width="180" height="120" fill="#D9D9D9" stroke="#D9D9D9" stroke-width="0.75"/>
   <text x="976" y="466" font-size="12" font-weight="bold" fill="#1A1B1E">非本周新发现</text>
   <text x="976" y="490" font-size="12" fill="#555">站内 11-18 已解读</text>
   <text x="976" y="510" font-size="12" fill="#555">Benchleaking 论文：</text>
   <text x="976" y="530" font-size="12" fill="#555">20 基准均分 85.17 → 68.55</text>
 
   <!-- footnote -->
-  <text x="60" y="636" font-size="11" fill="#767676">数据：评论 id 出自帖子 50780836 与 50799662 的评论树（Hacker News items API 全树口径，实测 2026-12-08）；benchmaxx 系计数为两帖去重结果。</text>
-  <text x="60" y="654" font-size="11" fill="#767676">口径：b 面板两点均为单一评论者的自述（榜单口径约 2、体感约 8 至 10），非实测；「对比对象被挑过」与「open 定性不成立」为指控，未经第三方证实。</text>
+  <text x="60" y="636" font-size="11" fill="#555555">数据：评论 id 出自帖子 50780836 与 50799662 的评论树（Hacker News items API 全树口径，实测 2026-12-08）；benchmaxx 系计数为两帖去重结果。</text>
+  <text x="60" y="654" font-size="11" fill="#555555">口径：b 面板两点均为单一评论者的自述（榜单口径约 2、体感约 8 至 10），非实测；「对比对象被挑过」与「open 定性不成立」为指控，未经第三方证实。</text>
 </svg>

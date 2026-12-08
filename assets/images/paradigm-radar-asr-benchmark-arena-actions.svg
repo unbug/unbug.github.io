@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
   <rect width="1200" height="675" fill="#FFFFFF"/>
 
   <!-- conclusion line -->
@@ -6,57 +6,61 @@
 
   <!-- ============ panel a: four checks ============ -->
   <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
-  <text x="82" y="104" font-size="15" fill="#1A1B1E">四道核对项与本期对应证据</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E">五道核对项与本期对应证据</text>
 
   <g font-size="12">
     <rect x="60" y="126" width="180" height="34" fill="#D55E00"/>
-    <text x="150" y="148" fill="#FFFFFF" text-anchor="middle">1 口径由谁定义</text>
+    <text x="150" y="148" fill="#1A1B1E" text-anchor="middle">1 口径由谁定义</text>
     <text x="256" y="148" fill="#1A1B1E">微软页自述：Speed comparisons are based on Artificial Analysis speed factors.</text>
 
     <rect x="60" y="176" width="180" height="34" fill="#D55E00"/>
-    <text x="150" y="198" fill="#FFFFFF" text-anchor="middle">2 赛道写清没有</text>
+    <text x="150" y="198" fill="#1A1B1E" text-anchor="middle">2 赛道写清没有</text>
     <text x="256" y="198" fill="#1A1B1E">Cohere 页自述：English 与 multilingual 两条 evaluation tracks</text>
 
     <rect x="60" y="226" width="180" height="34" fill="#D55E00"/>
-    <text x="150" y="248" fill="#FFFFFF" text-anchor="middle">3 分母有多大</text>
+    <text x="150" y="248" fill="#1A1B1E" text-anchor="middle">3 分母有多大</text>
     <text x="256" y="248" fill="#1A1B1E">本期出现三种分母：64 languages、seven public English datasets、单帖评论数</text>
 
-    <rect x="60" y="276" width="180" height="34" fill="#0072B2"/>
-    <text x="150" y="298" fill="#FFFFFF" text-anchor="middle">4 有无独立复核</text>
+    <rect x="60" y="276" width="180" height="34" fill="#D9D9D9"/>
+    <text x="150" y="298" fill="#1A1B1E" text-anchor="middle">4 有无独立复核</text>
     <text x="256" y="298" fill="#1A1B1E">本窗检索结果：对本期两个新模型的第三方机构复测帖为 0</text>
+
+    <rect x="60" y="326" width="180" height="34" fill="#D9D9D9"/>
+    <text x="150" y="348" fill="#1A1B1E" text-anchor="middle">5 定性词留反方案</text>
+    <text x="256" y="348" fill="#1A1B1E">本期反方案：评论 50801125 否认 open 定性，而模型卡不可达、无法独立核验</text>
   </g>
 
   <!-- ============ panel b: quote discipline ============ -->
-  <text x="60" y="368" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
-  <text x="82" y="368" font-size="15" fill="#1A1B1E">口径标签对照（引用时必须带哪一个）</text>
+  <text x="60" y="412" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="82" y="412" font-size="15" fill="#1A1B1E">口径标签对照（引用时必须带哪一个）</text>
 
   <g font-size="12">
-    <rect x="60" y="392" width="96" height="26" fill="#D55E00"/>
-    <text x="108" y="410" fill="#FFFFFF" text-anchor="middle">厂商自述</text>
-    <text x="170" y="410" fill="#1A1B1E">两厂商发布页内所有分数与倍数（含 4.39、7.5x、8.7x、3.7x、1.87、3.45）</text>
+    <rect x="60" y="436" width="96" height="26" fill="#D55E00"/>
+    <text x="108" y="454" fill="#FFFFFF" text-anchor="middle">厂商自述</text>
+    <text x="170" y="454" fill="#1A1B1E">两厂商发布页内所有分数与倍数（含 4.39、7.5x、8.7x、3.7x、1.87、3.45）</text>
 
-    <rect x="60" y="430" width="96" height="26" fill="#0072B2"/>
-    <text x="108" y="448" fill="#FFFFFF" text-anchor="middle">社区报告</text>
-    <text x="170" y="448" fill="#1A1B1E">评论 50781433 的 WER 表、模型卡的 2B 与 450M、Apache 2.0（帖 50795981 标题）</text>
+    <rect x="60" y="474" width="96" height="26" fill="#D55E00"/>
+    <text x="108" y="492" fill="#FFFFFF" text-anchor="middle">社区报告</text>
+    <text x="170" y="492" fill="#1A1B1E">评论 50781433 的 WER 表、模型卡的 2B 与 450M、Apache 2.0（帖 50795981 标题）</text>
 
-    <rect x="60" y="468" width="96" height="26" fill="#999999"/>
-    <text x="108" y="486" fill="#FFFFFF" text-anchor="middle">实测快照</text>
-    <text x="170" y="486" fill="#1A1B1E">热度 426 / 261 / 22 / 76、对表 55 条 52 人、星数 114,392 与 18,822、total 2,683</text>
+    <rect x="60" y="512" width="96" height="26" fill="#D9D9D9"/>
+    <text x="108" y="530" fill="#1A1B1E" text-anchor="middle">实测快照</text>
+    <text x="170" y="530" fill="#1A1B1E">热度 426 / 261 / 22 / 76、对表 55 条 52 人、星数 114397 与 18822、total 2683</text>
 
-    <rect x="60" y="506" width="96" height="26" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
-    <text x="108" y="524" fill="#555555" text-anchor="middle">指控未证实</text>
-    <text x="170" y="524" fill="#1A1B1E">对比对象挑旧版（50800116）、open 定性不成立（50801125）、全部 benchmaxxed（50800331）</text>
+    <rect x="60" y="550" width="96" height="26" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+    <text x="108" y="568" fill="#555555" text-anchor="middle">指控未证实</text>
+    <text x="170" y="568" fill="#1A1B1E">对比对象挑旧版（50800116）、open 定性不成立（50801125）、全部 benchmaxxed（50800331）</text>
   </g>
 
   <!-- right note -->
-  <rect x="880" y="392" width="260" height="140" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
-  <text x="900" y="420" font-size="14" font-weight="bold" fill="#1A1B1E">自建评测的第一步</text>
-  <text x="900" y="448" font-size="12" fill="#555">先在一个公开榜单口径下</text>
-  <text x="900" y="470" font-size="12" fill="#555">跑出自家基线，</text>
-  <text x="900" y="492" font-size="12" fill="#555">再谈新模型的自报提升；</text>
-  <text x="900" y="514" font-size="12" fill="#555">Whisper 系至今是社区默认参照</text>
+  <rect x="880" y="436" width="260" height="140" fill="#D9D9D9" stroke="#D9D9D9" stroke-width="0.75"/>
+  <text x="900" y="464" font-size="14" font-weight="bold" fill="#1A1B1E">自建评测的第一步</text>
+  <text x="900" y="492" font-size="12" fill="#555">先在一个公开榜单口径下</text>
+  <text x="900" y="514" font-size="12" fill="#555">跑出自家基线，</text>
+  <text x="900" y="536" font-size="12" fill="#555">再谈新模型的自报提升；</text>
+  <text x="900" y="558" font-size="12" fill="#555">Whisper 系至今是社区默认参照</text>
 
   <!-- footnote -->
-  <text x="60" y="586" font-size="11" fill="#767676">口径：a 面板四问均直接对应正文已核实事实，不含效果承诺；b 面板四类标签在正文逐处使用，同一数字不得跨标签混用。</text>
-  <text x="60" y="606" font-size="11" fill="#767676">数据：热度为 Hacker News items API 全树递归口径（终版快照实测 2026-12-08 10:46 GMT+8），GitHub 数字实测 2026-12-08 10:2x 至 10:3x GMT+8。</text>
+  <text x="60" y="586" font-size="11" fill="#555555">口径：a 面板五问均直接对应正文已核实事实，不含效果承诺；b 面板四类标签在正文逐处使用，同一数字不得跨标签混用。</text>
+  <text x="60" y="606" font-size="11" fill="#555555">数据：热度为 Hacker News items API 全树递归口径（终版快照实测 2026-12-08 10:46 GMT+8），GitHub 数字实测 2026-12-08 10:2x 至 10:3x GMT+8。</text>
 </svg>
