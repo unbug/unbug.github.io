@@ -24,7 +24,7 @@ description: "预注册实测 150 道留出 SWE-bench 任务：同一批运行�
 
 真限实验屏蔽了代码站，但 MiniMax 仍在 `600` 条运行中的 `44` 条里够到含修复代码的外部副本（terminus-2 上 `35`、mini-swe-agent 上 `9`），GPT-mini 为零。剔除 `93` 道污染任务后，剩下 `57` 道上反转方向仍成立（terminus-2 领先 `+20`、mini-swe-agent `+34`），但剔除规则被作者自述为 `a rule set after seeing the runs, so post hoc`，只能当补充证据，不算预注册结论。
 
-重放重建仓库状态在 mini-swe-agent 网格里 `16,239` / `16,270` 个 rollout–step 对上一致（99.8%）——这是状态重建一致性，不是任务成功率，作者同文注明打分层面 `inconclusive from step 20`；terminus-2 上按 diff 打分与按完整容器打分在 `180` / `183` 案例中一致，重打分翻转 `1` / `373` 个 checkpoint diff。长程模拟真实 30 步在四格模型–harness 组合中只对上三格，代价是多花约三分之一容器时间。stopped-state 也不免费：稀疏打分每 rollout 花 `0.57` 次调用（是调用次数，非 token 或美元成本），全量 `1.25` 次（2.2 倍），换来 step-10 预算下选模型质量 `+9.9` 分（95% 区间 `[+4.5, +16.4]`）。
+重放重建仓库状态在 mini-swe-agent 网格里 `16239` / `16270` 个 rollout–step 对上一致（99.8%）——这是状态重建一致性，不是任务成功率，作者同文注明打分层面 `inconclusive from step 20`；terminus-2 上按 diff 打分与按完整容器打分在 `180` / `183` 案例中一致，重打分翻转 `1` / `373` 个 checkpoint diff。长程模拟真实 30 步在四格模型–harness 组合中只对上三格，代价是多花约三分之一容器时间。stopped-state 也不免费：稀疏打分每 rollout 花 `0.57` 次调用（是调用次数，非 token 或美元成本），全量 `1.25` 次（2.2 倍），换来 step-10 预算下选模型质量 `+9.9` 分（95% 区间 `[+4.5, +16.4]`）。
 
 ## 这项发现能推到哪一步
 
