@@ -25,7 +25,7 @@
     <line x1="655" y1="330" x2="655" y2="334"/>
     <line x1="790" y1="330" x2="790" y2="334"/>
   </g>
-  <g font-size="12.5" fill="#555" text-anchor="middle">
+  <g font-size="12.5" fill="#555555" text-anchor="middle">
     <text x="250" y="348">0</text>
     <text x="385" y="348">100</text>
     <text x="520" y="348">200</text>
@@ -38,52 +38,49 @@
   <!-- 微软 426 / 130 -->
   <text x="238" y="152" font-size="12.5" fill="#1A1B1E" text-anchor="end">微软发布帖</text>
   <rect x="250" y="140" width="575.1" height="18" fill="#D55E00"/>
-  <text x="833" y="153" font-size="12" fill="#555">426 / 130</text>
+  <text x="833" y="153" font-size="12" fill="#555555">426 / 130</text>
   <!-- Cohere 261 / 93 -->
   <text x="238" y="198" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cohere 发布帖</text>
   <rect x="250" y="186" width="352.4" height="18" fill="#D55E00"/>
-  <text x="610" y="199" font-size="12" fill="#555">261 / 93</text>
+  <text x="610" y="199" font-size="12" fill="#555555">261 / 93</text>
   <!-- AA 76 / 40 adjacent, hollow: outline only -->
   <text x="238" y="244" font-size="12.5" fill="#1A1B1E" text-anchor="end">第三方评测机构帖</text>
   <rect x="250" y="232" width="102.6" height="18" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
-  <text x="362" y="245" font-size="12" fill="#555">76 / 40</text>
+  <text x="362" y="245" font-size="12" fill="#555555">76 / 40</text>
   <!-- HF 模型卡 22 / 5 -->
   <text x="238" y="290" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cohere 模型卡帖</text>
   <rect x="250" y="278" width="29.7" height="18" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
-  <text x="288" y="291" font-size="12" fill="#555">22 / 5</text>
+  <text x="288" y="291" font-size="12" fill="#555555">22 / 5</text>
 
   <!-- legend -->
   <rect x="860" y="140" width="14" height="14" fill="#D55E00"/>
-  <text x="882" y="152" font-size="12" fill="#555">计入波强度：两个发布主帖</text>
+  <text x="882" y="152" font-size="12" fill="#555555">计入波强度：两个发布主帖</text>
   <rect x="860" y="164" width="14" height="14" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
-  <text x="882" y="176" font-size="12" fill="#555">相邻证据：不计强度</text>
+  <text x="882" y="176" font-size="12" fill="#555555">相邻证据：不计强度</text>
   <rect x="860" y="188" width="14" height="14" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
-  <text x="882" y="200" font-size="12" fill="#555">弱帖与相邻证据：仅作口径来源或背景</text>
+  <text x="882" y="200" font-size="12" fill="#555555">弱帖与相邻证据：仅作口径来源或背景</text>
 
-  <!-- ============ panel b: old vs new venue (microphone handoff motif, grep-zero family) ============ -->
-  <text x="60" y="404" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
-  <text x="82" y="404" font-size="15" fill="#1A1B1E">「谁算分」的场地对照</text>
+  <!-- ============ panel b: old vs new venue ============ -->
+  <text x="60" y="416" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="82" y="416" font-size="15" fill="#1A1B1E">「谁算分」的场地对照</text>
 
   <!-- left card: old venue -->
-  <rect x="60" y="424" width="510" height="116" fill="#D9D9D9" stroke="#D9D9D9" stroke-width="0.75"/>
-  <text x="80" y="446" font-size="14" font-weight="bold" fill="#1A1B1E">旧场地：厂商自家发布页</text>
-  <text x="80" y="470" font-size="12" fill="#555">分数由厂商自报，对手由厂商挑选</text>
-  <text x="80" y="494" font-size="12" fill="#555">上代版本与自家旧模型同台，外部无法复核</text>
-  <text x="80" y="520" font-size="12" fill="#1A1B1E">计价单位：比上一代强多少</text>
+  <rect x="60" y="440" width="510" height="130" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="466" font-size="14" font-weight="bold" fill="#1A1B1E">旧场地：厂商自家发布页</text>
+  <text x="80" y="490" font-size="12" fill="#555555">分数由厂商自报，对手由厂商挑选</text>
+  <text x="80" y="512" font-size="12" fill="#555555">上代版本与自家旧模型同台，外部无法复核</text>
+  <text x="80" y="538" font-size="12" fill="#1A1B1E">计价单位：比上一代强多少</text>
 
   <!-- right card: new venue -->
-  <rect x="630" y="424" width="510" height="116" fill="#D55E00"/>
-  <text x="650" y="446" font-size="14" font-weight="bold" fill="#FFFFFF">新场地：公开第三方场</text>
-  <text x="650" y="470" font-size="12" fill="#FFFFFF">Hugging Face Open ASR Leaderboard（赛道可查）</text>
-  <text x="650" y="494" font-size="12" fill="#FFFFFF">Artificial Analysis 口径页（speed factor 可查）</text>
-  <text x="650" y="520" font-size="12" fill="#FFFFFF">计价单位：在这个场上排第几</text>
+  <rect x="630" y="440" width="510" height="130" fill="#D55E00"/>
+  <text x="650" y="466" font-size="14" font-weight="bold" fill="#FFFFFF">新场地：公开第三方场</text>
+  <text x="650" y="490" font-size="12" fill="#FFFFFF">Hugging Face Open ASR Leaderboard（赛道可查）</text>
+  <text x="650" y="512" font-size="12" fill="#FFFFFF">Artificial Analysis 口径页（speed factor 可查）</text>
+  <text x="650" y="538" font-size="12" fill="#FFFFFF">计价单位：在这个场上排第几</text>
 
-  <!-- handoff: dashed link + microphone glyph -->
-  <line x1="572" y1="480" x2="628" y2="480" stroke="#1A1B1E" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <circle cx="600" cy="462" r="9" fill="#D55E00"/>
-  <rect x="597" y="466" width="6" height="16" rx="3" fill="#D55E00"/>
-  <path d="M 588 486 Q 600 496 612 486" fill="none" stroke="#1A1B1E" stroke-width="1.5"/>
-  <line x1="600" y1="492" x2="600" y2="498" stroke="#1A1B1E" stroke-width="1.5"/>
+  <!-- arrow: old venue -> new venue -->
+  <line x1="572" y1="504" x2="620" y2="504" stroke="#1A1B1E" stroke-width="1.5"/>
+  <polygon points="620,504 610,499 610,509" fill="#1A1B1E"/>
 
   <!-- footnote -->
   <text x="60" y="612" font-size="11" fill="#555555">数据：Hacker News items API 全树递归口径，终版快照实测 2026-12-08 10:46 GMT+8（第三行为 12-04 发帖、窗内唯一第三方评测机构动作，仅相邻证据）。</text>

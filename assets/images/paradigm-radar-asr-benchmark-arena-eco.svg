@@ -22,7 +22,7 @@
     <line x1="787" y1="300" x2="787" y2="304"/>
     <line x1="1022" y1="300" x2="1022" y2="304"/>
   </g>
-  <g font-size="12.5" fill="#555" text-anchor="middle">
+  <g font-size="12.5" fill="#555555" text-anchor="middle">
     <text x="317" y="322">2020</text>
     <text x="552" y="322">2022</text>
     <text x="787" y="322">2024</text>
@@ -35,44 +35,44 @@
   <circle cx="585" cy="150" r="6" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
   <line x1="585" y1="150" x2="1045" y2="150" stroke="#1A1B1E" stroke-width="2"/>
   <circle cx="1045" cy="150" r="6" fill="#D55E00"/>
-  <text x="597" y="136" font-size="12" fill="#555">created 2022-09-16</text>
-  <text x="1045" y="176" font-size="12" fill="#555" text-anchor="end">pushed 2026-08-31</text>
+  <text x="597" y="136" font-size="12" fill="#555555">created 2022-09-16</text>
+  <text x="1045" y="176" font-size="12" fill="#555555" text-anchor="end">pushed 2026-08-31</text>
   <text x="597" y="176" font-size="12" fill="#1A1B1E">114397 星 · 本窗仍被两帖评论区当基线</text>
 
   <text x="188" y="234" font-size="12.5" fill="#1A1B1E" text-anchor="end">NVIDIA-NeMo/Speech</text>
   <circle cx="276" cy="228" r="6" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.5"/>
   <line x1="276" y1="228" x2="1051" y2="228" stroke="#D55E00" stroke-width="2" stroke-dasharray="4 3"/>
   <circle cx="1051" cy="228" r="6" fill="#D55E00"/>
-  <text x="288" y="214" font-size="12" fill="#555">created 2019-08-05</text>
-  <text x="1051" y="254" font-size="12" fill="#555" text-anchor="end">pushed 2026-12-07</text>
+  <text x="288" y="214" font-size="12" fill="#555555">created 2019-08-05</text>
+  <text x="1051" y="254" font-size="12" fill="#555555" text-anchor="end">pushed 2026-12-07</text>
   <text x="288" y="254" font-size="12" fill="#1A1B1E">18822 星 · 社区点名的第三家仍在提交</text>
 
   <rect x="200" y="272" width="14" height="14" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
-  <text x="222" y="284" font-size="12" fill="#555">创建时间</text>
+  <text x="222" y="284" font-size="12" fill="#555555">创建时间</text>
   <rect x="330" y="272" width="14" height="14" fill="#D55E00"/>
-  <text x="352" y="284" font-size="12" fill="#555">最近提交</text>
+  <text x="352" y="284" font-size="12" fill="#555555">最近提交</text>
 
   <!-- ============ panel b: new repos ============ -->
   <text x="60" y="392" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
   <text x="82" y="392" font-size="15" fill="#1A1B1E">新建语音仓检索（asr created 大于 2026-11-01，按星排序）</text>
 
-  <rect x="60" y="412" width="380" height="120" fill="#D9D9D9" stroke="#D9D9D9" stroke-width="0.75"/>
+  <rect x="60" y="412" width="380" height="120" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
   <text x="80" y="444" font-size="26" font-weight="bold" fill="#1A1B1E">total 2683</text>
-  <text x="80" y="472" font-size="12" fill="#555">窗口外创建的垂直与语种微调仓占头部</text>
-  <text x="80" y="494" font-size="12" fill="#555">粤语、越南语、波斯语、台语微调等</text>
+  <text x="80" y="472" font-size="12" fill="#555555">窗口外创建的垂直与语种微调仓占头部</text>
+  <text x="80" y="494" font-size="12" fill="#555555">粤语、越南语、波斯语、台语微调等</text>
   <text x="80" y="516" font-size="12" fill="#D55E00">本窗新建爆款仓：0</text>
 
   <rect x="470" y="412" width="330" height="120" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.75"/>
   <text x="490" y="440" font-size="14" font-weight="bold" fill="#1A1B1E">波心位置判断</text>
-  <text x="490" y="466" font-size="12" fill="#555">仓层：长尾自发生长，无爆款</text>
-  <text x="490" y="490" font-size="12" fill="#555">评测层：场名被两厂商写进发布页</text>
+  <text x="490" y="466" font-size="12" fill="#555555">仓层：长尾自发生长，无爆款</text>
+  <text x="490" y="490" font-size="12" fill="#555555">评测层：场名被两厂商写进发布页</text>
   <text x="490" y="514" font-size="12" fill="#1A1B1E">结论：波心在评测层，不在仓层</text>
 
   <rect x="830" y="412" width="310" height="120" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.75"/>
   <text x="850" y="440" font-size="14" font-weight="bold" fill="#1A1B1E">不可达项（口径降级）</text>
-  <text x="850" y="466" font-size="12" fill="#555">Cohere 模型卡直连超时</text>
-  <text x="850" y="490" font-size="12" fill="#555">Hugging Face 榜单页直连超时</text>
-  <text x="850" y="514" font-size="12" fill="#555">一律按社区报告口径处理</text>
+  <text x="850" y="466" font-size="12" fill="#555555">Cohere 模型卡直连超时</text>
+  <text x="850" y="490" font-size="12" fill="#555555">Hugging Face 榜单页直连超时</text>
+  <text x="850" y="514" font-size="12" fill="#555555">一律按社区报告口径处理</text>
 
   <!-- footnote -->
   <text x="60" y="580" font-size="11" fill="#555555">数据：GitHub REST API 实测 2026-12-08 10:2x 至 10:3x GMT+8；whisper 描述逐字为 Robust Speech Recognition via Large-Scale Weak Supervision（2022 年发布）。</text>

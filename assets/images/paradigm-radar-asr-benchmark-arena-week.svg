@@ -21,7 +21,7 @@
     <line x1="610" y1="284" x2="610" y2="288"/>
     <line x1="750" y1="284" x2="750" y2="288"/>
   </g>
-  <g font-size="12.5" fill="#555" text-anchor="middle">
+  <g font-size="12.5" fill="#555555" text-anchor="middle">
     <text x="190" y="302">0</text>
     <text x="330" y="302">100</text>
     <text x="470" y="302">200</text>
@@ -33,13 +33,13 @@
   <!-- bars: x = 190 + 1.4 * points -->
   <text x="178" y="152" font-size="12.5" fill="#1A1B1E" text-anchor="end">微软帖 50780836</text>
   <rect x="190" y="140" width="596.4" height="18" fill="#D55E00"/>
-  <text x="794" y="153" font-size="12" fill="#555">426</text>
+  <text x="794" y="153" font-size="12" fill="#555555">426</text>
   <text x="178" y="200" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cohere 帖 50799662</text>
   <rect x="190" y="188" width="365.4" height="18" fill="#D55E00"/>
-  <text x="563" y="201" font-size="12" fill="#555">261</text>
+  <text x="563" y="201" font-size="12" fill="#555555">261</text>
   <text x="178" y="248" font-size="12.5" fill="#1A1B1E" text-anchor="end">模型卡帖 50795981</text>
   <rect x="190" y="236" width="30.8" height="18" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
-  <text x="228" y="249" font-size="12" fill="#555">22</text>
+  <text x="228" y="249" font-size="12" fill="#555555">22</text>
 
   <!-- ============ panel b: comments ============ -->
   <text x="820" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
@@ -56,7 +56,7 @@
     <line x1="990" y1="284" x2="990" y2="288"/>
     <line x1="1080" y1="284" x2="1080" y2="288"/>
   </g>
-  <g font-size="12.5" fill="#555" text-anchor="middle">
+  <g font-size="12.5" fill="#555555" text-anchor="middle">
     <text x="810" y="302">0</text>
     <text x="900" y="302">50</text>
     <text x="990" y="302">100</text>
@@ -65,11 +65,11 @@
   <text x="810" y="326" font-size="14" fill="#1A1B1E">评论（条）</text>
   <!-- bars: x = 810 + 1.8 * comments -->
   <rect x="810" y="140" width="234" height="18" fill="#D55E00"/>
-  <text x="1050" y="153" font-size="12" fill="#555">130</text>
+  <text x="1050" y="153" font-size="12" fill="#555555">130</text>
   <rect x="810" y="188" width="167.4" height="18" fill="#D55E00"/>
-  <text x="983" y="201" font-size="12" fill="#555">93</text>
+  <text x="983" y="201" font-size="12" fill="#555555">93</text>
   <rect x="810" y="236" width="9" height="18" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
-  <text x="827" y="249" font-size="12" fill="#555">5</text>
+  <text x="827" y="249" font-size="12" fill="#555555">5</text>
 
   <!-- ============ panel c: strength ledger ============ -->
   <text x="60" y="392" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
@@ -98,12 +98,12 @@
   </g>
 
   <!-- right: missing list -->
-  <rect x="780" y="412" width="360" height="170" fill="#D9D9D9" stroke="#D9D9D9" stroke-width="0.75"/>
+  <rect x="780" y="412" width="360" height="170" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
   <text x="800" y="440" font-size="14" font-weight="bold" fill="#1A1B1E">本窗未见（如实写缺失）</text>
-  <text x="800" y="468" font-size="12" fill="#555">1. 第三方机构对本期两个新模型的复测帖</text>
-  <text x="800" y="494" font-size="12" fill="#555">2. 标准机构动作</text>
-  <text x="800" y="520" font-size="12" fill="#555">3. 监管动作</text>
-  <text x="800" y="546" font-size="12" fill="#555">4. 本窗新建爆款语音仓</text>
+  <text x="800" y="468" font-size="12" fill="#555555">1. 第三方机构对本期两个新模型的复测帖</text>
+  <text x="800" y="494" font-size="12" fill="#555555">2. 标准机构动作</text>
+  <text x="800" y="520" font-size="12" fill="#555555">3. 监管动作</text>
+  <text x="800" y="546" font-size="12" fill="#555555">4. 本窗新建爆款语音仓</text>
 
   <!-- footnote -->
   <text x="60" y="616" font-size="11" fill="#555555">数据：Hacker News items API 全树递归（children 递归去重，非 descendants 字段），终版快照实测 2026-12-08 10:46 GMT+8；首轮 10:40 仅 Cohere 帖 260 到 261 之差，余六行零漂移。</text>
