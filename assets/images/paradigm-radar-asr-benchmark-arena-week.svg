@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- conclusion line -->
+  <text x="60" y="58" font-size="16" fill="#1A1B1E">两个发布主帖合计 687 分、223 条讨论，第三方机构帖只有 76 分且不在本期模型上</text>
+
+  <!-- ============ panel a: points ============ -->
+  <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E">帖子得分（分）</text>
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="330" y1="126" x2="330" y2="284"/>
+    <line x1="470" y1="126" x2="470" y2="284"/>
+    <line x1="610" y1="126" x2="610" y2="284"/>
+    <line x1="750" y1="126" x2="750" y2="284"/>
+  </g>
+  <line x1="190" y1="284" x2="750" y2="284" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="190" y1="284" x2="190" y2="288"/>
+    <line x1="330" y1="284" x2="330" y2="288"/>
+    <line x1="470" y1="284" x2="470" y2="288"/>
+    <line x1="610" y1="284" x2="610" y2="288"/>
+    <line x1="750" y1="284" x2="750" y2="288"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="190" y="302">0</text>
+    <text x="330" y="302">100</text>
+    <text x="470" y="302">200</text>
+    <text x="610" y="302">300</text>
+    <text x="750" y="302">400</text>
+  </g>
+  <text x="190" y="326" font-size="14" fill="#1A1B1E">得分（分）</text>
+
+  <!-- bars: x = 190 + 1.4 * points -->
+  <text x="178" y="152" font-size="12.5" fill="#1A1B1E" text-anchor="end">微软帖 50780836</text>
+  <rect x="190" y="140" width="596.4" height="18" fill="#D55E00"/>
+  <text x="794" y="153" font-size="12" fill="#555">426</text>
+  <text x="178" y="200" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cohere 帖 50799662</text>
+  <rect x="190" y="188" width="365.4" height="18" fill="#D55E00"/>
+  <text x="563" y="201" font-size="12" fill="#555">261</text>
+  <text x="178" y="248" font-size="12.5" fill="#1A1B1E" text-anchor="end">模型卡帖 50795981</text>
+  <rect x="190" y="236" width="30.8" height="18" fill="#999999"/>
+  <text x="228" y="249" font-size="12" fill="#555">22</text>
+
+  <!-- ============ panel b: comments ============ -->
+  <text x="820" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="842" y="104" font-size="15" fill="#1A1B1E">全树评论数（条）</text>
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="900" y1="126" x2="900" y2="284"/>
+    <line x1="990" y1="126" x2="990" y2="284"/>
+    <line x1="1080" y1="126" x2="1080" y2="284"/>
+  </g>
+  <line x1="810" y1="284" x2="1140" y2="284" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="810" y1="284" x2="810" y2="288"/>
+    <line x1="900" y1="284" x2="900" y2="288"/>
+    <line x1="990" y1="284" x2="990" y2="288"/>
+    <line x1="1080" y1="284" x2="1080" y2="288"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="810" y="302">0</text>
+    <text x="900" y="302">50</text>
+    <text x="990" y="302">100</text>
+    <text x="1080" y="302">150</text>
+  </g>
+  <text x="810" y="326" font-size="14" fill="#1A1B1E">评论（条）</text>
+  <!-- bars: x = 810 + 1.8 * comments -->
+  <rect x="810" y="140" width="234" height="18" fill="#D55E00"/>
+  <text x="1050" y="153" font-size="12" fill="#555">130</text>
+  <rect x="810" y="188" width="167.4" height="18" fill="#D55E00"/>
+  <text x="983" y="201" font-size="12" fill="#555">93</text>
+  <rect x="810" y="236" width="9" height="18" fill="#999999"/>
+  <text x="827" y="249" font-size="12" fill="#555">5</text>
+
+  <!-- ============ panel c: strength ledger ============ -->
+  <text x="60" y="392" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
+  <text x="82" y="392" font-size="15" fill="#1A1B1E">波强度分层（本窗 48 小时）</text>
+
+  <g font-size="12">
+    <rect x="60" y="412" width="150" height="26" fill="#D55E00"/>
+    <text x="135" y="430" fill="#FFFFFF" text-anchor="middle">强主体 1</text>
+    <text x="224" y="430" fill="#1A1B1E">微软发布帖（引 Artificial Analysis 口径 + FLEURS）</text>
+
+    <rect x="60" y="448" width="150" height="26" fill="#D55E00"/>
+    <text x="135" y="466" fill="#FFFFFF" text-anchor="middle">强主体 2</text>
+    <text x="224" y="466" fill="#1A1B1E">Cohere 发布帖（引 Open ASR Leaderboard + 竞品 WER 表）</text>
+
+    <rect x="60" y="484" width="150" height="26" fill="#0072B2"/>
+    <text x="135" y="502" fill="#FFFFFF" text-anchor="middle">社区层 1</text>
+    <text x="224" y="502" fill="#1A1B1E">对表层：55 条评论 / 52 位作者点名跨厂商模型</text>
+
+    <rect x="60" y="520" width="150" height="26" fill="#0072B2"/>
+    <text x="135" y="538" fill="#FFFFFF" text-anchor="middle">社区层 2</text>
+    <text x="224" y="538" fill="#1A1B1E">质疑层：benchmaxx 系 6 条 + 2 条定性指控</text>
+
+    <rect x="60" y="556" width="150" height="26" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+    <text x="135" y="574" fill="#555555" text-anchor="middle">相邻证据</text>
+    <text x="224" y="574" fill="#1A1B1E">第三方机构对 MiniMax 的独立页帖 76 / 40（不计强度）</text>
+  </g>
+
+  <!-- right: missing list -->
+  <rect x="780" y="412" width="360" height="170" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
+  <text x="800" y="440" font-size="14" font-weight="bold" fill="#1A1B1E">本窗未见（如实写缺失）</text>
+  <text x="800" y="468" font-size="12" fill="#555">1. 第三方机构对本期两个新模型的复测帖</text>
+  <text x="800" y="494" font-size="12" fill="#555">2. 标准机构动作</text>
+  <text x="800" y="520" font-size="12" fill="#555">3. 监管动作</text>
+  <text x="800" y="546" font-size="12" fill="#555">4. 本窗新建爆款语音仓</text>
+
+  <!-- footnote -->
+  <text x="60" y="616" font-size="11" fill="#767676">数据：Hacker News items API 全树递归（children 递归去重，非 descendants 字段），终版快照实测 2026-12-08 10:46 GMT+8；首轮 10:40 仅 Cohere 帖 260 到 261 之差，余六行零漂移。</text>
+  <text x="60" y="636" font-size="11" fill="#767676">口径：微软发布页标注日期 Dec 3, 2026（窗内为 12-06 起的传播动作）；第三方机构帖发布于 12-04，仅证明评测场本周活跃。</text>
+</svg>

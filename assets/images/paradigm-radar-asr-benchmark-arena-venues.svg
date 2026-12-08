@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- conclusion line -->
+  <text x="60" y="58" font-size="16" fill="#1A1B1E">两家发布页各指定一个第三方打分场，赛道与分母均由场方定义</text>
+
+  <!-- ============ panel a: Microsoft ============ -->
+  <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E">微软发布页 MAI Transcribe 2.5（页面日期标注 Dec 3, 2026）</text>
+
+  <rect x="60" y="124" width="510" height="196" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
+  <text x="80" y="152" font-size="14" font-weight="bold" fill="#1A1B1E">引用的场：Artificial Analysis（独立评测机构）</text>
+  <text x="80" y="180" font-size="12" fill="#555">口径句自述：Speed comparisons are based on</text>
+  <text x="80" y="200" font-size="12" fill="#555">Artificial Analysis speed factors.</text>
+  <line x1="80" y1="216" x2="550" y2="216" stroke="#D9D9D9" stroke-width="0.5"/>
+  <text x="80" y="240" font-size="12" fill="#1A1B1E">成绩分母：FLEURS（Google 公开多语语音集）64 languages</text>
+  <text x="80" y="264" font-size="12" fill="#1A1B1E">速度对比限定对象：Scribe v3、GPT-Transcribe、</text>
+  <text x="80" y="284" font-size="12" fill="#1A1B1E">Gemini 3.5 Transcribe（3 个竞品）</text>
+  <text x="80" y="308" font-size="12" fill="#D55E00">自述倍数：7.5x / 8.7x / 3.7x</text>
+
+  <!-- ============ panel b: Cohere ============ -->
+  <text x="630" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="652" y="104" font-size="15" fill="#1A1B1E">Cohere 发布页 Transcribe 2（原站超时，引文出自已存档部分）</text>
+
+  <rect x="630" y="124" width="510" height="196" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
+  <text x="650" y="152" font-size="14" font-weight="bold" fill="#1A1B1E">引用的场：Hugging Face Open ASR Leaderboard</text>
+  <text x="650" y="180" font-size="12" fill="#555">卖点句自述：highest-ranked open-weight model</text>
+  <text x="650" y="200" font-size="12" fill="#555">on the Hugging Face Open ASR Leaderboard</text>
+  <line x1="650" y1="216" x2="1120" y2="216" stroke="#D9D9D9" stroke-width="0.5"/>
+  <text x="650" y="236" font-size="12" fill="#1A1B1E">赛道自述：English 与 multilingual 两条 tracks</text>
+  <text x="650" y="258" font-size="12" fill="#1A1B1E">成绩分母：seven public English datasets</text>
+  <text x="650" y="280" font-size="12" fill="#D55E00">自述值：WER 4.39%，降幅 1.87 与 3.45 个百分点</text>
+  <text x="650" y="302" font-size="12" fill="#1A1B1E">许可证自述：Apache 2.0，权重在 Hugging Face</text>
+
+  <!-- ============ panel c: opponent rows printed by vendor ============ -->
+  <text x="60" y="382" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
+  <text x="82" y="382" font-size="15" fill="#1A1B1E">Cohere 页竞品表内被印出的对手（WER，%）：厂商自述口径</text>
+
+  <!-- rows scale: x = 300 + 120*v, v in % -->
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="540" y1="404" x2="540" y2="536"/>
+    <line x1="660" y1="404" x2="660" y2="536"/>
+    <line x1="780" y1="404" x2="780" y2="536"/>
+    <line x1="900" y1="404" x2="900" y2="536"/>
+  </g>
+  <line x1="300" y1="536" x2="900" y2="536" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="300" y1="536" x2="300" y2="540"/>
+    <line x1="540" y1="536" x2="540" y2="540"/>
+    <line x1="660" y1="536" x2="660" y2="540"/>
+    <line x1="780" y1="536" x2="780" y2="540"/>
+    <line x1="900" y1="536" x2="900" y2="540"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="300" y="558">0</text>
+    <text x="540" y="558">2</text>
+    <text x="660" y="558">3</text>
+    <text x="780" y="558">4</text>
+    <text x="900" y="558">5</text>
+  </g>
+  <text x="300" y="582" font-size="14" fill="#1A1B1E">WER（%，越低越好）</text>
+
+  <!-- Cohere Transcribe 2 4.39 -->
+  <text x="288" y="428" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cohere Transcribe 2</text>
+  <rect x="300" y="416" width="526.8" height="18" fill="#D55E00"/>
+  <text x="834" y="429" font-size="12" fill="#555">4.39</text>
+  <!-- MAI-Transcribe-2 first dataset 2.79 -->
+  <text x="288" y="464" font-size="12.5" fill="#1A1B1E" text-anchor="end">Microsoft MAI-Transcribe-2</text>
+  <rect x="300" y="452" width="334.8" height="18" fill="#999999"/>
+  <text x="642" y="465" font-size="12" fill="#555">2.79（表内首列）</text>
+  <!-- Whisper large-v3 4.50 -->
+  <text x="288" y="500" font-size="12.5" fill="#1A1B1E" text-anchor="end">OpenAI Whisper large-v3</text>
+  <rect x="300" y="488" width="540" height="18" fill="#999999"/>
+  <text x="848" y="501" font-size="12" fill="#555">4.50</text>
+
+  <!-- legend -->
+  <rect x="940" y="416" width="14" height="14" fill="#D55E00"/>
+  <text x="962" y="428" font-size="12" fill="#555">发布方自述</text>
+  <rect x="940" y="440" width="14" height="14" fill="#999999"/>
+  <text x="962" y="452" font-size="12" fill="#555">被印入表的对手</text>
+  <text x="940" y="480" font-size="12" fill="#555">表内逐格共 7 个数据集，</text>
+  <text x="940" y="498" font-size="12" fill="#555">本图仅取首列；</text>
+  <text x="940" y="516" font-size="12" fill="#555">对手上代型号被印为 MAI-Transcribe-2</text>
+
+  <!-- footnote -->
+  <text x="60" y="620" font-size="11" fill="#767676">口径：三句微软页与三句 Cohere 页引文均为厂商自述逐字（微软页实测 2026-12-08 09:50；Cohere 页存档为 partial，页面级描述只到已存档部分逐字可引为止）。速度倍数与 WER 均非第三方独立实测。</text>
+  <text x="60" y="640" font-size="11" fill="#767676">注：表中对手行出自 Cohere 页竞品表，Microsoft MAI-Transcribe-2 为上一代型号而非本期发布物，属社区指控（评论 50800116）的事实底座，指控本身未经证实。</text>
+</svg>

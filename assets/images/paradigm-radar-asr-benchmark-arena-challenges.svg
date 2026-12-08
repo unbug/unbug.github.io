@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- conclusion line -->
+  <text x="60" y="58" font-size="16" fill="#1A1B1E">质疑不再冲模型分数，而是冲向打分场本身：6 条同题评论与 2 条定性指控</text>
+
+  <!-- ============ panel a: accusation spectrum ============ -->
+  <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E">质疑落点（按被质疑对象分层，评论条数）</text>
+
+  <!-- x = 300 + 110*count -->
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="410" y1="126" x2="410" y2="330"/>
+    <line x1="520" y1="126" x2="520" y2="330"/>
+    <line x1="630" y1="126" x2="630" y2="330"/>
+    <line x1="740" y1="126" x2="740" y2="330"/>
+    <line x1="850" y1="126" x2="850" y2="330"/>
+    <line x1="960" y1="126" x2="960" y2="330"/>
+  </g>
+  <line x1="300" y1="330" x2="960" y2="330" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="300" y1="330" x2="300" y2="334"/>
+    <line x1="410" y1="330" x2="410" y2="334"/>
+    <line x1="520" y1="330" x2="520" y2="334"/>
+    <line x1="630" y1="330" x2="630" y2="334"/>
+    <line x1="740" y1="330" x2="740" y2="334"/>
+    <line x1="850" y1="330" x2="850" y2="334"/>
+    <line x1="960" y1="330" x2="960" y2="334"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="300" y="352">0</text>
+    <text x="410" y="352">1</text>
+    <text x="520" y="352">2</text>
+    <text x="630" y="352">3</text>
+    <text x="740" y="352">4</text>
+    <text x="850" y="352">5</text>
+    <text x="960" y="352">6</text>
+  </g>
+  <text x="300" y="376" font-size="14" fill="#1A1B1E">带 id 的质疑评论（条）</text>
+
+  <text x="288" y="156" font-size="12.5" fill="#1A1B1E" text-anchor="end">评测机构自身</text>
+  <rect x="300" y="142" width="110" height="20" fill="#D55E00"/>
+  <text x="420" y="157" font-size="12" fill="#555">1 条（50800441）</text>
+
+  <text x="288" y="204" font-size="12.5" fill="#1A1B1E" text-anchor="end">分数与实感脱钩</text>
+  <rect x="300" y="190" width="660" height="20" fill="#D55E00"/>
+  <text x="970" y="205" font-size="12" fill="#555">6 条 benchmaxx 系（含 50800331、50801194）</text>
+
+  <text x="288" y="252" font-size="12.5" fill="#1A1B1E" text-anchor="end">对比对象选择</text>
+  <rect x="300" y="238" width="110" height="20" fill="#0072B2"/>
+  <text x="420" y="253" font-size="12" fill="#555">1 条（50800116）</text>
+
+  <text x="288" y="300" font-size="12.5" fill="#1A1B1E" text-anchor="end">「open」定性</text>
+  <rect x="300" y="286" width="110" height="20" fill="#0072B2"/>
+  <text x="420" y="301" font-size="12" fill="#555">1 条（50801125）</text>
+
+  <!-- ============ panel b: gap ============ -->
+  <text x="60" y="426" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="82" y="426" font-size="15" fill="#1A1B1E">榜单分数与实际体感的落差（WER，%）</text>
+
+  <!-- x = 300 + 90*v -->
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="420" y1="448" x2="420" y2="556"/>
+    <line x1="540" y1="448" x2="540" y2="556"/>
+    <line x1="660" y1="448" x2="660" y2="556"/>
+    <line x1="780" y1="448" x2="780" y2="556"/>
+    <line x1="900" y1="448" x2="900" y2="556"/>
+  </g>
+  <line x1="300" y1="556" x2="930" y2="556" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="300" y1="556" x2="300" y2="560"/>
+    <line x1="420" y1="556" x2="420" y2="560"/>
+    <line x1="540" y1="556" x2="540" y2="560"/>
+    <line x1="660" y1="556" x2="660" y2="560"/>
+    <line x1="780" y1="556" x2="780" y2="560"/>
+    <line x1="900" y1="556" x2="900" y2="560"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="300" y="580">0</text>
+    <text x="420" y="580">2</text>
+    <text x="540" y="580">4</text>
+    <text x="660" y="580">6</text>
+    <text x="780" y="580">8</text>
+    <text x="900" y="580">10</text>
+  </g>
+  <text x="300" y="604" font-size="14" fill="#1A1B1E">WER（%，越低越好）</text>
+
+  <!-- reported ~2 : scale x = 300 + 60*v -->
+  <text x="288" y="474" font-size="12.5" fill="#1A1B1E" text-anchor="end">评论所称榜单口径</text>
+  <circle cx="420" cy="468" r="6" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="436" y="473" font-size="12" fill="#555">约 2（评论 50801194 引述）</text>
+
+  <!-- felt 8-10 -->
+  <text x="288" y="528" font-size="12.5" fill="#1A1B1E" text-anchor="end">同一用户实际体感</text>
+  <line x1="780" y1="522" x2="900" y2="522" stroke="#D55E00" stroke-width="2"/>
+  <line x1="780" y1="516" x2="780" y2="528" stroke="#D55E00" stroke-width="2"/>
+  <line x1="900" y1="516" x2="900" y2="528" stroke="#D55E00" stroke-width="2"/>
+  <circle cx="840" cy="522" r="6" fill="#D55E00"/>
+  <text x="914" y="527" font-size="12" fill="#555">约 8 至 10</text>
+
+  <!-- right: preexisting precedent note -->
+  <rect x="960" y="440" width="180" height="120" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
+  <text x="976" y="466" font-size="12" font-weight="bold" fill="#1A1B1E">非本周新发现</text>
+  <text x="976" y="490" font-size="12" fill="#555">站内 11-18 已解读</text>
+  <text x="976" y="510" font-size="12" fill="#555">Benchleaking 论文：</text>
+  <text x="976" y="530" font-size="12" fill="#555">20 基准均分 85.17 → 68.55</text>
+
+  <!-- footnote -->
+  <text x="60" y="636" font-size="11" fill="#767676">数据：评论 id 出自帖子 50780836 与 50799662 的评论树（Hacker News items API 全树口径，实测 2026-12-08）；benchmaxx 系计数为两帖去重结果。</text>
+  <text x="60" y="654" font-size="11" fill="#767676">口径：b 面板两点均为单一评论者的自述（榜单口径约 2、体感约 8 至 10），非实测；「对比对象被挑过」与「open 定性不成立」为指控，未经第三方证实。</text>
+</svg>

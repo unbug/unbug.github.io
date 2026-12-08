@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- conclusion line -->
+  <text x="60" y="58" font-size="16" fill="#1A1B1E">两帖合计 223 条讨论里有 55 条在做跨厂商对比，来自 52 位不同作者</text>
+
+  <!-- ============ panel a: stacked comments ============ -->
+  <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E">评论构成（条）</text>
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="280" y1="126" x2="280" y2="330"/>
+    <line x1="400" y1="126" x2="400" y2="330"/>
+    <line x1="520" y1="126" x2="520" y2="330"/>
+    <line x1="640" y1="126" x2="640" y2="330"/>
+    <line x1="760" y1="126" x2="760" y2="330"/>
+  </g>
+  <line x1="160" y1="330" x2="760" y2="330" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="160" y1="330" x2="160" y2="334"/>
+    <line x1="280" y1="330" x2="280" y2="334"/>
+    <line x1="400" y1="330" x2="400" y2="334"/>
+    <line x1="520" y1="330" x2="520" y2="334"/>
+    <line x1="640" y1="330" x2="640" y2="334"/>
+    <line x1="760" y1="330" x2="760" y2="334"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="160" y="352">0</text>
+    <text x="280" y="352">30</text>
+    <text x="400" y="352">60</text>
+    <text x="520" y="352">90</text>
+    <text x="640" y="352">120</text>
+    <text x="760" y="352">150</text>
+  </g>
+  <text x="160" y="376" font-size="14" fill="#1A1B1E">评论（条，全树递归口径）</text>
+
+  <!-- x = 160 + 4*count ; 微软 55 crossref / 130 total -->
+  <text x="148" y="156" font-size="12.5" fill="#1A1B1E" text-anchor="end">微软帖 50780836</text>
+  <rect x="160" y="142" width="220" height="20" fill="#0072B2"/>
+  <rect x="380" y="142" width="300" height="20" fill="#D9D9D9"/>
+  <text x="266" y="157" font-size="12" fill="#FFFFFF" text-anchor="middle">55</text>
+  <text x="688" y="157" font-size="12" fill="#555">该帖全树 130</text>
+
+  <text x="148" y="216" font-size="12.5" fill="#1A1B1E" text-anchor="end">Cohere 帖 50799662</text>
+  <rect x="160" y="202" width="372" height="20" fill="#D9D9D9"/>
+  <text x="540" y="217" font-size="12" fill="#555">该帖全树 93（两帖合计 223）</text>
+
+  <text x="148" y="264" font-size="12.5" fill="#1A1B1E" text-anchor="end">对表评论（两帖去重）</text>
+  <rect x="160" y="250" width="220" height="20" fill="#0072B2"/>
+  <text x="266" y="265" font-size="12" fill="#FFFFFF" text-anchor="middle">55 条 / 52 位作者</text>
+
+  <rect x="160" y="292" width="14" height="14" fill="#0072B2"/>
+  <text x="182" y="304" font-size="12" fill="#555">点名跨厂商模型的对表评论</text>
+  <rect x="400" y="292" width="14" height="14" fill="#D9D9D9"/>
+  <text x="422" y="304" font-size="12" fill="#555">该帖其余讨论</text>
+
+  <!-- ============ panel b: named vendors ============ -->
+  <text x="820" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="842" y="104" font-size="15" fill="#1A1B1E">被点名建模厂商（词表 7 项）</text>
+  <g font-size="12" fill="#1A1B1E">
+    <text x="820" y="140">NVIDIA（Parakeet / Canary / Nemotron）</text>
+    <text x="820" y="168">OpenAI（Whisper large-v3）</text>
+    <text x="820" y="196">Qwen（Qwen3-ASR-0.6B）</text>
+    <text x="820" y="224">Gemini</text>
+    <text x="820" y="252">Voxtral</text>
+  </g>
+  <text x="820" y="290" font-size="12" fill="#555">计数方式：评论正文命中词表，</text>
+  <text x="820" y="310" font-size="12" fill="#555">按评论 id 去重，实测 2026-12-08 10:3x</text>
+
+  <!-- ============ panel c: pasted table ============ -->
+  <text x="60" y="430" font-size="15" font-weight="bold" fill="#1A1B1E">c</text>
+  <text x="82" y="430" font-size="15" fill="#1A1B1E">评论 50781433 粘贴的英语 WER 表（社区报告口径，%）</text>
+
+  <!-- x = 260 + 60*v -->
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="560" y1="452" x2="560" y2="596"/>
+    <line x1="860" y1="452" x2="860" y2="596"/>
+  </g>
+  <line x1="260" y1="596" x2="900" y2="596" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="260" y1="596" x2="260" y2="600"/>
+    <line x1="560" y1="596" x2="560" y2="600"/>
+    <line x1="860" y1="596" x2="860" y2="600"/>
+  </g>
+  <g font-size="12.5" fill="#555" text-anchor="middle">
+    <text x="260" y="618">0</text>
+    <text x="560" y="618">5</text>
+    <text x="860" y="618">10</text>
+  </g>
+  <text x="912" y="600" font-size="14" fill="#1A1B1E">WER（%）</text>
+
+  <!-- rows: 7 models, y 460.. -->
+  <g font-size="12" fill="#1A1B1E" text-anchor="end">
+    <text x="248" y="464">Edge0 ARK-ASR-0.6B</text>
+    <text x="248" y="484">Zipformer-cr-ctc-transducer-XL-290M</text>
+    <text x="248" y="504">Fluid Speech Pro</text>
+    <text x="248" y="524">Qwen3-ASR-0.6B</text>
+    <text x="248" y="544">NVIDIA Parakeet TDT 0.6B v2</text>
+    <text x="248" y="564">NVIDIA Parakeet TDT 0.6B v3</text>
+    <text x="248" y="584">NVIDIA Nemotron-0.6B Streaming ASR</text>
+  </g>
+  <g fill="#0072B2">
+    <rect x="260" y="452" width="331.8" height="12"/>
+    <rect x="260" y="472" width="333.6" height="12"/>
+    <rect x="260" y="492" width="363.6" height="12"/>
+    <rect x="260" y="512" width="378.6" height="12"/>
+    <rect x="260" y="532" width="415.8" height="12"/>
+    <rect x="260" y="552" width="422.4" height="12"/>
+    <rect x="260" y="572" width="424.2" height="12"/>
+  </g>
+  <g font-size="12" fill="#555">
+    <text x="598" y="464">5.53</text>
+    <text x="600" y="484">5.56</text>
+    <text x="630" y="504">6.06</text>
+    <text x="645" y="524">6.31</text>
+    <text x="682" y="544">6.93</text>
+    <text x="689" y="564">7.04</text>
+    <text x="691" y="584">7.07</text>
+  </g>
+
+  <!-- right notes for panel c -->
+  <rect x="930" y="452" width="210" height="144" fill="#F2F2F2" stroke="#D9D9D9" stroke-width="0.75"/>
+  <text x="946" y="478" font-size="12" font-weight="bold" fill="#1A1B1E">时效当场被否</text>
+  <text x="946" y="502" font-size="12" fill="#555">评论 50782192：those numbers</text>
+  <text x="946" y="522" font-size="12" fill="#555">are a bit outdated probably</text>
+  <text x="946" y="546" font-size="12" fill="#555">同评论甩出场名：</text>
+  <text x="946" y="566" font-size="12" fill="#555">hf-audio/open_asr_leaderboard</text>
+
+  <!-- footnote -->
+  <text x="60" y="644" font-size="11" fill="#767676">数据：对表评论与作者计数为脚本对两帖评论树逐条匹配跨厂商词表（Nemotron、Parakeet、Canary、Whisper、Qwen、Voxtral、Gemini）后按 id 去重，实测 2026-12-08 10:3x GMT+8。</text>
+  <text x="60" y="662" font-size="11" fill="#767676">口径：c 面板全部数字为评论 50781433 粘贴内容（社区粘贴、非官方口径），表内模型尺寸与名称一并照抄，不作独立复核；52 位作者为去重后的独立评论者数。</text>
+</svg>
