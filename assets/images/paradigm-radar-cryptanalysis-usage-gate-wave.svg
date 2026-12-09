@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-size="16" fill="#1A1B1E">四层主体互不隶属，动作却在约 72 小时内排完——版主合并线程是事后登记，不是事前协调</text>
+
+  <!-- time axis: 12-06 12:00 -> 12-09 12:00 UTC; x = 130 + (hours/72)*950 -->
+  <line x1="130" y1="150" x2="1130" y2="150" stroke="#1A1B1E" stroke-width="1"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="130" y1="150" x2="130" y2="158"/>
+    <line x1="446.7" y1="150" x2="446.7" y2="158"/>
+    <line x1="763.3" y1="150" x2="763.3" y2="158"/>
+    <line x1="1080" y1="150" x2="1080" y2="158"/>
+  </g>
+  <g font-size="12" fill="#555555" text-anchor="middle">
+    <text x="130" y="176">12-06 12:00 UTC</text>
+    <text x="446.7" y="176">12-07 12:00</text>
+    <text x="763.3" y="176">12-08 12:00</text>
+    <text x="1080" y="176">12-09 12:00</text>
+  </g>
+
+  <!-- row 1: 监管 -->
+  <text x="120" y="222" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="end">监管侧</text>
+  <line x1="130" y1="218" x2="1130" y2="218" stroke="#D9D9D9" stroke-width="0.75"/>
+  <!-- 12-06 20:29 UTC -> x=241.5 -->
+  <circle cx="241.5" cy="218" r="8" fill="#D55E00"/>
+  <text x="241.5" y="248" font-size="11.5" fill="#1A1B1E" text-anchor="middle">路透帖 50787397 发帖</text>
+  <text x="241.5" y="266" font-size="11" fill="#555555" text-anchor="middle">NSA weighing（权衡）479 分/490 评</text>
+  <text x="241.5" y="283" font-size="11" fill="#D55E00" text-anchor="middle">正文不可达，社区报告口径</text>
+
+  <!-- row 2: 厂商 -->
+  <text x="120" y="346" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="end">厂商侧</text>
+  <line x1="130" y1="342" x2="1130" y2="342" stroke="#D9D9D9" stroke-width="0.75"/>
+  <!-- 12-08 17:19 UTC -> x=840.6 -->
+  <circle cx="840.6" cy="342" r="8" fill="#D55E00"/>
+  <text x="840.6" y="372" font-size="11.5" fill="#1A1B1E" text-anchor="middle">Anthropic changelog 帖 50811208</text>
+  <text x="840.6" y="390" font-size="11" fill="#555555" text-anchor="middle">禁令+防护同日生效，复测 127 分/74 评</text>
+  <text x="840.6" y="407" font-size="11" fill="#D55E00" text-anchor="middle">四类主体中唯一「已执行」的动作</text>
+
+  <!-- row 3: 学界 -->
+  <text x="120" y="470" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="end">学界侧</text>
+  <line x1="130" y1="466" x2="1130" y2="466" stroke="#D9D9D9" stroke-width="0.75"/>
+  <!-- 12-08 19:57 UTC -> x=875.3 -->
+  <circle cx="875.3" cy="466" r="8" fill="#D55E00"/>
+  <text x="875.3" y="496" font-size="11.5" fill="#1A1B1E" text-anchor="middle">Grubbs 长文帖 50813672</text>
+  <text x="875.3" y="514" font-size="11" fill="#555555" text-anchor="middle">「win the next Crypto War without firing a shot」</text>
+  <text x="875.3" y="531" font-size="11" fill="#555555" text-anchor="middle">原文可达，复测 242 分/83 评</text>
+
+  <!-- row 4: 媒体/社区 -->
+  <text x="120" y="594" font-size="13" font-weight="bold" fill="#1A1B1E" text-anchor="end">媒体/社区外圈</text>
+  <line x1="130" y1="590" x2="1130" y2="590" stroke="#D9D9D9" stroke-width="0.75"/>
+  <!-- CNBC 12-08 19:08 -> x=864.1 -->
+  <circle cx="864.1" cy="590" r="7" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="806" y="614" font-size="11" fill="#555555" text-anchor="middle">CNBC 帖 25/7（原链 404）</text>
+  <!-- X 12-08 20:59 -> x=899.6 -->
+  <circle cx="899.6" cy="590" r="7" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="972" y="614" font-size="11" fill="#555555" text-anchor="middle">X 转发帖 30/9（不可直连）</text>
+  <!-- dang merge ~12-08 20:57 -> x=896.9 -->
+  <polygon points="896.9 566 890.9 578 902.9 578" fill="#555555"/>
+  <text x="742" y="576" font-size="11" fill="#555555" text-anchor="end">版主 dang 合并线程（评论 50814744）</text>
+
+  <!-- legend + note -->
+  <rect x="60" y="632" width="14" height="14" fill="#D55E00"/>
+  <text x="82" y="644" font-size="11.5" fill="#555555">强主体动作（实心）</text>
+  <rect x="220" y="632" width="14" height="14" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="242" y="644" font-size="11.5" fill="#555555">外圈动作（空心）</text>
+  <text x="420" y="644" font-size="11.5" fill="#555555">三条强主体线在约 30 小时窗内齐动（12-07 21:29 至 12-08 20:59 UTC）；各线独立起帖，合并登记为版主事后动作。</text>
+  <text x="60" y="664" font-size="11" fill="#555555">热度口径：Hacker News items API 全树递归；厂商帖与学界帖为 2026-12-09 11:24 GMT+8 复测值，监管帖与外圈沿用简报 11:06 快照。</text>
+</svg>

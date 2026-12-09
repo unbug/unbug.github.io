@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-size="16" fill="#1A1B1E">一个类目的生命周期：划禁、上线、贴标签、申诉——四个动作全部出自同一份厂商页面</text>
+
+  <!-- timeline spine -->
+  <line x1="90" y1="120" x2="1110" y2="120" stroke="#1A1B1E" stroke-width="1"/>
+  <polygon points="1110 120 1098 114 1098 126" fill="#1A1B1E"/>
+
+  <!-- step markers -->
+  <g fill="#D55E00">
+    <circle cx="170" cy="120" r="7"/>
+    <circle cx="430" cy="120" r="7"/>
+    <circle cx="690" cy="120" r="7"/>
+    <circle cx="950" cy="120" r="7"/>
+  </g>
+
+  <!-- step 1 -->
+  <text x="170" y="100" font-size="14" font-weight="bold" fill="#1A1B1E" text-anchor="middle">1 划禁</text>
+  <rect x="70" y="146" width="250" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="86" y="172" font-size="12.5" font-weight="bold" fill="#1A1B1E">Usage Policy 新增禁令句</text>
+  <text x="86" y="198" font-size="11" fill="#555555">Starting today, our Usage Policy</text>
+  <text x="86" y="215" font-size="11" fill="#555555">will prohibit using Claude to</text>
+  <text x="86" y="232" font-size="11" fill="#555555">develop novel or improved methods</text>
+  <text x="86" y="249" font-size="11" fill="#555555">to break widely used cryptography,</text>
+  <text x="86" y="266" font-size="11" fill="#555555">or to solve the mathematical</text>
+  <text x="86" y="283" font-size="11" fill="#555555">problems its security relies on.</text>
+  <text x="86" y="312" font-size="11" fill="#D55E00">宾语是「用途」，不是「身份」</text>
+  <text x="86" y="330" font-size="11" fill="#D55E00">并延伸到其所依赖的数学问题</text>
+
+  <!-- step 2 -->
+  <text x="430" y="100" font-size="14" font-weight="bold" fill="#1A1B1E" text-anchor="middle">2 上线</text>
+  <rect x="330" y="146" width="250" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="346" y="172" font-size="12.5" font-weight="bold" fill="#1A1B1E">防护在三个在售模型生效</text>
+  <text x="346" y="198" font-size="11" fill="#555555">The expanded safeguards are live</text>
+  <text x="346" y="215" font-size="11" fill="#555555">on Claude Opus 5.5, Fable 5.2,</text>
+  <text x="346" y="232" font-size="11" fill="#555555">and Mythos 5.2</text>
+  <text x="346" y="257" font-size="11" fill="#555555">自述：expected to affect less than</text>
+  <text x="346" y="274" font-size="11" fill="#D55E00">0.006% of sessions on Opus</text>
+  <text x="346" y="303" font-size="11" fill="#D55E00">厂商自述，无第三方复测</text>
+  <text x="346" y="321" font-size="11" fill="#D55E00">分母 = Opus 会话数</text>
+
+  <!-- step 3 -->
+  <text x="690" y="100" font-size="14" font-weight="bold" fill="#1A1B1E" text-anchor="middle">3 贴标签</text>
+  <rect x="590" y="146" width="250" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="606" y="172" font-size="12.5" font-weight="bold" fill="#1A1B1E">被拦请求归入具名类目</text>
+  <text x="606" y="198" font-size="11" fill="#555555">User requests impacted by these</text>
+  <text x="606" y="215" font-size="11" fill="#555555">safeguards will soon show under</text>
+  <text x="606" y="232" font-size="11" fill="#D55E00">a "cryptanalysis" category</text>
+  <text x="606" y="257" font-size="11" fill="#555555">and the safeguards apply to all</text>
+  <text x="606" y="274" font-size="11" fill="#555555">customers, including those in the</text>
+  <text x="606" y="291" font-size="11" fill="#555555">Cyber Verification Program</text>
+  <text x="606" y="320" font-size="11" fill="#D55E00">白名单验证计划同样适用</text>
+
+  <!-- step 4 -->
+  <text x="950" y="100" font-size="14" font-weight="bold" fill="#1A1B1E" text-anchor="middle">4 申诉</text>
+  <rect x="850" y="146" width="280" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="866" y="172" font-size="12.5" font-weight="bold" fill="#1A1B1E">误伤回执只有一条通道</text>
+  <text x="866" y="198" font-size="11" fill="#555555">They may also flag permitted work</text>
+  <text x="866" y="215" font-size="11" fill="#555555">by mistake, and we'll keep refining</text>
+  <text x="866" y="232" font-size="11" fill="#555555">our safeguards to reduce these</text>
+  <text x="866" y="249" font-size="11" fill="#555555">false positives.</text>
+  <text x="866" y="274" font-size="11" fill="#D55E00">To report one, use /feedback</text>
+  <text x="866" y="291" font-size="11" fill="#D55E00">in Claude Code.</text>
+  <text x="866" y="320" font-size="11" fill="#D55E00">无独立申诉庭，无第三方裁定</text>
+
+  <!-- bottom summary bar -->
+  <rect x="70" y="410" width="1060" height="120" fill="#1A1B1E"/>
+  <text x="90" y="440" font-size="13" font-weight="bold" fill="#FFFFFF">同一份文本里同框出现三种权力</text>
+  <rect x="90" y="458" width="330" height="52" fill="#D55E00"/>
+  <text x="106" y="480" font-size="12" fill="#FFFFFF">准入权：谁被允许做密码研究</text>
+  <text x="106" y="500" font-size="12" fill="#FFFFFF">由禁令句 + 类目名定义</text>
+  <rect x="436" y="458" width="330" height="52" fill="#FFFFFF"/>
+  <text x="452" y="480" font-size="12" fill="#1A1B1E">裁定权：什么算「破解广泛使用的密码」</text>
+  <text x="452" y="500" font-size="12" fill="#1A1B1E">由厂商的防护实现，边界自认模糊</text>
+  <rect x="782" y="458" width="328" height="52" fill="#D9D9D9"/>
+  <text x="798" y="480" font-size="12" fill="#1A1B1E">申诉权：被误伤找谁</text>
+  <text x="798" y="500" font-size="12" fill="#1A1B1E">通道只有厂商自家 /feedback</text>
+
+  <!-- footnote -->
+  <text x="60" y="574" font-size="11" fill="#555555">口径：本页全部为 Anthropic 变更日志页面逐字（claude.com/changelog/cyber-safeguards-cryptanalysis，页面日期逐字 Dec 8, 2026，实测 2026-12-09 10:24 GMT+8 抓取成功）。</text>
+  <text x="60" y="594" font-size="11" fill="#555555">橙色句为需要口径标注的部分：0.006% 为厂商自述孤立数（无机构复测）；类目名与适用范围为页面原文；据我们观察未发现同类中文报道，不排除其他厂商已有类似条款。</text>
+</svg>

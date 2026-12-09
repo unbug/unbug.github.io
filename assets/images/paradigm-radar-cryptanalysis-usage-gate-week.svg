@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-size="16" fill="#1A1B1E">五个帖子、三种口径：两个复测行单独标注复测时刻，三条不可达线降级为社区报告</text>
+
+  <!-- ============ left: heat bars ============ -->
+  <text x="60" y="96" font-size="15" font-weight="bold" fill="#1A1B1E">热度账</text>
+  <text x="104" y="96" font-size="13" fill="#555555">分 / 全树评论（items API 全树递归，唯一 id 集合计数）</text>
+
+  <!-- gridlines x = 240 + 1.15*v, max ~479 -->
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="355" y1="112" x2="355" y2="368"/>
+    <line x1="470" y1="112" x2="470" y2="368"/>
+    <line x1="585" y1="112" x2="585" y2="368"/>
+    <line x1="700" y1="112" x2="700" y2="368"/>
+  </g>
+  <line x1="240" y1="368" x2="700" y2="368" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="240" y1="368" x2="240" y2="372"/>
+    <line x1="355" y1="368" x2="355" y2="372"/>
+    <line x1="470" y1="368" x2="470" y2="372"/>
+    <line x1="585" y1="368" x2="585" y2="372"/>
+    <line x1="700" y1="368" x2="700" y2="372"/>
+  </g>
+  <g font-size="12" fill="#555555" text-anchor="middle">
+    <text x="240" y="388">0</text>
+    <text x="355" y="388">100</text>
+    <text x="470" y="388">200</text>
+    <text x="585" y="388">300</text>
+    <text x="700" y="388">400</text>
+  </g>
+
+  <!-- rows bar = 1.15 * points -->
+  <text x="228" y="136" font-size="12.5" fill="#1A1B1E" text-anchor="end">监管帖 50787397</text>
+  <rect x="240" y="124" width="550.9" height="18" fill="#D55E00"/>
+  <text x="228" y="152" font-size="11" fill="#555555" text-anchor="end">479 / 490（简报快照零漂移）</text>
+
+  <text x="228" y="198" font-size="12.5" fill="#1A1B1E" text-anchor="end">学界帖 50813672</text>
+  <rect x="240" y="186" width="278.3" height="18" fill="#D55E00"/>
+  <text x="526" y="199" font-size="11.5" fill="#1A1B1E">242 / 83</text>
+  <text x="526" y="214" font-size="11" fill="#555555">复测 2026-12-09 11:24（简报 11:06 时 235/78）</text>
+
+  <text x="228" y="260" font-size="12.5" fill="#1A1B1E" text-anchor="end">厂商帖 50811208</text>
+  <rect x="240" y="248" width="146.1" height="18" fill="#D55E00"/>
+  <text x="394" y="261" font-size="11.5" fill="#1A1B1E">127 / 74</text>
+  <text x="394" y="276" font-size="11" fill="#555555">复测 2026-12-09 11:24（简报 11:06 时 125/71）</text>
+
+  <text x="228" y="322" font-size="12.5" fill="#1A1B1E" text-anchor="end">X 转发帖 50814500</text>
+  <rect x="240" y="310" width="34.5" height="18" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="283" y="323" font-size="11.5" fill="#555555">30 / 9</text>
+
+  <text x="228" y="360" font-size="12.5" fill="#1A1B1E" text-anchor="end">CNBC 帖 50812926</text>
+  <rect x="240" y="348" width="28.8" height="18" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="277" y="361" font-size="11.5" fill="#555555">25 / 7</text>
+
+  <rect x="60" y="404" width="14" height="14" fill="#D55E00"/>
+  <text x="82" y="416" font-size="12" fill="#555555">三个强主体：监管、厂商、学界</text>
+  <rect x="60" y="428" width="14" height="14" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="82" y="440" font-size="12" fill="#555555">媒体/社区外圈两帖（沿用简报 11:06 快照值）</text>
+
+  <!-- ============ right: caliber cards ============ -->
+  <text x="760" y="96" font-size="15" font-weight="bold" fill="#1A1B1E">三条降级线 + 两条可核线</text>
+
+  <rect x="760" y="112" width="380" height="76" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="776" y="136" font-size="13" font-weight="bold" fill="#1A1B1E">路透原文不可达</text>
+  <text x="776" y="157" font-size="11.5" fill="#555555">直连超时（rc=28），代理亦超时</text>
+  <text x="776" y="176" font-size="11.5" fill="#D55E00">NSA 设限表述一律社区报告口径</text>
+
+  <rect x="760" y="198" width="380" height="76" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="776" y="222" font-size="13" font-weight="bold" fill="#1A1B1E">CNBC 原链 404</text>
+  <text x="776" y="243" font-size="11.5" fill="#555555">站内 Not Found 页，正文零命中</text>
+  <text x="776" y="262" font-size="11.5" fill="#D55E00">标题只按 HN 帖 50812926 口径引用</text>
+
+  <rect x="760" y="284" width="380" height="76" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="776" y="308" font-size="13" font-weight="bold" fill="#1A1B1E">X 平台不可直连</text>
+  <text x="776" y="329" font-size="11.5" fill="#555555">帖 50814500 一线全部社区报告</text>
+  <text x="776" y="348" font-size="11.5" fill="#D55E00">不出现「平台原文说」句式</text>
+
+  <rect x="760" y="370" width="380" height="90" fill="#1A1B1E"/>
+  <text x="776" y="396" font-size="13" font-weight="bold" fill="#FFFFFF">可核线（不与前三种混用）</text>
+  <text x="776" y="418" font-size="11.5" fill="#FFFFFF">Anthropic changelog 页：抓取成功，逐字命中</text>
+  <text x="776" y="437" font-size="11.5" fill="#FFFFFF">Grubbs 原文页：抓取成功，逐字命中</text>
+  <text x="776" y="454" font-size="11" fill="#D9D9D9">实测 2026-12-09 10:24 与 10:30 GMT+8</text>
+
+  <!-- footnote -->
+  <text x="60" y="520" font-size="11" fill="#555555">缺失项如实标注：本窗未见标准机构或监管正式动作（路透帖为「权衡中」weighing）；未见任何第三方评测机构对防护的独立复测；未见接住这条政策轴的爆款新仓（见生态节）。</text>
+  <text x="60" y="540" font-size="11" fill="#555555">计数口径：同一帖只用 items API children 全树递归、唯一 str(id) 集合这一个口径；分数与评论数随时间漂移，全部数字带实测时刻。</text>
+</svg>

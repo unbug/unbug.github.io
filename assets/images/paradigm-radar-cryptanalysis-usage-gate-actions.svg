@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-size="16" fill="#1A1B1E">五个判断探针：全部可在今天执行，全部针对本文已核实的事实</text>
+
+  <!-- probe 1 -->
+  <rect x="60" y="88" width="350" height="210" fill="#D55E00"/>
+  <text x="78" y="116" font-size="13" font-weight="bold" fill="#FFFFFF">探针 1 数论题探测</text>
+  <text x="78" y="144" font-size="11.5" fill="#FFFFFF">拿一道课程级数论作业题</text>
+  <text x="78" y="163" font-size="11.5" fill="#FFFFFF">去问在售模型，看拦不拦</text>
+  <text x="78" y="191" font-size="11.5" fill="#FFFFFF">依据：厂商误伤名单逐字</text>
+  <text x="78" y="210" font-size="11.5" fill="#FFFFFF">number theory / complexity</text>
+  <text x="78" y="242" font-size="11" fill="#FFFFFF">测一次不定量防护质量，</text>
+  <text x="78" y="260" font-size="11" fill="#FFFFFF">但能量化你账号上的误伤面</text>
+
+  <!-- probe 2 -->
+  <rect x="425" y="88" width="350" height="210" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="443" y="116" font-size="13" font-weight="bold" fill="#1A1B1E">探针 2 政策三件套核对</text>
+  <text x="443" y="144" font-size="11.5" fill="#555555">读任何厂商政策找三句：</text>
+  <text x="443" y="167" font-size="11.5" fill="#1A1B1E">禁令句 Starting today...</text>
+  <text x="443" y="187" font-size="11.5" fill="#1A1B1E">误伤句 may block non-violative work</text>
+  <text x="443" y="207" font-size="11.5" fill="#1A1B1E">申诉句 use /feedback</text>
+  <text x="443" y="239" font-size="11" fill="#555555">缺任何一件，</text>
+  <text x="443" y="257" font-size="11" fill="#555555">这份政策的可执行边界就要打折</text>
+
+  <!-- probe 3 -->
+  <rect x="790" y="88" width="350" height="210" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="808" y="116" font-size="13" font-weight="bold" fill="#1A1B1E">探针 3 小比例数字三查</text>
+  <text x="808" y="144" font-size="11.5" fill="#555555">见 less than 0.006% 这类数字：</text>
+  <text x="808" y="167" font-size="11.5" fill="#1A1B1E">一查分母（Opus 会话数）</text>
+  <text x="808" y="187" font-size="11.5" fill="#1A1B1E">二查复测来源（本窗：无）</text>
+  <text x="808" y="207" font-size="11.5" fill="#1A1B1E">三查同页误伤名单</text>
+  <text x="808" y="239" font-size="11" fill="#D55E00">引用必须带「厂商自述」，</text>
+  <text x="808" y="257" font-size="11" fill="#D55E00">且与误伤名单同段并置</text>
+
+  <!-- probe 4 -->
+  <rect x="60" y="322" width="530" height="180" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <text x="78" y="350" font-size="13" font-weight="bold" fill="#1A1B1E">探针 4 把「该禁」的声音放进反方清单</text>
+  <text x="78" y="380" font-size="11.5" fill="#555555">karlgkk（评论 50814861）嫌限制不够，</text>
+  <text x="78" y="400" font-size="11.5" fill="#555555">fguerraz（50814870）指出反方自己也想发卡。</text>
+  <text x="78" y="430" font-size="11.5" fill="#1A1B1E">整理任何政策争议时，只列「支持 / 反对」两栏，</text>
+  <text x="78" y="450" font-size="11.5" fill="#1A1B1E">会漏掉真实分歧轴：发卡权在哪一方。</text>
+  <text x="78" y="480" font-size="11" fill="#555555">操作：反方清单按「谁有权裁定」分轴，不按立场分栏。</text>
+
+  <!-- probe 5 -->
+  <rect x="610" y="322" width="530" height="180" fill="#1A1B1E"/>
+  <text x="628" y="350" font-size="13" font-weight="bold" fill="#FFFFFF">探针 5 盯三个可观察量，不盯口号</text>
+  <text x="628" y="380" font-size="11.5" fill="#FFFFFF">1. 其他厂商页面是否出现同类目名（「据我们观察」口径）</text>
+  <text x="628" y="402" font-size="11.5" fill="#FFFFFF">2. 帖 50787397 是否从 weighing 变成正式规则</text>
+  <text x="628" y="424" font-size="11.5" fill="#FFFFFF">（截至 2026-12-09 仍是权衡，写「已限制」即错）</text>
+  <text x="628" y="446" font-size="11.5" fill="#FFFFFF">3. GitHub cryptography llm 新建仓是否破 2 星</text>
+  <text x="628" y="468" font-size="11.5" fill="#D9D9D9">（实测 2026-12-09 10:52：窗内 12 仓全部不超过 2 星）</text>
+  <text x="628" y="492" font-size="11" fill="#D55E00">任何一个动了，类目才在从厂商文本变成行业事实</text>
+
+  <!-- bottom -->
+  <rect x="60" y="528" width="1080" height="80" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="78" y="556" font-size="12.5" font-weight="bold" fill="#1A1B1E">范式一句话：具名用途类目（cryptanalysis）由厂商单方设立，准入、裁定、申诉同框；政策跑完 72 小时，开源生态没有跟着动。</text>
+  <text x="78" y="580" font-size="11.5" fill="#555555">五个探针均无效果承诺；探针 1 是本文里人人可复现的一项，其余四项是读政策与读争议时的核对程序。</text>
+  <text x="78" y="598" font-size="11" fill="#555555">数字来源：热度为 Hacker News items API 全树递归口径（复测 2026-12-09 11:24 GMT+8），仓库数为 GitHub Search API 实测（2026-12-09 10:52 GMT+8）。</text>
+</svg>

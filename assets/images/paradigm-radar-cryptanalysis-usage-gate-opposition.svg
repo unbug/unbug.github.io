@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-size="16" fill="#1A1B1E">反方不是「支持对反对」：四条轴的分歧轴是「谁有权划类目」，不是划不划</text>
+
+  <!-- axis 1 -->
+  <rect x="60" y="88" width="530" height="230" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <rect x="60" y="88" width="530" height="40" fill="#1A1B1E"/>
+  <text x="78" y="114" font-size="13.5" font-weight="bold" fill="#FFFFFF">轴一 防护无用论（替代品已就位）</text>
+  <text x="78" y="154" font-size="11.5" fill="#555555">评论 50813923 / nfriedly（厂商帖）</text>
+  <text x="78" y="176" font-size="11.5" fill="#555555">「Essentially every open weight model has</text>
+  <text x="78" y="193" font-size="11.5" fill="#555555">uncensored/heretic/abliterated versions.」</text>
+  <text x="78" y="219" font-size="11.5" fill="#555555">评论 50814996 / tough（厂商帖）</text>
+  <text x="78" y="241" font-size="11.5" fill="#555555">「you should not expect the model to be</text>
+  <text x="78" y="258" font-size="11.5" fill="#555555">"secure" at all and instead sandbox it appropiately」</text>
+  <text x="78" y="292" font-size="11.5" fill="#D55E00">含义：防护上线当天即有人交换绕法（只作反证，不展开）</text>
+
+  <!-- axis 2 -->
+  <rect x="610" y="88" width="530" height="230" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <rect x="610" y="88" width="530" height="40" fill="#D55E00"/>
+  <text x="628" y="114" font-size="13.5" font-weight="bold" fill="#FFFFFF">轴二 「该禁」阵营（反的是 Grubbs）</text>
+  <text x="628" y="154" font-size="11.5" fill="#555555">评论 50814861 / karlgkk（学界帖）</text>
+  <text x="628" y="176" font-size="11.5" fill="#555555">「I think that it should be restricted at least</text>
+  <text x="628" y="193" font-size="11.5" fill="#555555">for a while. It should be only handed out to</text>
+  <text x="628" y="210" font-size="11.5" fill="#555555">accredited researchers and trusted organizations」</text>
+  <text x="628" y="236" font-size="11.5" fill="#555555">评论 50814870 / fguerraz（回击建议句）</text>
+  <text x="628" y="258" font-size="11.5" fill="#555555">「Oh so you still want it to be restricted,</text>
+  <text x="628" y="275" font-size="11.5" fill="#555555">but to your clique? Cute」</text>
+  <text x="628" y="300" font-size="11.5" fill="#D55E00">含义：反方内部同样要发卡，只想换一手发卡权</text>
+
+  <!-- axis 3 -->
+  <rect x="60" y="342" width="530" height="200" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <rect x="60" y="342" width="530" height="40" fill="#1A1B1E"/>
+  <text x="78" y="368" font-size="13.5" font-weight="bold" fill="#FFFFFF">轴三 禁令反噬论</text>
+  <text x="78" y="408" font-size="11.5" fill="#555555">评论 50814924 / beloch（学界帖）</text>
+  <text x="78" y="430" font-size="11.5" fill="#555555">「restricting their use by researchers would</text>
+  <text x="78" y="447" font-size="11.5" fill="#555555">likely grant criminals a leg up. The NSA could go</text>
+  <text x="78" y="464" font-size="11.5" fill="#555555">on a hiring blitz and drive security updates,</text>
+  <text x="78" y="481" font-size="11.5" fill="#555555">but who really trusts the NSA?」</text>
+  <text x="78" y="512" font-size="11.5" fill="#555555">同族：监管帖 edot「让路论」（评论 50787570，社区报告）</text>
+
+  <!-- axis 4 -->
+  <rect x="610" y="342" width="530" height="200" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <rect x="610" y="342" width="530" height="40" fill="#1A1B1E"/>
+  <text x="628" y="368" font-size="13.5" font-weight="bold" fill="#FFFFFF">轴四 当场找替代品的提问</text>
+  <text x="628" y="408" font-size="11.5" fill="#555555">评论 50811260 / toomuchtodo（厂商帖最前排）</text>
+  <text x="628" y="430" font-size="11.5" fill="#555555">「What are the current optimal open models</text>
+  <text x="628" y="447" font-size="11.5" fill="#555555">to be using and suited for this work?」</text>
+  <text x="628" y="473" font-size="11.5" fill="#555555">同作者 50814444 转述追踪评测句（帖内用户转述，非机构原文）</text>
+  <text x="628" y="512" font-size="11.5" fill="#D55E00">含义：类目生效首日，「换哪个模型干这活」已是公开问题</text>
+
+  <!-- bottom synthesis -->
+  <rect x="60" y="568" width="1080" height="60" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="78" y="592" font-size="12.5" font-weight="bold" fill="#1A1B1E">四轴合读：支持者要厂商划、反对者要学界划、无用论者直接换工具绕过</text>
+  <text x="78" y="614" font-size="12" fill="#555555">三条路都没经过任何独立程序——用途准入的边界在厂商页面外无人可裁定。评论 id 出自帖 50811208 / 50813672 / 50787397 全树（items API 归一化逐字）。</text>
+</svg>

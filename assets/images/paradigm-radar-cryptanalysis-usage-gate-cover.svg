@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- conclusion line -->
+  <text x="60" y="58" font-size="16" fill="#1A1B1E">厂商在自家页面划出 cryptanalysis 类目：准入、裁定、申诉同框出现在一份单方文本里</text>
+
+  <!-- ============ panel a: heat ============ -->
+  <text x="60" y="104" font-size="15" font-weight="bold" fill="#1A1B1E">a</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E">本窗讨论热度（分 / 全树评论，Hacker News items API 全树递归口径）</text>
+
+  <!-- vertical grid: 0 100 200 300 400, x = 250 + 1.25*v -->
+  <g stroke="#D9D9D9" stroke-width="0.5">
+    <line x1="375" y1="124" x2="375" y2="348"/>
+    <line x1="500" y1="124" x2="500" y2="348"/>
+    <line x1="625" y1="124" x2="625" y2="348"/>
+    <line x1="750" y1="124" x2="750" y2="348"/>
+  </g>
+  <line x1="250" y1="348" x2="750" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <g stroke="#1A1B1E" stroke-width="0.75">
+    <line x1="250" y1="348" x2="250" y2="352"/>
+    <line x1="375" y1="348" x2="375" y2="352"/>
+    <line x1="500" y1="348" x2="500" y2="352"/>
+    <line x1="625" y1="348" x2="625" y2="352"/>
+    <line x1="750" y1="348" x2="750" y2="352"/>
+  </g>
+  <g font-size="12.5" fill="#555555" text-anchor="middle">
+    <text x="250" y="366">0</text>
+    <text x="375" y="366">100</text>
+    <text x="500" y="366">200</text>
+    <text x="625" y="366">300</text>
+    <text x="750" y="366">400</text>
+  </g>
+  <text x="250" y="388" font-size="14" fill="#1A1B1E">帖子得分（分）</text>
+
+  <!-- rows: bar width = 1.25 * points -->
+  <!-- 监管帖 479 / 490 -->
+  <text x="238" y="146" font-size="12.5" fill="#1A1B1E" text-anchor="end">监管帖（NSA 权衡，社区报告）</text>
+  <rect x="250" y="134" width="598.8" height="18" fill="#D55E00"/>
+  <text x="857" y="147" font-size="12" fill="#555555">479 / 490</text>
+  <!-- 学界帖 242 / 83 -->
+  <text x="238" y="192" font-size="12.5" fill="#1A1B1E" text-anchor="end">学界帖（Grubbs 长文）</text>
+  <rect x="250" y="180" width="302.5" height="18" fill="#D55E00"/>
+  <text x="561" y="193" font-size="12" fill="#555555">242 / 83（11:24 复测）</text>
+  <!-- 厂商帖 127 / 74 -->
+  <text x="238" y="238" font-size="12.5" fill="#1A1B1E" text-anchor="end">厂商帖（Anthropic changelog）</text>
+  <rect x="250" y="226" width="158.8" height="18" fill="#D55E00"/>
+  <text x="417" y="239" font-size="12" fill="#555555">127 / 74（11:24 复测）</text>
+  <!-- X 帖 30 / 9 -->
+  <text x="238" y="284" font-size="12.5" fill="#1A1B1E" text-anchor="end">X 转发帖（外圈）</text>
+  <rect x="250" y="272" width="37.5" height="18" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="296" y="285" font-size="12" fill="#555555">30 / 9</text>
+  <!-- CNBC 25 / 7 -->
+  <text x="238" y="330" font-size="12.5" fill="#1A1B1E" text-anchor="end">CNBC 帖（外圈，原链 404）</text>
+  <rect x="250" y="318" width="31.3" height="18" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="290" y="331" font-size="12" fill="#555555">25 / 7</text>
+
+  <!-- legend -->
+  <rect x="880" y="134" width="14" height="14" fill="#D55E00"/>
+  <text x="902" y="146" font-size="12" fill="#555555">计入波强度：监管、厂商、学界</text>
+  <rect x="880" y="158" width="14" height="14" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="902" y="170" font-size="12" fill="#555555">媒体/社区外圈两帖</text>
+
+  <!-- ============ panel b: old vs new gate card ============ -->
+  <text x="60" y="424" font-size="15" font-weight="bold" fill="#1A1B1E">b</text>
+  <text x="82" y="424" font-size="15" fill="#1A1B1E">「谁能用」的权限卡对照</text>
+
+  <!-- left card -->
+  <rect x="60" y="446" width="510" height="132" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="472" font-size="14" font-weight="bold" fill="#1A1B1E">旧准入：按身份与订阅档位发卡</text>
+  <text x="80" y="496" font-size="12" fill="#555555">实验室内部条款、订阅分层、地区名单</text>
+  <text x="80" y="518" font-size="12" fill="#555555">条款管不到外部学术圈，用途本身不设卡</text>
+  <text x="80" y="544" font-size="12" fill="#1A1B1E">问题形态：你是谁，能不能用</text>
+
+  <!-- right card -->
+  <rect x="630" y="446" width="510" height="132" fill="#D55E00"/>
+  <text x="650" y="472" font-size="14" font-weight="bold" fill="#FFFFFF">新准入：按请求用途发卡</text>
+  <text x="650" y="496" font-size="12" fill="#FFFFFF">厂商 Usage Policy 出现具名类目 cryptanalysis</text>
+  <text x="650" y="518" font-size="12" fill="#FFFFFF">防护在三个在售模型同日上线，验证计划同样适用</text>
+  <text x="650" y="544" font-size="12" fill="#FFFFFF">问题形态：这段请求要干什么，谁裁定误伤</text>
+
+  <!-- arrow -->
+  <line x1="572" y1="512" x2="620" y2="512" stroke="#1A1B1E" stroke-width="1.5"/>
+  <polygon points="620 512 610 507 610 517" fill="#1A1B1E"/>
+
+  <!-- footnote -->
+  <text x="60" y="614" font-size="11" fill="#555555">数据：Hacker News items API 全树递归口径；监管帖与外圈两帖沿用 2026-12-09 11:06 GMT+8 简报快照，厂商帖与学界帖为交稿前同一脚本复拉的最新值（复测 2026-12-09 11:24 GMT+8，票仍在涨）。</text>
+  <text x="60" y="634" font-size="11" fill="#555555">口径：路透原文不可达、CNBC 原链 404、X 不可直连，三条一律社区报告口径；0.006% 为厂商自述且无第三方复测，误伤名单（数论、计算复杂性）出自厂商同一页面。</text>
+</svg>

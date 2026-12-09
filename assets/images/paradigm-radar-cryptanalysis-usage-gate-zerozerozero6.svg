@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <text x="60" y="52" font-size="16" fill="#1A1B1E">小比例的分母旁边，站着厂商自己承认的模糊边界——两句话出自同一页，必须并置着读</text>
+
+  <!-- left card: 0.006% -->
+  <rect x="60" y="96" width="520" height="330" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="1.5"/>
+  <rect x="60" y="96" width="520" height="44" fill="#1A1B1E"/>
+  <text x="80" y="124" font-size="14" font-weight="bold" fill="#FFFFFF">左页：影响面自述</text>
+  <text x="80" y="176" font-size="12" fill="#555555">「The expanded safeguards are live on Claude</text>
+  <text x="80" y="196" font-size="12" fill="#555555">Opus 5.5, Fable 5.2, and Mythos 5.2, and are</text>
+  <text x="80" y="216" font-size="12" fill="#555555">expected to affect less than</text>
+  <rect x="80" y="228" width="150" height="26" fill="#D55E00"/>
+  <text x="90" y="246" font-size="14" font-weight="bold" fill="#FFFFFF">0.006%</text>
+  <text x="240" y="246" font-size="12" fill="#555555">of sessions on Opus.」</text>
+  <text x="80" y="286" font-size="12.5" font-weight="bold" fill="#D55E00">厂商自述（全程如此标注）</text>
+  <text x="80" y="310" font-size="12" fill="#1A1B1E">分母：Opus 会话数；无任何第三方评测复测</text>
+  <text x="80" y="332" font-size="12" fill="#1A1B1E">全窗检索未见评测机构对该防护的独立测量</text>
+  <text x="80" y="360" font-size="12" fill="#555555">比例只说明「被拦的少」，不说明「拦得准」</text>
+  <text x="80" y="402" font-size="12" fill="#1A1B1E" font-weight="bold">引用它时，右侧名单必须同框</text>
+
+  <!-- right card: overblock list -->
+  <rect x="620" y="96" width="520" height="330" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+  <rect x="620" y="96" width="520" height="44" fill="#D55E00"/>
+  <text x="640" y="124" font-size="14" font-weight="bold" fill="#FFFFFF">右页：误伤自认名单</text>
+  <text x="640" y="176" font-size="12" fill="#555555">「The safeguards may block some non-violative</text>
+  <text x="640" y="196" font-size="12" fill="#555555">work, including the design of new cryptography</text>
+  <text x="640" y="216" font-size="12" fill="#555555">and math research that overlaps with it, like</text>
+  <rect x="640" y="228" width="360" height="26" fill="#1A1B1E"/>
+  <text x="650" y="246" font-size="13" font-weight="bold" fill="#FFFFFF">number theory and computational</text>
+  <text x="650" y="276" font-size="12" fill="#555555">complexity theory.」——被点名的误伤对象</text>
+  <text x="640" y="310" font-size="12" fill="#1A1B1E">同页另自认：「They may also flag permitted</text>
+  <text x="640" y="332" font-size="12" fill="#1A1B1E">work by mistake」；回执通道一句 /feedback</text>
+  <text x="640" y="360" font-size="12" fill="#D55E00">「不拦什么」靠意图表述，防护按研究目的识别</text>
+  <text x="640" y="402" font-size="12" fill="#1A1B1E" font-weight="bold">数论作业题在不在误伤面内？页面无承诺</text>
+
+  <!-- chain link between cards -->
+  <line x1="582" y1="262" x2="618" y2="262" stroke="#1A1B1E" stroke-width="1.5"/>
+  <polygon points="618 262 608 257 608 267" fill="#1A1B1E"/>
+
+  <!-- bottom: what the pair implies -->
+  <rect x="60" y="462" width="1080" height="100" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="490" font-size="13" font-weight="bold" fill="#1A1B1E">两句并置读出的结论</text>
+  <text x="80" y="516" font-size="12" fill="#1A1B1E">禁令句按「解决密码安全所依赖的数学问题」划界——按问题划界恰是模型最难稳定判断的层面，而误伤名单（数论、计算复杂性）正是厂商自认划不清的地方。</text>
+  <text x="80" y="538" font-size="12" fill="#555555">Grubbs 长文攻击的正是同一个点：禁令覆盖「the design of secure communication protocols」本身，即按研究目的而非按被点名算法定义边界。</text>
+
+  <!-- footnote -->
+  <text x="60" y="600" font-size="11" fill="#555555">口径：左右两栏均为 Anthropic 变更日志页面逐字（Dec 8, 2026，存档实测 2026-12-09 10:24 GMT+8），引文按页面原文照抄；本页不含任何第三方测量或对误伤率的估算。</text>
+  <text x="60" y="620" font-size="11" fill="#555555">文中 0.006% 在正文全程带「厂商自述」标注，且与误伤条款同段并置——这是本文对该数字的强制引用格式。</text>
+</svg>
