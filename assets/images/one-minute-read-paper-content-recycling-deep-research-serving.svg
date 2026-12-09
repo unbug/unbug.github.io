@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- 标题 -->
+  <text x="70" y="58" font-size="28" font-weight="700" fill="#1A1B1E">复写纸式的内容回收：一次生成，多次服务</text>
+
+  <!-- 左侧：原始一页纸 -->
+  <rect x="80" y="110" width="220" height="180" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="3"/>
+  <text x="190" y="150" font-size="22" font-weight="700" fill="#1A1B1E" text-anchor="middle">原始产出</text>
+  <text x="190" y="182" font-size="18" fill="#555555" text-anchor="middle">同一段文本</text>
+  <text x="190" y="210" font-size="18" fill="#555555" text-anchor="middle">第 1 次生成</text>
+  <text x="190" y="256" font-size="18" fill="#555555" text-anchor="middle">（撰写阶段）</text>
+
+  <!-- 复写纸 -->
+  <rect x="100" y="316" width="180" height="42" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+  <text x="190" y="343" font-size="18" fill="#1A1B1E" text-anchor="middle">复制率 c：8% 至 91%</text>
+  <text x="190" y="392" font-size="17" fill="#555555" text-anchor="middle">双峰：转录型 / 转换型</text>
+
+  <!-- 箭头：左到中 -->
+  <line x1="306" y1="200" x2="452" y2="200" stroke="#555555" stroke-width="3"/>
+  <polygon points="452,200 436,192 436,208" fill="#555555"/>
+
+  <!-- 中间：复写副本 -->
+  <rect x="460" y="110" width="230" height="180" fill="#D9D9D9" fill-opacity="0.45" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="575" y="150" font-size="22" font-weight="700" fill="#1A1B1E" text-anchor="middle">复写副本</text>
+  <text x="575" y="182" font-size="17" fill="#555555" text-anchor="middle">后续调用重读它</text>
+  <text x="575" y="210" font-size="17" fill="#555555" text-anchor="middle">也重新逐字生成它</text>
+  <text x="575" y="256" font-size="17" fill="#555555" text-anchor="middle">前缀缓存命中率低</text>
+
+  <!-- 探针判定框（深色底 + 白字） -->
+  <rect x="435" y="316" width="280" height="92" fill="#1A1B1E"/>
+  <text x="575" y="350" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">首 token 前线性探针</text>
+  <text x="575" y="380" font-size="18" fill="#FFFFFF" text-anchor="middle">R²=0.71，MAE=0.12，只判 c* 侧</text>
+
+  <!-- 分流箭头 -->
+  <line x1="718" y1="165" x2="852" y2="150" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="852,150 834,144 836,160" fill="#D55E00"/>
+  <line x1="718" y1="240" x2="852" y2="272" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="852,272 836,262 834,278" fill="#D55E00"/>
+
+  <!-- 右上：选择性 KV 重算 -->
+  <rect x="860" y="104" width="270" height="96" fill="none" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="995" y="140" font-size="19" font-weight="700" fill="#1A1B1E" text-anchor="middle">预填侧：选择性 KV 重算</text>
+  <text x="995" y="170" font-size="17" fill="#555555" text-anchor="middle">只修偏离且被关注的 token</text>
+
+  <!-- 右下：草稿路由 -->
+  <rect x="860" y="228" width="270" height="96" fill="none" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="995" y="264" font-size="19" font-weight="700" fill="#1A1B1E" text-anchor="middle">解码侧：草稿路由</text>
+  <text x="995" y="294" font-size="17" fill="#555555" text-anchor="middle">高 c 走草稿，低 c 自训头</text>
+
+  <!-- 底部：延迟收益条 -->
+  <line x1="70" y1="440" x2="1130" y2="440" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="70" y="470" font-size="18" fill="#555555">端到端延迟降幅：横条为百分比（%），轴刻度 0 至 50</text>
+  <line x1="70" y1="596" x2="1130" y2="596" stroke="#1A1B1E" stroke-width="2"/>
+  <line x1="70" y1="590" x2="70" y2="602" stroke="#1A1B1E" stroke-width="2"/>
+  <line x1="330" y1="590" x2="330" y2="602" stroke="#1A1B1E" stroke-width="2"/>
+  <line x1="590" y1="590" x2="590" y2="602" stroke="#1A1B1E" stroke-width="2"/>
+  <line x1="850" y1="590" x2="850" y2="602" stroke="#1A1B1E" stroke-width="2"/>
+  <line x1="1110" y1="590" x2="1110" y2="602" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="70" y="624" font-size="16" fill="#555555">0</text>
+  <text x="330" y="624" font-size="16" fill="#555555" text-anchor="middle">10</text>
+  <text x="590" y="624" font-size="16" fill="#555555" text-anchor="middle">20</text>
+  <text x="850" y="624" font-size="16" fill="#555555" text-anchor="middle">30</text>
+  <text x="1110" y="624" font-size="16" fill="#555555" text-anchor="middle">40</text>
+
+  <!-- 条 1：vs vanilla vLLM 33.7-45.0 -->
+  <text x="70" y="512" font-size="17" fill="#1A1B1E">vs vanilla vLLM（最高 1.82 倍）</text>
+  <rect x="343" y="498" width="67" height="24" fill="#D9D9D9"/>
+  <rect x="410" y="498" width="23" height="24" fill="#D55E00"/>
+  <text x="700" y="516" font-size="17" fill="#1A1B1E">降 33.7% 至 45.0%</text>
+
+  <!-- 条 2：vs 各模式最强基线 17.0-23.8 -->
+  <text x="70" y="562" font-size="17" fill="#1A1B1E">vs 各模式最强基线栈</text>
+  <rect x="343" y="548" width="34" height="24" fill="#D9D9D9"/>
+  <rect x="377" y="548" width="14" height="24" fill="#D55E00"/>
+  <text x="700" y="566" font-size="17" fill="#1A1B1E">降 17.0% 至 23.8%</text>
+
+  <text x="70" y="660" font-size="16" fill="#555555">示意非等比坐标；两组基线口径不同不可混用。数据出自论文摘要与限制节（预印本 v1）。</text>
+</svg>
