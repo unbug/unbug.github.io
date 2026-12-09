@@ -18,7 +18,7 @@
 
   <!-- 箭头：左到中 -->
   <line x1="306" y1="200" x2="452" y2="200" stroke="#555555" stroke-width="3"/>
-  <polygon points="452,200 436,192 436,208" fill="#555555"/>
+  <polygon points="452 200 436 192 436 208" fill="#555555"/>
 
   <!-- 中间：复写副本 -->
   <rect x="460" y="110" width="230" height="180" fill="#D9D9D9" fill-opacity="0.45" stroke="#1A1B1E" stroke-width="2"/>
@@ -34,9 +34,9 @@
 
   <!-- 分流箭头 -->
   <line x1="718" y1="165" x2="852" y2="150" stroke="#D55E00" stroke-width="3"/>
-  <polygon points="852,150 834,144 836,160" fill="#D55E00"/>
+  <polygon points="852 150 834 144 836 160" fill="#D55E00"/>
   <line x1="718" y1="240" x2="852" y2="272" stroke="#D55E00" stroke-width="3"/>
-  <polygon points="852,272 836,262 834,278" fill="#D55E00"/>
+  <polygon points="852 272 836 262 834 278" fill="#D55E00"/>
 
   <!-- 右上：选择性 KV 重算 -->
   <rect x="860" y="104" width="270" height="96" fill="none" stroke="#1A1B1E" stroke-width="2"/>
