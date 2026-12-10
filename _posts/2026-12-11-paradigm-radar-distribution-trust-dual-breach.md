@@ -6,7 +6,7 @@ categories: [AI, ParadigmRadar, Security]
 image: assets/images/paradigm-radar-distribution-trust-dual-breach-cover.svg
 image_alt: "封面：a 面板为供给侧家族热度条形（主锚帖 50807594 为 798 分/全树 346 评、升级帖 50825254 为 432/147、需求侧帖 50827884 为 450/161、TDF 自述帖 50810194 为 355/97；Hacker News items API 全树递归口径，复测 2026-12-10 12:08 GMT+8）；b 面板为出厂钢印的两本账对照——供给侧：厂商自有管道失守（CI 系统 12-05 发现恶意活动、12-09 HCP Terraform 停服）；需求侧：用户改投行动（TDF 自述月下载 11 月逼近 600 万、同比 +61.6%）；底注：签名密钥被盗为第三方与媒体层级、当事方未确认外泄，TDF 曲线为基金会自述无第三方复测，The Register 两链按社区报告口径"
 tags: [AI, AI-Agent, supply-chain-security, CI-CD, trust]
-description: "HashiCorp 自述 CI 凭据疑外泄并停掉整个托管服务，同一周 LibreOffice 自述下载与捐赠创纪录：官方渠道这根出厂钢印，供给与需求同周各裂一道。"
+description: "HashiCorp 自述 CI 凭据疑外泄并停掉托管服务，同一周 LibreOffice 自述下载与捐赠创纪录：官方渠道这根出厂钢印，供需同周各裂一道。"
 ---
 
 `2026-12-05` 到 `12-10` 的这一周，「官方渠道发出来的东西就是正品」这条默认假设同时挨了两刀：HashiCorp 自述 CI 系统遭恶意活动、发布环节凭据疑被未授权访问并直接停掉整个托管服务；The Document Foundation 同周自述下载与捐赠创纪录，用户在评论区自述紧急退订。四条线合起来的范式落点：**分发信任的计价单位，正在从「渠道身份」换成「可自查的工件」——锁文件钉版本、避开自动升级、给托付关系加停服变量；厂商背书第一次在主流基础设施工具上不再是充分条件，而下载量这类旧信任信号，本身也被拉上了审判席。**本期写的就是这个「双侧同周断裂」：与 `10-30` 那期[《官方渠道沦陷之后》]({{ site.baseurl }}/paradigm-radar-toolchain-poisoning/)角度不同——那期写攻击者把恶意包混进市场收录的安装包、市场平台没做发布者身份核验；本期写厂商自有构建/签名/托管管道失守后的处置透明，本期没有任何已确认的「用户拿到的包被篡改」事实。供给侧：HashiCorp 在安全公告 HCSEC-2026-64 里自述 `12-05` 发现 CI 系统遭恶意活动、正在评估与软件「构建、签名、分发」流程相关的凭据是否被未授权访问，`12-09` 又自述 HCP Terraform 环境遭未授权访问并直接暂停整个托管服务；第三方安全公司 Aikido Security 比厂商公告早约 `8` 小时披露「被盗的 HashiCorp 发布密钥把 Terraform 和 Vault 用户置于险境」。需求侧：The Document Foundation（TDF，LibreOffice 开发基金会）同周自述月下载从 7-8 月近 `400` 万涨到 11 月逼近 `600` 万、同比 `+61.6%`，捐赠 11 月超 `22000` 笔，同批 Hacker News 评论区当场出现「我们正作为客户紧急退出」的逐字退订自述。
@@ -52,8 +52,6 @@ status 页是另一份当事方文本：状态行逐字「Investigating · Full 
 
 ![口径差对照：当事方评估句、第三方估计句、媒体或然句三层各说各话；Signore1 与 Signore 用词不一致分别标注]({{ site.baseurl }}/assets/images/paradigm-radar-distribution-trust-dual-breach-gap.svg)
 
-![口径差对照：当事方评估句、第三方估计句、媒体或然句三层各说各话；Signore1 与 Signore 用词不一致分别标注]({{ site.baseurl }}/assets/images/paradigm-radar-distribution-trust-dual-breach-gap.svg)
-
 ## 需求侧：下载量曲线与它的折扣句必须同框
 
 需求侧的证据链同样同周到齐：`12-07` TDF 官方博客发文（作者逐字 Italo Vignoli），`12-08 16:11` UTC 上 HN（帖 `50810194`，`355/97`）；`12-08` The Register 以「欧洲对美国科技日益警惕」角度报道（社区报告口径）；`12-09 19:55` 主帖 `50827884`（复测 `450/161`）。两条线主体互不隶属——一边是厂商发布管道失守，一边是用户改投动作，同一周各自到位。
@@ -72,9 +70,7 @@ status 页是另一份当事方文本：状态行逐字「Investigating · Full 
 
 ![反方折扣四组：自证、指标、动机、生态，每条带评论 id 与作者逐字]({{ site.baseurl }}/assets/images/paradigm-radar-distribution-trust-dual-breach-discount.svg)
 
-![反方折扣四组：自证、指标、动机、生态，每条带评论 id 与作者逐字]({{ site.baseurl }}/assets/images/paradigm-radar-distribution-trust-dual-breach-discount.svg)
-
-折扣之外，帖内还有三条「换轴方向」的证词：评论 `50828258`（作者 ThePhysicist）逐字「Damn, not surprised as this essentially provides a golden key to so many other infrastructures.」——IaC 托管状态的凭据是一根开向别人基础设施的金库钥匙；评论 `50826895`（作者 JohnMakin）逐字「Being locked into a single company's cloud is not a situation I enjoy without a lot of benefits attached」；评论 `50829721`（作者 insanitybit）逐字「We need end to end chain of trust.」；主权换轴的本质句来自评论 `50829049`（作者 fhdkweig，只取本句，该评论前段为无关背景）：「Everyone is coming to the stark revelation that just because you pay for something doesn't mean you will be able to use it when you need it.」另有一处必须钉死的口径：「forced them to make a disclosure」（被逼披露）只是 HN 用户 Puts 的评论口径（评论 `50801669`），**不是任何当事方或 Aikido 的声明，不得升格**。外圈佐证一句话记账：同周社区对基础设施信任的焦虑不止这一个帖——专栏作者 Bruce Soghoian 的加密标准长文（帖 `50826306`，`774` 分 / `287` 条，原链可达）写的是加密锁该由谁来造，属另一条轴的素材，本文只作同周焦虑氛围的旁证，不展开。
+折扣之外，帖内还有三条「换轴方向」的证词：评论 `50828258`（作者 ThePhysicist）逐字「Damn, not surprised as this essentially provides a golden key to so many other infrastructures.」——IaC 托管状态的凭据是一根开向别人基础设施的金库钥匙；评论 `50826895`（作者 JohnMakin）逐字「Being locked into a single company's cloud is not a situation I enjoy without a lot of benefits attached」；评论 `50829721`（作者 insanitybit）逐字「We need end to end chain of trust.」；主权换轴的本质句来自评论 `50829049`（作者 fhdkweig，帖 `50827884`，只取本句，该评论前段为无关背景）：「Everyone is coming to the stark revelation that just because you pay for something doesn't mean you will be able to use it when you need it.」另有一处必须钉死的口径：「forced them to make a disclosure」（被逼披露）只是 HN 用户 Puts 的评论口径（评论 `50801669`），**不是任何当事方或 Aikido 的声明，不得升格**。外圈佐证一句话记账：同周社区对基础设施信任的焦虑不止这一个帖——专栏作者 Bruce Soghoian 的加密标准长文（帖 `50826306`，`774` 分 / `287` 条，原链可达）写的是加密锁该由谁来造，属另一条轴的素材，本文只作同周焦虑氛围的旁证，不展开。
 
 ## 和站内前三篇切割：验签方向相反、离线只是单侧、市场收录另是一物
 
@@ -127,7 +123,7 @@ GitHub API 实测给这轮定性：**这是事故驱动的处置/行为波，不
 - [HN 评论直链：50828258（ThePhysicist，金库钥匙句）][links-25]
 - [HN 评论直链：50826895（JohnMakin，锁定成本句）][links-26]
 - [HN 评论直链：50829721（insanitybit，端到端信任链句）][links-27]
-- [HN 评论直链：50829049（fhdkweig，主权换轴本质句）][links-28]
+- [HN 评论直链：50829049（fhdkweig，主权换轴本质句，帖 50827884 树下）][links-28]
 - [HN 评论直链：50801669（Puts，forced disclosure 仅为该用户口径）][links-29]
 - [站内前篇：《官方渠道沦陷之后》（10-30，市场收录投毒，切割对象）][links-30]
 - [站内前篇：《你的设备能不能用，谁在执行？》（12-07，准入验签，切割对象）][links-31]
