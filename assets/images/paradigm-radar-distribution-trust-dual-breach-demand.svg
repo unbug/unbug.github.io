@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="SimSun, Songti SC, serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" fill="#1A1B1E" text-anchor="start">需求侧：TDF 自述月下载曲线与两条折扣句必须同框（基金会口径，无第三方复测）</text>
+  <text x="60" y="96" font-size="15" fill="#1A1B1E" font-weight="bold" text-anchor="start">a</text>
+  <text x="82" y="96" font-size="15" fill="#1A1B1E" text-anchor="start">LibreOffice 月下载（万次，基金会自述曲线）</text>
+  <line x1="120" y1="-4570" x2="560" y2="-4570" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="120" y1="-9570" x2="560" y2="-9570" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="120" y1="-14570" x2="560" y2="-14570" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="120" y1="-19570" x2="560" y2="-19570" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="120" y1="-24570" x2="560" y2="-24570" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="120" y1="-29570" x2="560" y2="-29570" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="120" y1="430" x2="560" y2="430" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="120" y1="130" x2="120" y2="430" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="116" y1="430" x2="120" y2="430" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="434" font-size="12.5" fill="#555555" text-anchor="end">0</text>
+  <line x1="116" y1="-4570" x2="120" y2="-4570" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="-4566" font-size="12.5" fill="#555555" text-anchor="end">1</text>
+  <line x1="116" y1="-9570" x2="120" y2="-9570" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="-9566" font-size="12.5" fill="#555555" text-anchor="end">2</text>
+  <line x1="116" y1="-14570" x2="120" y2="-14570" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="-14566" font-size="12.5" fill="#555555" text-anchor="end">3</text>
+  <line x1="116" y1="-19570" x2="120" y2="-19570" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="-19566" font-size="12.5" fill="#555555" text-anchor="end">4</text>
+  <line x1="116" y1="-24570" x2="120" y2="-24570" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="-24566" font-size="12.5" fill="#555555" text-anchor="end">5</text>
+  <line x1="116" y1="-29570" x2="120" y2="-29570" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="110" y="-29566" font-size="12.5" fill="#555555" text-anchor="end">6</text>
+  <text x="30" y="140" font-size="12" fill="#1A1B1E" text-anchor="start">月下载（</text>
+  <text x="30" y="156" font-size="12" fill="#1A1B1E" text-anchor="start">万次）</text>
+  <line x1="120" y1="-19570" x2="230" y2="-19570" stroke="#D55E00" stroke-width="2"/>
+  <line x1="230" y1="-19570" x2="340" y2="-22320" stroke="#D55E00" stroke-width="2"/>
+  <line x1="340" y1="-22320" x2="450" y2="-27320" stroke="#D55E00" stroke-width="2"/>
+  <line x1="450" y1="-27320" x2="560" y2="-29070" stroke="#D55E00" stroke-width="2"/>
+  <polygon points="116 -19570 124 -19570 120 -19576 120 -19564" fill="#D55E00"/>
+  <text x="120" y="-19582" font-size="11.5" fill="#1A1B1E" text-anchor="middle">400</text>
+  <polygon points="226 -19570 234 -19570 230 -19576 230 -19564" fill="#D55E00"/>
+  <text x="230" y="-19582" font-size="11.5" fill="#1A1B1E" text-anchor="middle">400</text>
+  <polygon points="336 -22320 344 -22320 340 -22326 340 -22314" fill="#D55E00"/>
+  <text x="340" y="-22332" font-size="11.5" fill="#1A1B1E" text-anchor="middle">455</text>
+  <polygon points="446 -27320 454 -27320 450 -27326 450 -27314" fill="#D55E00"/>
+  <text x="450" y="-27332" font-size="11.5" fill="#1A1B1E" text-anchor="middle">555</text>
+  <polygon points="556 -29070 564 -29070 560 -29076 560 -29064" fill="#D55E00"/>
+  <text x="560" y="-29082" font-size="11.5" fill="#1A1B1E" text-anchor="middle">590</text>
+  <line x1="120" y1="430" x2="120" y2="434" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="120" y="450" font-size="12" fill="#555555" text-anchor="middle">7 月</text>
+  <line x1="230" y1="430" x2="230" y2="434" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="230" y="450" font-size="12" fill="#555555" text-anchor="middle">8 月</text>
+  <line x1="340" y1="430" x2="340" y2="434" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="340" y="450" font-size="12" fill="#555555" text-anchor="middle">9 月</text>
+  <line x1="450" y1="430" x2="450" y2="434" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="450" y="450" font-size="12" fill="#555555" text-anchor="middle">10 月</text>
+  <line x1="560" y1="430" x2="560" y2="434" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="560" y="450" font-size="12" fill="#555555" text-anchor="middle">11 月</text>
+  <text x="620" y="96" font-size="15" fill="#1A1B1E" font-weight="bold" text-anchor="start">b</text>
+  <text x="82" y="96" font-size="15" fill="#1A1B1E" text-anchor="start">同页自述百分比与捐赠笔数</text>
+  <rect x="120" y="232.88" width="60" height="197.12" fill="#D55E00"/>
+  <text x="150" y="224.88" font-size="12" fill="#1A1B1E" text-anchor="middle">+61.6%</text>
+  <text x="150" y="450" font-size="11.5" fill="#555555" text-anchor="middle">下载同比</text>
+  <rect x="225" y="284.08" width="60" height="145.92" fill="#D55E00"/>
+  <text x="255" y="276.08" font-size="12" fill="#1A1B1E" text-anchor="middle">+45.6%</text>
+  <text x="255" y="450" font-size="11.5" fill="#555555" text-anchor="middle">下载环比</text>
+  <rect x="330" y="315.44" width="60" height="114.56" fill="#D55E00"/>
+  <text x="360" y="307.44" font-size="12" fill="#1A1B1E" text-anchor="middle">+35.8%</text>
+  <text x="360" y="450" font-size="11.5" fill="#555555" text-anchor="middle">捐赠环比</text>
+  <rect x="435" y="201.52" width="60" height="228.48" fill="#D55E00"/>
+  <text x="465" y="193.52" font-size="12" fill="#1A1B1E" text-anchor="middle">+71.4%</text>
+  <text x="465" y="450" font-size="11.5" fill="#555555" text-anchor="middle">捐赠同比</text>
+  <line x1="120" y1="430" x2="540" y2="430" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="620" y="130" font-size="13" fill="#1A1B1E" text-anchor="start">捐赠笔数（笔，非金额，同页逐字）</text>
+  <rect x="630" y="293.636" width="70" height="136.364" fill="#D55E00"/>
+  <text x="665" y="285.636" font-size="12" fill="#1A1B1E" text-anchor="middle">超 20000 笔</text>
+  <text x="665" y="450" font-size="11.5" fill="#555555" text-anchor="middle">10 月</text>
+  <rect x="740" y="280" width="70" height="150" fill="#D55E00"/>
+  <text x="775" y="272" font-size="12" fill="#1A1B1E" text-anchor="middle">超 22000 笔</text>
+  <text x="775" y="450" font-size="11.5" fill="#555555" text-anchor="middle">11 月</text>
+  <line x1="620" y1="430" x2="880" y2="430" stroke="#1A1B1E" stroke-width="0.75"/>
+  <rect x="620" y="470" width="520" height="100" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="636" y="494" font-size="12.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">折扣句（帖 50827884 评论 50831320，mogwire）</text>
+  <text x="636" y="516" font-size="11.5" fill="#555555" text-anchor="start">「Does this include updates? Ignores the same</text>
+  <text x="636" y="534" font-size="11.5" fill="#555555" text-anchor="start">IP downloading multiple times?」——分母是官网</text>
+  <text x="636" y="552" font-size="11.5" fill="#555555" text-anchor="start">下载点击，是否含更新、重复下载均未说明。</text>
+  <rect x="60" y="470" width="520" height="100" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="76" y="494" font-size="12.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">归因句（基金会立场自述，非独立测量）</text>
+  <text x="76" y="516" font-size="11.5" fill="#555555" text-anchor="start">「rising interest in open-source software, open</text>
+  <text x="76" y="534" font-size="11.5" fill="#555555" text-anchor="start">standards and digital sovereignty sparked by the</text>
+  <text x="76" y="552" font-size="11.5" fill="#555555" text-anchor="start">global geopolitical landscape」——主权叙事由当事方给出。</text>
+  <text x="60" y="612" font-size="11" fill="#555555" text-anchor="start">数据：blog.documentfoundation.org 博客（Italo Vignoli，2026-12-07，实测 2026-12-10 10:42 GMT+8 可达）；「7-8 月近 400 万、9 月超 450 万、10-11 月逼近 600 万」为逐字句，图上按区间下沿取值示意。</text>
+  <text x="60" y="632" font-size="11" fill="#555555" text-anchor="start">口径：曲线为当事方自述，分母=官网下载点击；捐赠为交易笔数非金额；引用曲线必须同框评论 50831320 折扣句（原文见正文）。</text>
+</svg>

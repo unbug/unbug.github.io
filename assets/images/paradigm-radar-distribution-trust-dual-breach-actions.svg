@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="SimSun, Songti SC, serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="16" fill="#1A1B1E" text-anchor="start">五件今天能做的事：全部围绕自查工件，不赌任何厂商的自证</text>
+  <rect x="60" y="100" width="26" height="26" fill="#D55E00"/>
+  <text x="73" y="119" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+  <text x="100" y="118" font-size="14.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">给 Terraform 上锁文件钉死</text>
+  <text x="100" y="142" font-size="11.5" fill="#555555" text-anchor="start">厂商公告逐字「Pin Terraform dependencies using Terraform dependency lock files」；</text>
+  <text x="100" y="160" font-size="11.5" fill="#555555" text-anchor="start">锁文件把「该拿哪个制品」钉死成可 diff 的清单——渠道换、密钥换，先钉住的工件先受保护。</text>
+  <rect x="60" y="194" width="26" height="26" fill="#D55E00"/>
+  <text x="73" y="213" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+  <text x="100" y="212" font-size="14.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">暂停自动升级，改为人工放行</text>
+  <text x="100" y="236" font-size="11.5" fill="#555555" text-anchor="start">厂商公告逐字「Temporarily avoid automated upgrades of Terraform, providers, and other HashiCorp software」；</text>
+  <text x="100" y="254" font-size="11.5" fill="#555555" text-anchor="start">当事方亲口把「暂停自动升级」写进官方建议，此建议适用于所有你在自动吃的发布物。</text>
+  <rect x="60" y="288" width="26" height="26" fill="#D55E00"/>
+  <text x="73" y="307" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+  <text x="100" y="306" font-size="14.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">读公告先分三层来源</text>
+  <text x="100" y="330" font-size="11.5" fill="#555555" text-anchor="start">同一事件三句话分属三层：厂商「正在评估」、第三方「appeared to include」、媒体转述或然句。</text>
+  <text x="100" y="348" font-size="11.5" fill="#555555" text-anchor="start">任何一层被写成「已确认密钥被盗」就是口径越级；「未见外泄证据」被写成「没有被盗」同样是越级。</text>
+  <rect x="60" y="382" width="26" height="26" fill="#D55E00"/>
+  <text x="73" y="401" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">4</text>
+  <text x="100" y="400" font-size="14.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">给「官方渠道」降级：托付关系加停服变量</text>
+  <text x="100" y="424" font-size="11.5" fill="#555555" text-anchor="start">托管服务状态行逐字「Investigating · Full outage」（实测 2026-12-10 10:36 GMT+8）；</text>
+  <text x="100" y="442" font-size="11.5" fill="#555555" text-anchor="start">托付 SaaS 前把「厂商可随时整体停服」写进评估——停服当天它就是你的单点故障。</text>
+  <rect x="60" y="476" width="26" height="26" fill="#D55E00"/>
+  <text x="73" y="495" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">5</text>
+  <text x="100" y="494" font-size="14.5" fill="#1A1B1E" font-weight="bold" text-anchor="start">盯三个可观察量</text>
+  <text x="100" y="518" font-size="11.5" fill="#555555" text-anchor="start">HCP Terraform 何时恢复、公告调查是否收口（目前自述未结）；GitHub 替代层新仓是否破</text>
+  <text x="100" y="536" font-size="11.5" fill="#555555" text-anchor="start">10 星（实测 2026-12-10 10:57 GMT+8，窗内新仓全部不超过 4 星）；下载量曲线有无第三方复测。</text>
+  <text x="60" y="630" font-size="11" fill="#555555" text-anchor="start">口径：1 与 2 的引句为 HCSEC-2026-64 公告逐字（当事方自保指令句）；3 为本文全文使用的来源分层规则；5 的星数与状态行均有实测时刻。</text>
+</svg>

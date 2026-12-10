@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="SimSun, Songti SC, serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="16" fill="#1A1B1E" text-anchor="start">同一周，发布管道的出厂钢印存疑，用户改投用下载量投票：分发信任双侧同周断裂</text>
+  <text x="60" y="104" font-size="15" fill="#1A1B1E" font-weight="bold" text-anchor="start">a</text>
+  <text x="82" y="104" font-size="15" fill="#1A1B1E" text-anchor="start">供给侧家族热度（分 / 全树评论，Hacker News items API 全树递归口径，复测 2026-12-10 12:08 GMT+8）</text>
+  <line x1="312" y1="124" x2="312" y2="344" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="374" y1="124" x2="374" y2="344" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="436" y1="124" x2="436" y2="344" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="498" y1="124" x2="498" y2="344" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="560" y1="124" x2="560" y2="344" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="250" y1="344" x2="560" y2="344" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="250" y1="344" x2="250" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="250" y="364" font-size="12.5" fill="#555555" text-anchor="middle">0</text>
+  <line x1="312" y1="344" x2="312" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="312" y="364" font-size="12.5" fill="#555555" text-anchor="middle">100</text>
+  <line x1="374" y1="344" x2="374" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="374" y="364" font-size="12.5" fill="#555555" text-anchor="middle">200</text>
+  <line x1="436" y1="344" x2="436" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="436" y="364" font-size="12.5" fill="#555555" text-anchor="middle">300</text>
+  <line x1="498" y1="344" x2="498" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="498" y="364" font-size="12.5" fill="#555555" text-anchor="middle">400</text>
+  <line x1="560" y1="344" x2="560" y2="348" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="560" y="364" font-size="12.5" fill="#555555" text-anchor="middle">500</text>
+  <text x="250" y="386" font-size="14" fill="#1A1B1E" text-anchor="start">帖子得分（分）</text>
+  <text x="238" y="146" font-size="12.5" fill="#1A1B1E" text-anchor="end">主锚帖 50807594</text>
+  <text x="238" y="160" font-size="10.5" fill="#555555" text-anchor="end">12-08 官方 CI 公告</text>
+  <rect x="250" y="134" width="494.76" height="18" fill="#D55E00"/>
+  <text x="752.76" y="147" font-size="12" fill="#555555" text-anchor="start">798 / 346</text>
+  <text x="238" y="200" font-size="12.5" fill="#1A1B1E" text-anchor="end">升级帖 50825254</text>
+  <text x="238" y="214" font-size="10.5" fill="#555555" text-anchor="end">12-09 HCP Terraform 停服</text>
+  <rect x="250" y="188" width="267.84" height="18" fill="#D55E00"/>
+  <text x="525.84" y="201" font-size="12" fill="#555555" text-anchor="start">432 / 147（12:08 复测）</text>
+  <text x="238" y="254" font-size="12.5" fill="#1A1B1E" text-anchor="end">需求侧帖 50827884</text>
+  <text x="238" y="268" font-size="10.5" fill="#555555" text-anchor="end">12-09 报道下载激增</text>
+  <rect x="250" y="242" width="279" height="18" fill="#D55E00"/>
+  <text x="537" y="255" font-size="12" fill="#555555" text-anchor="start">450 / 161（12:08 复测）</text>
+  <text x="238" y="308" font-size="12.5" fill="#1A1B1E" text-anchor="end">TDF 自述帖 50810194</text>
+  <text x="238" y="322" font-size="10.5" fill="#555555" text-anchor="end">12-08 纪录数字博客</text>
+  <rect x="250" y="296" width="220.1" height="18" fill="#D55E00"/>
+  <text x="478.1" y="309" font-size="12" fill="#555555" text-anchor="start">355 / 97</text>
+  <rect x="920" y="134" width="14" height="14" fill="#D55E00"/>
+  <text x="942" y="146" font-size="12" fill="#555555" text-anchor="start">全部为本周帖（12-08 至 12-09）</text>
+  <text x="60" y="424" font-size="15" fill="#1A1B1E" font-weight="bold" text-anchor="start">b</text>
+  <text x="82" y="424" font-size="15" fill="#1A1B1E" text-anchor="start">出厂钢印的两本账：厂商自证发布物未改 × 用户用脚投票改投</text>
+  <rect x="60" y="446" width="510" height="132" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="80" y="472" font-size="14" fill="#1A1B1E" font-weight="bold" text-anchor="start">供给侧：厂商自有管道失守</text>
+  <text x="80" y="496" font-size="12" fill="#555555" text-anchor="start">HCSEC-2026-64：CI 系统 12-05 发现恶意活动</text>
+  <text x="80" y="518" font-size="12" fill="#555555" text-anchor="start">签名密钥清单仅为第三方或然句；12-09 HCP Terraform 停服</text>
+  <text x="80" y="544" font-size="12" fill="#1A1B1E" text-anchor="start">问题形态：这批工件还是不是厂商正品</text>
+  <rect x="630" y="446" width="510" height="132" fill="#D55E00"/>
+  <text x="650" y="472" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="start">需求侧：用户改投行动</text>
+  <text x="650" y="496" font-size="12" fill="#FFFFFF" text-anchor="start">TDF 自述月下载 11 月逼近 600 万，同比 +61.6%</text>
+  <text x="650" y="518" font-size="12" fill="#FFFFFF" text-anchor="start">捐赠 11 月超 22000 笔；HN 评论自述「正紧急退出客户」</text>
+  <text x="650" y="544" font-size="12" fill="#FFFFFF" text-anchor="start">问题形态：渠道身份还值不值得托付</text>
+  <line x1="572" y1="512" x2="620" y2="512" stroke="#1A1B1E" stroke-width="1.5"/>
+  <polygon points="620 512 610 507 610 517" fill="#1A1B1E"/>
+  <text x="60" y="600" font-size="11" fill="#555555" text-anchor="start">热度：Hacker News items API 全树递归口径；主锚与 TDF 帖为 2026-12-10 11:22 GMT+8 简报快照，两个复测行为交稿前同一脚本复拉（复测 2026-12-10 12:08 GMT+8）。</text>
+  <text x="60" y="620" font-size="11" fill="#555555" text-anchor="start">口径：「签名密钥被盗」为第三方研究与媒体转述层级，当事方公告未确认密钥外泄；TDF 曲线为基金会自述、无第三方复测；The Register 两链被反爬拦截按社区报告口径。</text>
+</svg>

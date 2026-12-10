@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="SimSun, Songti SC, serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="16" fill="#1A1B1E" text-anchor="start">八个帖、两本账：供给侧 4 帖 + 需求侧 1 帖 + 前导 3 帖；每个数标注实测时刻</text>
+  <text x="60" y="96" font-size="15" fill="#1A1B1E" font-weight="bold" text-anchor="start">热度账（分 / 全树评论，items API 全树递归，唯一 id 集合计数）</text>
+  <line x1="420" y1="118" x2="420" y2="470" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="540" y1="118" x2="540" y2="470" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="660" y1="118" x2="660" y2="470" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="780" y1="118" x2="780" y2="470" stroke="#D9D9D9" stroke-width="0.5"/>
+  <line x1="300" y1="470" x2="780" y2="470" stroke="#1A1B1E" stroke-width="0.75"/>
+  <line x1="300" y1="470" x2="300" y2="474" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="300" y="492" font-size="12.5" fill="#555555" text-anchor="middle">0</text>
+  <line x1="420" y1="470" x2="420" y2="474" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="420" y="492" font-size="12.5" fill="#555555" text-anchor="middle">200</text>
+  <line x1="540" y1="470" x2="540" y2="474" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="540" y="492" font-size="12.5" fill="#555555" text-anchor="middle">400</text>
+  <line x1="660" y1="470" x2="660" y2="474" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="660" y="492" font-size="12.5" fill="#555555" text-anchor="middle">600</text>
+  <line x1="780" y1="470" x2="780" y2="474" stroke="#1A1B1E" stroke-width="0.75"/>
+  <text x="780" y="492" font-size="12.5" fill="#555555" text-anchor="middle">800</text>
+  <text x="300" y="514" font-size="14" fill="#1A1B1E" text-anchor="start">帖子得分（分）</text>
+  <text x="288" y="136" font-size="12" fill="#1A1B1E" text-anchor="end">主锚帖 50807594</text>
+  <text x="288" y="150" font-size="10" fill="#555555" text-anchor="end">12-08 官方 CI 公告</text>
+  <rect x="300" y="124" width="478.8" height="16" fill="#D55E00"/>
+  <text x="786.8" y="136" font-size="11" fill="#555555" text-anchor="start">798 / 346（11:22 快照）</text>
+  <text x="288" y="180" font-size="12" fill="#1A1B1E" text-anchor="end">需求侧帖 50827884</text>
+  <text x="288" y="194" font-size="10" fill="#555555" text-anchor="end">12-09 Register 报道</text>
+  <rect x="300" y="168" width="270" height="16" fill="#D55E00"/>
+  <text x="578" y="180" font-size="11" fill="#555555" text-anchor="start">450 / 161（12:08 复测）</text>
+  <text x="288" y="224" font-size="12" fill="#1A1B1E" text-anchor="end">升级帖 50825254</text>
+  <text x="288" y="238" font-size="10" fill="#555555" text-anchor="end">12-09 未授权访问+停服</text>
+  <rect x="300" y="212" width="259.2" height="16" fill="#D55E00"/>
+  <text x="567.2" y="224" font-size="11" fill="#555555" text-anchor="start">432 / 147（12:08 复测）</text>
+  <text x="288" y="268" font-size="12" fill="#1A1B1E" text-anchor="end">TDF 自述帖 50810194</text>
+  <text x="288" y="282" font-size="10" fill="#555555" text-anchor="end">12-08 纪录博客</text>
+  <rect x="300" y="256" width="213" height="16" fill="#D55E00"/>
+  <text x="521" y="268" font-size="11" fill="#555555" text-anchor="start">355 / 97（11:22 快照）</text>
+  <text x="288" y="312" font-size="12" fill="#1A1B1E" text-anchor="end">前导 Aikido 50793412</text>
+  <text x="288" y="326" font-size="10" fill="#555555" text-anchor="end">12-07 窗口边缘前导</text>
+  <rect x="300" y="300" width="56.4" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="364.4" y="312" font-size="11" fill="#555555" text-anchor="start">94 / 6（11:22 快照）</text>
+  <text x="288" y="356" font-size="12" fill="#1A1B1E" text-anchor="end">前导 status 50824594</text>
+  <text x="288" y="370" font-size="10" fill="#555555" text-anchor="end">12-09 status 事件帖</text>
+  <rect x="300" y="344" width="26.4" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="334.4" y="356" font-size="11" fill="#555555" text-anchor="start">44 / 2（11:22 快照）</text>
+  <text x="288" y="400" font-size="12" fill="#1A1B1E" text-anchor="end">前导 Register 50796275</text>
+  <text x="288" y="414" font-size="10" fill="#555555" text-anchor="end">12-07 窗口边缘前导</text>
+  <rect x="300" y="388" width="13.2" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="321.2" y="400" font-size="11" fill="#555555" text-anchor="start">22 / 3（11:22 快照）</text>
+  <text x="288" y="444" font-size="12" fill="#1A1B1E" text-anchor="end">前导 Infosecurity 50802140</text>
+  <text x="288" y="458" font-size="10" fill="#555555" text-anchor="end">12-07 窗口边缘前导</text>
+  <rect x="300" y="432" width="7.2" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="315.2" y="444" font-size="11" fill="#555555" text-anchor="start">12 / 2（11:22 快照）</text>
+  <rect x="820" y="118" width="14" height="14" fill="#D55E00"/>
+  <text x="842" y="130" font-size="12" fill="#555555" text-anchor="start">本周主力帖（12-08 起）</text>
+  <rect x="820" y="142" width="14" height="14" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="842" y="154" font-size="12" fill="#555555" text-anchor="start">12-07 窗口边缘前导</text>
+  <text x="60" y="592" font-size="11" fill="#555555" text-anchor="start">派生统计：HashiCorp 供给侧家族 13 帖（12-07 至 12-10，objectID 去重）合计 1426 分 / 505 评（简报脚本 11:22 复跑在案）；其中 12-08 及以后新建同题帖 6 帖——72 小时内冲榜 6 次。</text>
+  <text x="60" y="612" font-size="11" fill="#555555" text-anchor="start">复测：交稿前用简报 §2 命令形复拉（2026-12-10 12:08:35 GMT+8），50825254 由 424/146 涨至 432/147、50827884 由 432/154 涨至 450/161，其余六帖零漂移；前导帖一律标注 12-07 窗口边缘前导。</text>
+</svg>
