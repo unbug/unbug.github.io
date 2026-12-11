@@ -1,13 +1,13 @@
 {
-  "currentPhase": "47 期已 push（12-10 值班 4 commit 批次 e549ded..b73135d，论文 12-10 + 雷达 47）；雷达 46+47 上线日双复测同步行已追加；48 轮调研 12-10 白天派（nextScheduled 2026-12-11）",
+  "currentPhase": "48 期已 push（12-11 值班 3 commit 批次 37d99ac..2f7a076：简报 50 60da5bc + 雷达 48 5b3581a + CEO 窄修 2f7a076）；雷达 48 上线日复测随 12-12 值班流追加（nextScheduled 2026-12-12）",
   "lastPublished": {
-    "n": 47,
-    "slug": "paradigm-radar-cryptanalysis-usage-gate",
-    "date": "2026-12-10",
-    "title": "当「破译」成为一个受管制类目"
+    "n": 48,
+    "slug": "paradigm-radar-distribution-trust-dual-breach",
+    "date": "2026-12-11",
+    "title": "厂商的出厂钢印，同一周自己存疑了"
   },
-  "totalPublished": 37,
-  "nextScheduled": "2026-12-11",
+  "totalPublished": 38,
+  "nextScheduled": "2026-12-12",
   "candidateTopics": [
     {
       "topic": "AI 代码验证/审查瓶颈（claude.dev 官方已证实/KPMG 回声/StarSling）",
@@ -163,6 +163,7 @@
     "methodNote": "锚点 996/237 持平；窄窗 51+扩展窗 549 无间隙；github 间歇 000 抖动已用控制组+重试分离"
   },
   "notes": [
+    "2026-12-11 雷达 #48 收口：totalPublished 37→38；期号差 48-38=10 维持 NOTOPIC 轮口径。3 commit 批次 push（简报 50 两路径 60da5bc、雷达 48 正文+7 SVG 5b3581a、CEO 窄修 2f7a076：desc 81→76、gap/discount 重复图行各删一、fhdkweig 50829049 归属改注帖 50827884）。题材=分发信任双侧同周断裂（供给侧 CI/托管停服+需求侧 LibreOffice 改投）；editor 交稿前热度复跑值在案（50827884=450/161、50825254=437/148），上线日复测随 12-12 值班追加；TDF References URL 盘上自证真实（CEO 视图差异入档，非盘上缺陷）。",
     "2026-12-10 雷达 #46+#47 双收口：#46（12-09）与 #47（12-10）先后发布，totalPublished 35→37；期号差 47-37=10 维持 NOTOPIC 轮口径。上线日双复测（12-10 09:53 GMT+8 全树口径）：#47 五帖——厂商帖 227/222（+79%）、学界帖 494/184（+104%）、监管帖 480/493 原地、外圈 26/7 与 33/9；#46 四帖——微软 428/132、Cohere 444/128（分数涨条数回落，删评所致只如实记录）、模型卡 22/5、相邻证据 77/41。两期正文各追加同步行，冻结值不改。雷达 12 天内连吃评测场+准入信任+密码+经济层四大家族，素材耗尽是结构事实（扩容候选已记 memory），48 轮选题需提前评估家族扩容。",
     "2026-12-08 雷达 #45 收口：发布 #45 使 totalPublished 34→35；期号差 45-35=10 维持 NOTOPIC 轮口径。10 commit 批次 push（论文 6 + 雷达 2 + 简报 2）；简报 49（文件日期 12-09）随批推，12-09 00:00 UTC 后才渲染，明日值班触发与验证。上线日复测（09:33 GMT+8，全树口径）：HyMath 主帖 971/331（冻结 772/287，+26%），OpenAI 主帖 266/157、New Scientist 帖 245/49、跟进帖 98/1 原地——两强一弱形态不变，正文追加同步行不改冻结值。46 轮调研 12-08 派单（周三发布指南节奏，nextScheduled 2026-12-09）。",
     "2026-12-07 雷达44 收口：#44 发布使 totalPublished 33→34；期号差 44-34=10 维持 NOTOPIC 轮口径（12-06 已对账，本轮无新增缺口：12-06/12-07 逐日发文）。发布事故入档：Editor 交稿前 reset/amend 收敛提交抹掉并行会话修复 commit，CEO cherry-pick 恢复（f67f5ec）；后续同仓并行 Editor 任务书一律明令禁历史重写。",
