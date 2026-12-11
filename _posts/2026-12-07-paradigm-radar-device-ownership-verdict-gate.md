@@ -8,8 +8,11 @@ image_alt: "封面：上段为本周四条同轴独立行动的 HN 热度柱状�
 tags: [device-ownership, attestation, play-integrity, tailscale, platform-gatekeeping]
 description: "同一周内苹果权限闸门改名、加州人工客服法案推进、二手路由器出厂仍绑前卖家尾网密钥；设备能否使用，正由验签结果、权限闸门与残留密钥这类机制决定，而不是条款文字。"
 ---
+设备所有权的执行层，正从 EULA 条款文字迁移到验签结果、权限改名与出厂密钥残留：Google Play Integrity 锁死替代系统的条目冲上 HN 主锚 `818` 分，同周苹果改名老权限、加州推进人工客服法案、二手路由器出厂仍绑前卖家网络。
 
-`2026-12-05`，一篇来自 Consumer Rights Wiki 的条目「Google Play Integrity locks out alternative operating systems」冲上 Hacker News 主锚，对应 HN 帖子 `50770970`（题内英文为原文），实测 `2026-12-06`（终版复跑 `12:55` GMT+8，下同）为 **818 分 / 全树 424 条评论**；`424` 条评论里有 `81` 条提到 bank（`43` 条提到 Graphene、`39` 条提到 attestation）。同一周还有四个互不隶属的主体各自动了手：苹果在 macOS 27.3 把老权限改名成新闸门，加州推进要求企业开放人工客服通道的法案（HN 帖 `50771319`，实测 `2026-12-06` 为 `652` 分 / 全树 `387`，社区报告口径），巴西监管机构就 YouTube 假 AI 医生向 Google 开单（HN 帖 `50777949`，实测 `175` 分 / 全树 `68`），一名独立研究者买到一台二手 5G 路由器，发现它出厂就注册在前卖家的 Tailscale 网络里（HN 帖 `50772179`，实测 `226` 分 / 全树 `112`）。
+`2026-12-05`，一篇来自 Consumer Rights Wiki 的条目「Google Play Integrity locks out alternative operating systems」冲上 Hacker News 主锚，对应 HN 帖子 `50770970`（题内英文为原文），实测 `2026-12-06`（终版复跑 `12:55` GMT+8，下同）为 **818 分 / 全树 424 条评论**；`424` 条评论里有 `81` 条提到 bank（`43` 条提到 Graphene、`39` 条提到 attestation）。
+
+同一周还有四个互不隶属的主体各自动了手：苹果在 macOS 27.3 把老权限改名成新闸门，加州推进要求企业开放人工客服通道的法案（HN 帖 `50771319`，实测 `2026-12-06` 为 `652` 分 / 全树 `387`，社区报告口径），巴西监管机构就 YouTube 假 AI 医生向 Google 开单（HN 帖 `50777949`，实测 `175` 分 / 全树 `68`），一名独立研究者买到一台二手 5G 路由器，发现它出厂就注册在前卖家的 Tailscale 网络里（HN 帖 `50772179`，实测 `226` 分 / 全树 `112`）。
 
 把这条轴上五件事串起来的不是「哪家大厂又作恶」，而是一个机制层位移：你的设备能不能用某个 app、能不能退出某项服务，正从 EULA 条款文字迁移到密码学验签结果（verdicts）、权限闸门、出厂信任残留这些看不见的执行层。条款还可以谈判、可以仲裁，闸门只在毫秒级返回一个通过或不通过。本文把这五条同周证据和一条跨月链条逐条摆开，再摆出五条反方与折扣，最后给你五个今天就能做的自查动作。
 
@@ -41,7 +44,7 @@ description: "同一周内苹果权限闸门改名、加州人工客服法案推
 
 - `2026-10-22`：德国官方 EUDI 数字身份钱包安卓仓（de-eudi-wallet-android，实测 `39` stars、仓创建于 `2026-08-17`）开出 issue `#6`，标题逐字「[Feature Request]: Support GrapheneOS by accepting its published SELF_SIGNED verified boot keys」——政府身份软件的实际准入清单里，Google 认可成了默认门槛，社区请求放行官方签名密钥之外的启动链。
 - `2026-11-06`：荷兰 ASN Bank 封锁非 Google Android（含 GrapheneOS），HN 帖 `50390124` 实测 `660` 分 / 全树 `441`（背景锚，窗口外）。
-- `2026-11-20`：GrapheneOS 公开指控谷歌向 OEM 施压（逐字）：「Google is sabotaging their OEM partners by making a growing number of features and updates exclusive to Pixels. At the same time, Google is trying to convince OEM partners not to support GrapheneOS or even bootloader unlocking. They're also trying to harm GrapheneOS directly.」同日报道来自 Android Authority（原文英文，标题逐字「GrapheneOS claims Google is now waging war against it, could lock Pixel bootloader」）。
+- `2026-11-20`：GrapheneOS 公开指控谷歌向 OEM 施压（逐字，出自 GrapheneOS 官方 Mastodon[links-34]）：「Google is sabotaging their OEM partners by making a growing number of features and updates exclusive to Pixels. At the same time, Google is trying to convince OEM partners not to support GrapheneOS or even bootloader unlocking. They're also trying to harm GrapheneOS directly.」同日报道来自 Android Authority（原文英文，标题逐字「GrapheneOS claims Google is now waging war against it, could lock Pixel bootloader」）。
 - `2026-11-29`：PrivSec 社区跟踪仓出现 ASUS 对 previously free bootloader unlocking tool 开始收费的 wiki 条目编辑。
 - `2026-12-02`：GrapheneOS 抱怨谷歌拖延 GPLv2 内核源码义务；同窗 PrivSec 跟踪仓社区报障开始密集。
 - `2026-12-05`：wiki 新条目冲上 HN 主锚，叙事固化完成。
@@ -147,6 +150,7 @@ GitHub 侧：PrivSec-dev/banking-apps-compat-report 跟踪仓（仓描述逐字�
 - [站内：AI 把密码学的保密优势抽干了（切割线联动）][links-31]
 - [站内：GPU 的能力分配第一次有了可审计替代层（切割线联动）][links-32]
 - [站内：Agent 订阅按壳与身份重新计价：4 倍燃烧与全账号爆炸半径（切割线联动）][links-33]
+- [GrapheneOS 官方 Mastodon 帖（11-20 指控声明原文，发布于 2026-11-19 UTC）][links-34]
 - [站内：不可见干预的信任清算：模型、能力包与服务器三层同时摊牌（切割线联动）][links-35]
 
 

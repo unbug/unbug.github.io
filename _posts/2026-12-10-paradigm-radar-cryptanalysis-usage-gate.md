@@ -8,8 +8,13 @@ image_alt: "封面：a 面板为本窗五帖热度条形（路透 NSA 权衡帖 
 tags: [AI, AI-Agent, cryptanalysis, usage-policy, ai-governance]
 description: "Anthropic 把禁止破译密码写进使用政策并在三个在售模型上线防护：谁能用大模型做密码研究，第一次成为由厂商类目定义的准入问题。"
 ---
+Anthropic 把「开发破解广泛使用密码的新方法」写进 Usage Policy 并在三个在售模型上线防护，美国国家安全局（NSA）同窗权衡对 AI 辅助密码研究设限——**「谁能用大模型做密码研究」第一次成为由厂商类目（`cryptanalysis`）定义的公共准入问题。**
 
-`2026-12-06` 到 `12-08` 的约 `72` 小时里，四个互不隶属的主体各自把「谁能用大模型做密码研究」这件事往同一个方向挪了一步：监管侧，Hacker News 主帖 `50787397`（标题逐字「NSA weighing restrictions on AI-powered cryptography work」）报道美国国家安全局（NSA）在权衡对 AI 辅助密码研究工作设限；厂商侧，Anthropic 在 `claude.com` 变更日志发文（标题逐字「Updates to our Usage Policy and cyber safeguards for cryptanalysis」），把「开发破解广泛使用密码的新方法」写进 Usage Policy，并称防护已在三个在售模型上线；学界侧，密歇根大学（University of Michigan）EECS 学者 Paul Grubbs 发文警告「The NSA could win the next Crypto War without firing a shot, all in the name of AI safety.」；媒体与社区侧，CNBC 与 X 转发帖跟进，厂商帖评论区当场开始检索绕开防护的开权重替代品。四个动作共同指向：**「谁能用大模型做密码研究」第一次成为由厂商类目（`cryptanalysis`）定义的公共准入问题，而准入权、裁定权、申诉权第一次同框出现在一份厂商单方面文本里。**这一期写的是「研究秘密的权限先被划走了」：与 `12-06` 那期[《AI 把密码学的保密优势抽干了》]({{ site.baseurl }}/paradigm-radar-nobs-assumption-drained/)同素材不同轴，那期写「秘密守不住了」（NSA 公告与时间表改写作废保密假设），本期只盯用途限制本身，不重述 NSA 公告内容，也不碰后量子密码（PQC）迁移叙事。
+`2026-12-06` 到 `12-08` 的约 `72` 小时里，四个互不隶属的主体各自把「谁能用大模型做密码研究」这件事往同一个方向挪了一步：监管侧，Hacker News 主帖 `50787397`（标题逐字「NSA weighing restrictions on AI-powered cryptography work」）报道美国国家安全局（NSA）在权衡对 AI 辅助密码研究工作设限；厂商侧，Anthropic 在 `claude.com` 变更日志发文（标题逐字「Updates to our Usage Policy and cyber safeguards for cryptanalysis」），把「开发破解广泛使用密码的新方法」写进 Usage Policy，并称防护已在三个在售模型上线；学界侧，密歇根大学（University of Michigan）EECS 学者 Paul Grubbs 发文警告「The NSA could win the next Crypto War without firing a shot, all in the name of AI safety.」；媒体与社区侧，CNBC 与 X 转发帖跟进，厂商帖评论区当场开始检索绕开防护的开权重替代品。
+
+四个动作共同指向：**准入权、裁定权、申诉权第一次同框出现在一份厂商单方面文本里。**
+
+这一期写的是「研究秘密的权限先被划走了」：与 `12-06` 那期[《AI 把密码学的保密优势抽干了》]({{ site.baseurl }}/paradigm-radar-nobs-assumption-drained/)同素材不同轴，那期写「秘密守不住了」（NSA 公告与时间表改写作废保密假设），本期只盯用途限制本身，不重述 NSA 公告内容，也不碰后量子密码（PQC）迁移叙事。
 
 ![封面：本窗五帖热度与新旧权限卡对照；热度为 Hacker News items API 全树递归口径，终版快照实测 2026-12-09 11:24 GMT+8]({{ site.baseurl }}/assets/images/paradigm-radar-cryptanalysis-usage-gate-cover.svg)
 

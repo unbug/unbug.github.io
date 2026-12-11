@@ -7,8 +7,9 @@ image: assets/images/innovation-brief-takedown-countdown-link-lifetime.svg
 tags: [link-rot, web-archiving, takedown, trademarks, solo-dev]
 description: "Arm 要求个人文档站 12 月 4 日关闭，HN 实测 1191 分、评论 296 条。期限过了页面仍在线，帖内免费镜像已 410。链接不死生意两周上线。"
 ---
+替链接存续负责，是两周能上线的小生意：Arm 要求关闭的个人文档站过了期限仍在线，帖内热答交付的免费镜像反而已经 410——依赖它的人，链接先死了。
 
-Hacker News 热帖 `50617499`《Per Arm's request, this site will be discontinued on 4 December 2026 :(》指向 Jon Palmisciano 的个人文档站 arm.jonpalmisc.com：Arm 要求它在 2026-12-04 前关闭。实测 2026-12-06 期限已过 2 天、站点仍在线，帖内热答交付的免费镜像反而已经 410——依赖它的人，链接先死了。替链接存续负责，是两周能上线的小生意。
+Hacker News 热帖 `50617499`《Per Arm's request, this site will be discontinued on 4 December 2026 :(》指向 Jon Palmisciano 的个人文档站 arm.jonpalmisc.com：Arm 要求它在 2026-12-04 前关闭。实测 2026-12-06 期限已过 2 天、站点仍在线，帖内热答交付的免费镜像反而已经 410。
 
 ## 信与架：证据先摆上桌
 

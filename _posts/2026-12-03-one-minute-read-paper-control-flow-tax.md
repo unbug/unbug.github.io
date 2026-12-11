@@ -6,7 +6,7 @@ categories: [AI, OneMinuteRead]
 image: assets/images/one-minute-read-paper-control-flow-tax.svg
 image_alt: "封面：左为 D01 基准成本构成（控制占 42.5%），右为两种改法的整程降幅对比（全路由降 49.6% 对比只换门降 1.8%）"
 tags: [ai-agents, cost-optimization, agent-evaluation, llm-inference]
-description: "Talkdesk 论文实测 480 次 agent 运行：一次文档工作流里做决定这一步就占掉基准成本 42.5%，换成专用决策模型后整程成本降 49.6%；只换一个便宜小门，整程只降 1.8%。"
+description: "Talkdesk 实测 480 次 agent 运行：决定这一步占掉基准成本 42.5%，换成专用决策模型成本降 49.6%；只换便宜小门只降 1.8%。"
 ---
 
 Talkdesk 论文[《The Control-Flow Tax》][paper1-url]实测 `480` 次运行：agent 光做决定就烧钱，一次文档工作流里做决定就占掉基准成本 `42.5%`。

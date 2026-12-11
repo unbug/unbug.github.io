@@ -6,10 +6,11 @@ categories: [AI, InnovationBrief]
 image: assets/images/innovation-brief-purchases-reclaimed-from-cloud.svg
 image_alt: "上：主锚帖 50747415 为 297 分、全树评论 214 条（实测 2026-12-04 10:08 GMT+8）；中：同周同族——Backblaze 帖 377 分、YouTube 对抗工具帖 559 分；下：对抗工具仓库 11 天 350 星（GitHub API 实测 2026-12-04 10:0x GMT+8）；结论：到期体检与元数据外壳起步远低于 2 万元，1 人 4 周内可交付，本期专利面为空白、零公开号"
 tags: [SoftwareLicensing, DigitalOwnership, Subscription, DataPrivacy, IndieHacker]
-description: "Adobe 官方页只承诺停止支持，经销商邮件却写明买断许可 2026 年 12 月 1 日到期失效；同周备份厂商交出文件名、用户自写反制工具，到期体检成了小生意。"
+description: "Adobe 官方页只承诺停止支持，经销商邮件却写明买断许可 12 月 1 日到期失效；同周备份厂商交出文件名、用户自写反制工具，到期体检成了小生意。"
 ---
+你买的东西，厂商正在从云上收回去：官方页只说停止支持，经销商邮件却写明许可到期失效；同周备份厂商交出文件名，用户自写工具对抗平台。
 
-Hacker News 帖 `50747415`《Adobe Acrobat Pro 2020 perpetual license no longer supported》`297` 分、全树评论 `214` 条（items API 全树口径，实测 2026-12-04 10:08 GMT+8）。你买的东西，厂商正在从云上收回去：官方页只说停止支持，经销商邮件却写明许可到期失效；同周备份厂商交出文件名，用户自写工具对抗平台。
+Hacker News 帖 `50747415`《Adobe Acrobat Pro 2020 perpetual license no longer supported》`297` 分、全树评论 `214` 条（items API 全树口径，实测 2026-12-04 10:08 GMT+8）。
 
 ![云端收权同周三事件信息图]({{ site.baseurl }}/assets/images/innovation-brief-purchases-reclaimed-from-cloud.svg)
 
