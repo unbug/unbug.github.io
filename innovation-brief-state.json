@@ -1,14 +1,14 @@
 {
-  "currentPhase": "49 期已 push（12-09 文件日期，随 09:3x 七 commit 批次 4278341..618d3cf）并于 12-09 10:05 GMT+8 ALL-LIVE-DONE（12 URL 全 200+llms 三命中）；49 期非专利赛道（GCP spend cap 厂商文档题材，零公开号），coveredPatentFamilies 维持不变",
+  "currentPhase": "50 期已 push（12-11 文件日期，随 12-11 值班三 commit 批次 37d99ac..2f7a076 中 60da5bc），验证循环后台跑中；50 期非专利赛道（厂商封禁 AI 智能体订票题材，零公开号），coveredPatentFamilies 维持不变",
   "lastPublished": {
-    "n": 49,
-    "slug": "innovation-brief-spend-cap-gatekeeper",
-    "date": "2026-12-09",
-    "title": "封顶开关放出来了，没人替你把闸门接上",
+    "n": 50,
+    "slug": "innovation-brief-agent-booking-channel-check",
+    "date": "2026-12-11",
+    "title": "厂商封禁 AI 智能体订票，授权出票口成了接单位",
     "patents": []
   },
-  "totalPublished": 49,
-  "nextScheduled": "2026-12-11",
+  "totalPublished": 50,
+  "nextScheduled": "2026-12-12",
   "coveredPatentFamilies": [
     "AU2022273947",
     "AU2026906209A0",
@@ -230,8 +230,8 @@
       ]
     }
   ],
-  "lastPublishedUrl": "/innovation-brief-spend-cap-gatekeeper/",
-  "lastPublishedVerifiedAt": "2026-12-09 10:05 GMT+8",
+  "lastPublishedUrl": "/innovation-brief-agent-booking-channel-check/",
+  "lastPublishedVerifiedAt": "待 12-11 值班验证循环回值",
   "verification": {
     "brief4": {
       "url": "https://unbug.github.io/innovation-brief-prd-gen-patents/",
@@ -321,6 +321,7 @@
     ]
   },
   "notes": [
+    "2026-12-11：简报 #50 push（厂商封禁 AI 智能体订票，授权出票口题材，非专利赛道零公开号；渠道计数用 31 实测口径、「45 条」降级口径禁用；事件时标 11-11+热度时标 12-10 实测；CEO 亲审零退回，CBS 原文字节同值 636152B；9 组评论三元组全 HIT）。上线验证随 12-11 值班循环回值后补登。",
     "2026-10-17：10-16 发布的文档抽取授权潮稿原以独立栏目发布（栏目归属错误，Unbug 指出），已并栏为简报 #22（标题加栏目前缀、categories 改 InnovationBrief、文件与 SVG 更名、旧 URL 留跳转页）。原排期 10-21 轮次顺延编号为 #23。",
     "2026-10-18：简报 #23 发布（会议纪要本地化部署：Zoom US12647532B2/US12664798B2/US20260211885A1 + Microsoft EP4162488B1，全部详情页核验）。b1 agent 物理动作回执线索本轮 GP 三轮字面检索无大厂簇（仅个人申请人），判死不复活；a1 维持降级。GP XHR query 端点本轮再次限流（两次 Sorry），详情页 HTML 不受影响——取证走详情页的策略有效。",
     "2026-10-18 00:4x：昨夜后台探测出现混合证据——同一 XHR 端点一发返回真 JSON（total_num_results=42，即检索恢复可用）、另发仍是拦截页；00:4x 手探又回 404。判定=出口 IP 间歇性解封，非稳定可用。#23（10-21）策略照预案：开工先单发探 xhr/result 活性，命中即用，间隔 >=60s；仍不通走 FPO/降级框架。",
