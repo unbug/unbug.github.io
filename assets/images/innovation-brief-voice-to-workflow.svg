@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="SimSun, Songti SC, serif">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">一开口，鼠标自己动了</text>
+  <text x="60" y="96" font-size="18" fill="#555555">Skydive 2026-12-14 发布（厂商自述）；主锚帖 50895017 实测 1689 分、全树 1548 条评论（2026-12-17 10:11，items API 全树唯一 id 口径）</text>
+
+  <text x="60" y="140" font-size="22" font-weight="bold" fill="#1A1B1E">专利信号：治理界面已被占 claim</text>
+  <rect x="60" y="156" width="540" height="88" rx="4" fill="#D9D9D9"/>
+  <text x="76" y="182" font-size="17" font-weight="bold" fill="#1A1B1E">US12693890B2 · 公开日 2026-07-28</text>
+  <text x="76" y="206" font-size="15" fill="#555555">受让人 Verizon Patent and Licensing Inc（详情页 meta 逐字）</text>
+  <text x="76" y="228" font-size="15" fill="#555555">优先权 2021-05-31 印度临时申请，2026 年才公开</text>
+  <rect x="620" y="156" width="520" height="88" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="636" y="182" font-size="17" font-weight="bold" fill="#1A1B1E">claim：数字自动化生命周期治理</text>
+  <text x="636" y="206" font-size="15" fill="#555555">接收请求、判定自动化类型、取回工作流、管理生命周期</text>
+  <text x="636" y="228" font-size="15" fill="#555555">只登记信号，页面不点名任何产品，不作厂商动作因果</text>
+
+  <text x="60" y="288" font-size="22" font-weight="bold" fill="#1A1B1E">技术趋势：语音成为输入界面，中间是一层同传</text>
+  <rect x="60" y="304" width="210" height="64" rx="4" fill="#1A1B1E"/>
+  <text x="80" y="330" font-size="17" font-weight="bold" fill="#FFFFFF">语音指令</text>
+  <text x="80" y="352" font-size="14" fill="#D9D9D9">开口说下一步</text>
+  <polygon points="286 324 286 356 316 340" fill="#555555"/>
+  <rect x="332" y="304" width="330" height="64" rx="4" fill="#D55E00"/>
+  <text x="352" y="330" font-size="17" font-weight="bold" fill="#FFFFFF">同传层：一句话工作流</text>
+  <text x="352" y="352" font-size="14" fill="#FFFFFF">把重复笨活翻成可稳定执行的指令脚本</text>
+  <polygon points="678 324 678 356 708 340" fill="#555555"/>
+  <rect x="724" y="304" width="240" height="64" rx="4" fill="#D9D9D9"/>
+  <text x="744" y="330" font-size="17" font-weight="bold" fill="#1A1B1E">无 API 老软件</text>
+  <text x="744" y="352" font-size="14" fill="#555555">鼠标自己动了</text>
+  <rect x="984" y="304" width="156" height="64" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="1000" y="328" font-size="14" font-weight="bold" fill="#1A1B1E">工时配额（自述）</text>
+  <text x="1000" y="348" font-size="13" fill="#555555">Pro 100 每周 5 小时</text>
+  <text x="1000" y="364" font-size="13" fill="#555555">Pro 500 每周 25 小时</text>
+  <text x="60" y="400" font-size="16" fill="#555555">主锚树关键词账（分母 1474 条，2026-12-17 09:48 口径）：privacy 72 · job 52 · hour 34 · trust 22 · rpa 5</text>
+
+  <text x="60" y="444" font-size="22" font-weight="bold" fill="#1A1B1E">落地机会与创业发现：雇主付钱的翻译活</text>
+  <rect x="60" y="460" width="360" height="76" rx="4" fill="#D9D9D9"/>
+  <text x="76" y="486" font-size="17" font-weight="bold" fill="#1A1B1E">工作流盘点 runbook</text>
+  <text x="76" y="508" font-size="14" fill="#555555">访谈员工、盘点重复任务、按工时配额</text>
+  <text x="76" y="526" font-size="14" fill="#555555">折算每周省几小时、值多少钱</text>
+  <rect x="440" y="460" width="360" height="76" rx="4" fill="#D9D9D9"/>
+  <text x="456" y="486" font-size="17" font-weight="bold" fill="#1A1B1E">RPA 老自动化迁移</text>
+  <text x="456" y="508" font-size="14" fill="#555555">老 RPA 脚本资产翻成语音会话工作流</text>
+  <text x="456" y="526" font-size="14" fill="#555555">首批客户：买了 RPA 没用好的中小团队</text>
+  <rect x="820" y="460" width="320" height="76" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="836" y="486" font-size="17" font-weight="bold" fill="#1A1B1E">谁付钱</text>
+  <text x="836" y="508" font-size="14" fill="#555555">Business Premium 席位的雇主</text>
+  <text x="836" y="526" font-size="14" fill="#555555">与高薪个人，不是点鼠标的终端用户</text>
+
+  <text x="60" y="576" font-size="20" font-weight="bold" fill="#D55E00">一人 2-4 周、服务器加域名量级起步；风险：暂仅 macOS，部分客户不把电脑交给云端</text>
+  <text x="60" y="608" font-size="15" fill="#555555">切割：批准层管能不能做，翻译层管怎么把活做成；闸门管账单，本期管工时</text>
+</svg>
