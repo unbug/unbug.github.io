@@ -4,7 +4,7 @@ title: AI 范式雷达：《下载一个模型，先登记你是谁》
 author: unbug
 categories: [AI, ParadigmRadar, Security]
 image: assets/images/paradigm-radar-open-weight-identity-registration-cover.svg
-image_alt: "封面：左侧是客栈门厅的登记簿场景——法案要求平台在放行下载前登记下载者的姓名、国家、单位与经核验邮箱和电话；右侧是绕过登记簿、用户之间直接递出钥匙的 P2P 通道。五色色板，衬线字体，图中无白名单外数字。"
+image_alt: "封面：左侧是客栈门厅的登记簿场景——法案要求平台在放行下载前登记下载者的姓名、国家、单位与经核验邮箱和电话；右侧是绕过登记簿、用户之间直接递出钥匙的 P2P 通道。五色色板，无衬线字体，图中无白名单外数字。"
 tags: [AI, open-weight, supply-chain-security, regulation, P2P]
 description: "微软主张给开放权重包 KYC，TRACE Act 把身份登记写进联邦法案，社区用 P2P 规范与公开信反制——模型权重的获取规则正换成平台先知道你是谁。"
 ---
@@ -27,7 +27,7 @@ description: "微软主张给开放权重包 KYC，TRACE Act 把身份登记写�
 
 ## 热度账：14 个帖子，一个口径
 
-热度口径全文只用一个：Hacker News items API，`children` 全树递归、`str(id)` 入唯一集合计数（复测命令形：`curl -s https://hn.algolia.com/api/v1/items/<id>`）；同一篇只用这一口径，不与 search 端点混用。本文引用的 14 个帖子全部在交稿前复跑，复测时刻 `2026-12-17 10:32` GMT+8，脚本与输出在研究员存档 `raw-1218r/` 同目录可重跑。
+热度口径全文只用一个：Hacker News items API，`children` 全树递归、`str(id)` 入唯一集合计数（复测命令形：`curl -s https://hn.algolia.com/api/v1/items/<id>`）；同一篇只用这一口径，不与 search 端点混用。本文引用的 14 个帖子全部在交稿前复跑，复测时刻 `2026-12-17 10:32` GMT+8，研究员脚本与运行输出在案。
 
 窗内 9 帖（发帖时刻按 UTC 标注）：OIF 公开信 `50913048` `1168` 分 / 全树 `381` 评（`12-16 00:36`）；OSAI campaign `50892409` `560` 分 / `121` 评（`12-14 16:32`）；pirateface 规范 `50876782` `325` 分 / `37` 评（`12-13 14:26`）；3M 开放权重模型拆解 `50893372` `94` 分 / `20` 评（`12-14 17:23`，背景素材不入证据链）；WaPo 评论版 `50902547` `19` 分 / `0` 评；Fortune 的 Smith 访谈帖 `50877423` `10` 分 / `13` 评（`12-13 15:18`，仅链接口径）；Tell Congress 转发帖 `50911093` `6` 分 / `1` 评；ID Tech 报道转发帖 `50909250` `2` 分 / `0` 评；techstrong 分析 `50896884` `1` 分 / `0` 评。
 
@@ -102,7 +102,7 @@ description: "微软主张给开放权重包 KYC，TRACE Act 把身份登记写�
 
 ## 生态层与边界：同日建仓、既有暗线、与上一期的不同
 
-GitHub 生态层实测（`2026-12-17 09:50` 到 `09:55` GMT+8，CEO `10:2x` 线上复测一致）给两条日期证据与一条零命中备案：
+GitHub 生态层实测（`2026-12-17 09:50` 到 `09:55` GMT+8，线上复测一致）给两条日期证据与一条零命中备案：
 
 - `weightfieldlabs/weightsentry`：仅 `3` 星，但建仓时间 `2026-12-09T00:40:03Z`——与 TRACE Act 提出同日。描述逐字「Fail-closed supply-chain security gate for local AI models: GGUF, safetensors, pickle, chat templates, trust ledger.」。此仓只作「立法同日建仓」的日期证据，`3` 星不得冒充热度。
 - 同名旧仓 `ZhangYangyi03/weightsentry`（`0` 星，`2026-10-20` 建仓）先于波存在——权重文件供应链审查是既有暗线，TRACE 是显性化触发。

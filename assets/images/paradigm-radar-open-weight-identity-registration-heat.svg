@@ -1,55 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif">
-  <rect x="0" y="0" width="1200" height="780" fill="#FFFFFF"/>
-  <text x="60" y="52" font-size="26" fill="#1A1B1E">热度矩阵：窗前导 5 帖与窗内 9 帖（HN items API 全树递归口径）</text>
-  <text x="60" y="92" font-size="16" fill="#D55E00">窗前导 12-08 至 12-12（不用于凑窗内主体数）</text>
-  <g font-size="15" fill="#1A1B1E">
-    <text x="60" y="132">50852005 Amodei 争议帖（原链不可达）</text>
-    <rect x="380" y="118" width="600" height="20" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
-    <text x="992" y="133">2105 分 / 997 评</text>
-    <text x="60" y="172">50847856 政府加前沿实验室帖</text>
-    <rect x="380" y="158" width="281" height="20" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
-    <text x="673" y="173">987 分 / 510 评</text>
-    <text x="60" y="212">50862859 neilmacintyre 笔记</text>
-    <rect x="380" y="198" width="100" height="20" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
-    <text x="492" y="213">353 分 / 107 评</text>
-    <text x="60" y="252">50818043 The Verge 报道</text>
-    <rect x="380" y="238" width="8" height="20" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
-    <text x="400" y="253">20 分 / 6 评</text>
-    <text x="60" y="292">50809532 Guardian 报道</text>
-    <rect x="380" y="278" width="8" height="20" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
-    <text x="400" y="293">6 分 / 6 评</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC',sans-serif">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="40" font-size="22" fill="#1A1B1E">热度矩阵：窗前导 5 帖与窗内 9 帖（HN items API 全树递归口径）</text>
+  <text x="60" y="70" font-size="15" fill="#D55E00">窗前导 12-08 至 12-12（不用于凑窗内主体数）</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="60" y="98">50852005 Amodei 争议帖（原链不可达）</text>
+    <rect x="360" y="85" width="620" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+    <text x="992" y="98">2105 分 / 997 评</text>
+    <text x="60" y="128">50847856 政府加前沿实验室帖</text>
+    <rect x="360" y="115" width="290" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+    <text x="662" y="128">987 分 / 510 评</text>
+    <text x="60" y="158">50862859 neilmacintyre 笔记</text>
+    <rect x="360" y="145" width="104" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+    <text x="476" y="158">353 分 / 107 评</text>
+    <text x="60" y="188">50818043 The Verge 报道</text>
+    <rect x="360" y="175" width="8" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+    <text x="380" y="188">20 分 / 6 评</text>
+    <text x="60" y="218">50809532 Guardian 报道</text>
+    <rect x="360" y="205" width="8" height="16" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+    <text x="380" y="218">6 分 / 6 评</text>
   </g>
-  <line x1="60" y1="318" x2="1140" y2="318" stroke="#D9D9D9" stroke-width="2"/>
-  <text x="60" y="356" font-size="16" fill="#D55E00">窗内 12-13 至 12-16（四类互不隶属主体各自行动）</text>
-  <g font-size="15" fill="#1A1B1E">
-    <text x="60" y="396">50913048 OIF 致国会公开信</text>
-    <rect x="380" y="382" width="600" height="20" fill="#D55E00"/>
-    <text x="992" y="397">1168 分 / 381 评</text>
-    <text x="60" y="430">50892409 OSAI Defense campaign</text>
-    <rect x="380" y="416" width="288" height="20" fill="#D55E00"/>
-    <text x="680" y="431">560 分 / 121 评</text>
-    <text x="60" y="464">50876782 pirateface 分发规范</text>
-    <rect x="380" y="450" width="167" height="20" fill="#D55E00"/>
-    <text x="559" y="465">325 分 / 37 评</text>
-    <text x="60" y="498">50893372 3M 开放权重模型拆解</text>
-    <rect x="380" y="484" width="48" height="20" fill="#D55E00"/>
-    <text x="440" y="499">94 分 / 20 评</text>
-    <text x="60" y="532">50902547 WaPo 评论版（仅链接口径）</text>
-    <rect x="380" y="518" width="10" height="20" fill="#D55E00"/>
-    <text x="402" y="533">19 分 / 0 评</text>
-    <text x="60" y="566">50877423 Fortune Smith 访谈</text>
-    <rect x="380" y="552" width="8" height="20" fill="#D55E00"/>
-    <text x="400" y="567">10 分 / 13 评</text>
-    <text x="60" y="600">50911093 Tell Congress 转发帖</text>
-    <rect x="380" y="586" width="8" height="20" fill="#D55E00"/>
-    <text x="400" y="601">6 分 / 1 评</text>
-    <text x="60" y="634">50909250 ID Tech 报道转发</text>
-    <rect x="380" y="620" width="8" height="20" fill="#D55E00"/>
-    <text x="400" y="635">2 分 / 0 评</text>
-    <text x="60" y="668">50896884 techstrong.ai 分析</text>
-    <rect x="380" y="654" width="8" height="20" fill="#D55E00"/>
-    <text x="400" y="669">1 分 / 0 评</text>
+  <line x1="60" y1="240" x2="1140" y2="240" stroke="#D9D9D9" stroke-width="2"/>
+  <text x="60" y="268" font-size="15" fill="#D55E00">窗内 12-13 至 12-16（四类互不隶属主体各自行动）</text>
+  <g font-size="14" fill="#1A1B1E">
+    <text x="60" y="294">50913048 OIF 致国会公开信</text>
+    <rect x="360" y="281" width="620" height="16" fill="#D55E00"/>
+    <text x="992" y="294">1168 分 / 381 评</text>
+    <text x="60" y="324">50892409 OSAI Defense campaign</text>
+    <rect x="360" y="311" width="297" height="16" fill="#D55E00"/>
+    <text x="669" y="324">560 分 / 121 评</text>
+    <text x="60" y="354">50876782 pirateface 分发规范</text>
+    <rect x="360" y="341" width="172" height="16" fill="#D55E00"/>
+    <text x="544" y="354">325 分 / 37 评</text>
+    <text x="60" y="384">50893372 3M 开放权重模型拆解</text>
+    <rect x="360" y="371" width="50" height="16" fill="#D55E00"/>
+    <text x="422" y="384">94 分 / 20 评</text>
+    <text x="60" y="414">50902547 WaPo 评论版（仅链接口径）</text>
+    <rect x="360" y="401" width="10" height="16" fill="#D55E00"/>
+    <text x="382" y="414">19 分 / 0 评</text>
+    <text x="60" y="444">50877423 Fortune Smith 访谈</text>
+    <rect x="360" y="431" width="8" height="16" fill="#D55E00"/>
+    <text x="380" y="444">10 分 / 13 评</text>
+    <text x="60" y="474">50911093 Tell Congress 转发帖</text>
+    <rect x="360" y="461" width="8" height="16" fill="#D55E00"/>
+    <text x="380" y="474">6 分 / 1 评</text>
+    <text x="60" y="504">50909250 ID Tech 报道转发</text>
+    <rect x="360" y="491" width="8" height="16" fill="#D55E00"/>
+    <text x="380" y="504">2 分 / 0 评</text>
+    <text x="60" y="534">50896884 techstrong.ai 分析</text>
+    <rect x="360" y="521" width="8" height="16" fill="#D55E00"/>
+    <text x="380" y="534">1 分 / 0 评</text>
   </g>
-  <text x="60" y="712" font-size="14" fill="#555555">口径：children 全树递归、str(id) 唯一集合计数；复跑时刻 2026-12-17 10:32 GMT+8，发帖时刻按 UTC 标注。</text>
-  <text x="60" y="738" font-size="14" fill="#555555">与研究员 10:09 冻结值相比唯一漂移：OIF 帖评论 379 至 381（分数不变）；其余 13 帖两轮零漂移。条长按各自面板内分数线性缩放。</text>
+  <text x="60" y="576" font-size="13" fill="#555555">口径：children 全树递归、str(id) 唯一集合计数；复跑时刻 2026-12-17 10:32 GMT+8，发帖时刻按 UTC 标注。</text>
+  <text x="60" y="602" font-size="13" fill="#555555">与研究员 10:09 冻结值相比唯一漂移：OIF 帖评论 379 至 381（分数不变）；其余 13 帖两轮零漂移。</text>
+  <text x="60" y="628" font-size="13" fill="#555555">条长按各自面板内分数线性缩放；橙色为窗内 9 帖，空心为窗前导 5 帖。</text>
 </svg>
