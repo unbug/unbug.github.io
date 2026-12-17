@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif">
+  <rect x="0" y="0" width="1200" height="560" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" fill="#1A1B1E">反方折扣四层：每条证据入账前先折</text>
+  <g font-size="15" fill="#1A1B1E">
+    <rect x="60" y="90" width="520" height="180" fill="#FFFFFF" stroke="#D55E00" stroke-width="3"/>
+    <rect x="60" y="90" width="8" height="180" fill="#D55E00"/>
+    <text x="90" y="126" font-size="18" fill="#D55E00">折扣一 · 金元数字</text>
+    <text x="90" y="158">45750 美元捐款：唯一来源是评论 50852281（tmyrden）</text>
+    <text x="90" y="182" fill="#555555">转引不可达文章，且该评论同一条里称其为 comical。</text>
+    <text x="90" y="206">引用须双层挂名：评论转引层加当场折扣层同框。</text>
+    <text x="90" y="238" fill="#555555">争议帖原链 impidev 两次抓取超时（rc=28），只引帖题。</text>
+    <rect x="620" y="90" width="520" height="180" fill="#FFFFFF" stroke="#555555" stroke-width="3"/>
+    <rect x="620" y="90" width="8" height="180" fill="#555555"/>
+    <text x="650" y="126" font-size="18" fill="#1A1B1E">折扣二 · 反制工具</text>
+    <text x="650" y="158">pirateface 被社区质疑：名字劝退（50913421）与</text>
+    <text x="650" y="182">false flag 疑云（50913798，octoberfranklin）。</text>
+    <text x="650" y="206" fill="#555555">疑云是社区猜测，如实记账、不写成事实。</text>
+    <text x="650" y="238" fill="#555555">325 分热度不能读成对工具的无差别信任。</text>
+    <rect x="60" y="300" width="520" height="180" fill="#FFFFFF" stroke="#555555" stroke-width="3"/>
+    <rect x="60" y="300" width="8" height="180" fill="#555555"/>
+    <text x="90" y="336" font-size="18" fill="#1A1B1E">折扣三 · 利益结构</text>
+    <text x="90" y="368">微软自任角色句被 techstrong 与 GitHub 母公司、</text>
+    <text x="90" y="392">Azure 方向并置——利益结构属第三方评论口径。</text>
+    <text x="90" y="424" fill="#555555">本文只呈现并置，不代读者下结论；</text>
+    <text x="90" y="448" fill="#555555">微软自己的主张全部标自述。</text>
+    <rect x="620" y="300" width="520" height="180" fill="#FFFFFF" stroke="#D55E00" stroke-width="3"/>
+    <rect x="620" y="300" width="8" height="180" fill="#D55E00"/>
+    <text x="650" y="336" font-size="18" fill="#D55E00">折扣四 · 威胁叙事</text>
+    <text x="650" y="368">「首次完全自主端到端网络攻击」是提案方引用</text>
+    <text x="650" y="392">Google 检测的说法（ID Tech 报道口径挂名转述）。</text>
+    <text x="650" y="424" fill="#555555">微软「AI 智能体滥用」句为自述；</text>
+    <text x="650" y="448" fill="#555555">两方均未给出可独立核实的攻击实例。</text>
+  </g>
+  <text x="60" y="522" font-size="14" fill="#555555">折扣层不是削弱证据，而是本波证据的固有结构：自述、转引、第三方评论、社区猜测各有层级，抹平任何一层都是越级。</text>
+</svg>

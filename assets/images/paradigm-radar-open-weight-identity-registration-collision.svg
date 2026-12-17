@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif">
+  <rect x="0" y="0" width="1200" height="640" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="26" fill="#1A1B1E">三方对撞：威胁叙事、法案文本、社区反驳</text>
+  <g font-size="15" fill="#1A1B1E">
+    <rect x="60" y="90" width="330" height="420" fill="#FFFFFF" stroke="#D55E00" stroke-width="3"/>
+    <rect x="60" y="90" width="330" height="44" fill="#1A1B1E"/>
+    <text x="225" y="118" text-anchor="middle" font-size="17" fill="#FFFFFF">厂商与提案方：威胁叙事（自述口径）</text>
+    <text x="80" y="166">微软博客 12-08 自述：</text>
+    <text x="80" y="190" fill="#555555">bad actors misusing AI agents</text>
+    <text x="80" y="210" fill="#555555">风险大于 AI 自己失控</text>
+    <text x="80" y="246">Gottheimer 说法</text>
+    <text x="80" y="266" fill="#555555">（经 neilmacintyre 转引）：</text>
+    <text x="80" y="286" fill="#555555">攻击者已在用开源工具，</text>
+    <text x="80" y="306" fill="#555555">下载者不留痕迹</text>
+    <text x="80" y="342">提案方引用 Google 检测的</text>
+    <text x="80" y="362">「首次自主端到端网络攻击」</text>
+    <text x="80" y="382" fill="#D55E00">（报道口径挂名，不升格）</text>
+    <text x="80" y="428">微软自任角色：</text>
+    <text x="80" y="452" fill="#555555">Microsoft is prepared to</text>
+    <text x="80" y="472" fill="#555555">help play such a role.</text>
+  </g>
+  <g font-size="15" fill="#1A1B1E">
+    <rect x="435" y="90" width="330" height="420" fill="#FFFFFF" stroke="#555555" stroke-width="3"/>
+    <rect x="435" y="90" width="330" height="44" fill="#1A1B1E"/>
+    <text x="600" y="118" text-anchor="middle" font-size="17" fill="#FFFFFF">法案文本：govinfo 存档口径</text>
+    <text x="455" y="166">覆盖范围：仅 foreign entity</text>
+    <text x="455" y="186">of concern 模型及衍生物</text>
+    <text x="455" y="222">下载者登记五要件：</text>
+    <text x="455" y="246" fill="#555555">姓名 · 国家 · 单位 ·</text>
+    <text x="455" y="266" fill="#555555">经核验邮箱与电话 ·</text>
+    <text x="455" y="286" fill="#555555">支付信息（如适用）</text>
+    <text x="455" y="322">记录保存：最长 2 年</text>
+    <text x="455" y="358">用途限制：禁止用于</text>
+    <text x="455" y="378" fill="#555555">train or improve 模型</text>
+    <text x="455" y="428">状态：只在能源与商业</text>
+    <text x="455" y="452" fill="#555555">委员会，不是法律</text>
+  </g>
+  <g font-size="15" fill="#1A1B1E">
+    <rect x="810" y="90" width="330" height="420" fill="#FFFFFF" stroke="#D55E00" stroke-width="3"/>
+    <rect x="810" y="90" width="330" height="44" fill="#1A1B1E"/>
+    <text x="975" y="118" text-anchor="middle" font-size="17" fill="#FFFFFF">社区反驳：评论逐字</text>
+    <text x="830" y="166">throw10920（50900788）：</text>
+    <text x="830" y="186" fill="#555555">只针对非美覆盖模型，</text>
+    <text x="830" y="206" fill="#555555">引 Sec. 2(f)(5)(A) 条文</text>
+    <text x="830" y="242">i_v（50896624）：</text>
+    <text x="830" y="262" fill="#555555">议员误解了 AI 攻击方式，</text>
+    <text x="830" y="282" fill="#555555">偷凭据跑推理拦不住</text>
+    <text x="830" y="318">ryandrake（50898073）：</text>
+    <text x="830" y="338" fill="#555555">和 DRM 一样，只妨碍</text>
+    <text x="830" y="358" fill="#555555">合法用户，修不了真问题</text>
+    <text x="830" y="394">brushfoot（50852803）：</text>
+    <text x="830" y="414" fill="#555555">KYC 讽刺——买 groceries</text>
+    <text x="830" y="434" fill="#555555">也要登记吗</text>
+    <text x="830" y="474" fill="#D55E00">均不主张通过法案，</text>
+    <text x="830" y="494" fill="#D55E00">拆的是「为什么需要它」</text>
+  </g>
+  <path d="M 400 300 L 425 300" stroke="#D55E00" stroke-width="4"/>
+  <path d="M 425 292 L 435 300 L 425 308 Z" fill="#D55E00"/>
+  <path d="M 775 300 L 800 300" stroke="#D55E00" stroke-width="4"/>
+  <path d="M 800 292 L 810 300 L 800 308 Z" fill="#D55E00"/>
+  <text x="60" y="560" font-size="14" fill="#555555">三方各自带折扣层：厂商主张全标自述；法案范围以 govinfo 文本为准；社区反驳为评论逐字（id 与作者在正文）。</text>
+  <text x="60" y="586" font-size="14" fill="#555555">微软利益结构（GitHub 母公司加 Azure 方向）为 techstrong 第三方评论口径，挂名，不并入任何一方结论。</text>
+</svg>

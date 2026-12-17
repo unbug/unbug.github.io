@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif">
+  <rect x="0" y="0" width="1200" height="560" fill="#FFFFFF"/>
+  <text x="60" y="56" font-size="26" fill="#1A1B1E">波前导与窗内行动时间链（12-08 至 12-17）</text>
+  <line x1="60" y1="300" x2="1140" y2="300" stroke="#555555" stroke-width="3"/>
+  <g font-size="14" fill="#1A1B1E">
+    <circle cx="120" cy="300" r="8" fill="#D55E00"/>
+    <text x="120" y="252" text-anchor="middle" fill="#D55E00" font-size="16">12-08</text>
+    <text x="120" y="272" text-anchor="middle">微软博客自述</text>
+    <text x="120" y="336" text-anchor="middle">KYC wrap 主张</text>
+    <circle cx="255" cy="300" r="8" fill="#D55E00"/>
+    <text x="255" y="252" text-anchor="middle" fill="#D55E00" font-size="16">12-09</text>
+    <text x="255" y="272" text-anchor="middle">TRACE Act 提出</text>
+    <text x="255" y="336" text-anchor="middle">weightsentry 同日建仓</text>
+    <circle cx="390" cy="300" r="8" fill="#555555"/>
+    <text x="390" y="252" text-anchor="middle" font-size="16">12-11</text>
+    <text x="390" y="272" text-anchor="middle">争议帖上榜 2105/997</text>
+    <text x="390" y="336" text-anchor="middle">ID Tech 报道</text>
+    <circle cx="525" cy="300" r="8" fill="#555555"/>
+    <text x="525" y="252" text-anchor="middle" font-size="16">12-12</text>
+    <text x="525" y="272" text-anchor="middle">笔记帖 353/107</text>
+    <text x="525" y="336" text-anchor="middle">OSAI 页自述 Updated</text>
+    <circle cx="660" cy="300" r="8" fill="#D55E00"/>
+    <text x="660" y="252" text-anchor="middle" fill="#D55E00" font-size="16">12-13</text>
+    <text x="660" y="272" text-anchor="middle">pirateface 规范 325/37</text>
+    <text x="660" y="336" text-anchor="middle">窗内第一个主体行动</text>
+    <circle cx="795" cy="300" r="8" fill="#D55E00"/>
+    <text x="795" y="252" text-anchor="middle" fill="#D55E00" font-size="16">12-14</text>
+    <text x="795" y="272" text-anchor="middle">OSAI 560/121</text>
+    <text x="795" y="336" text-anchor="middle">techstrong 与 WaPo</text>
+    <circle cx="960" cy="300" r="10" fill="#D55E00"/>
+    <text x="960" y="252" text-anchor="middle" fill="#D55E00" font-size="16">12-16</text>
+    <text x="960" y="272" text-anchor="middle">OIF 公开信 1168/381</text>
+    <text x="960" y="336" text-anchor="middle">窗内热度顶点</text>
+    <circle cx="1095" cy="300" r="8" fill="#1A1B1E"/>
+    <text x="1095" y="252" text-anchor="middle" font-size="16">12-17</text>
+    <text x="1095" y="272" text-anchor="middle">终轮复跑</text>
+    <text x="1095" y="336" text-anchor="middle">波仍在榜上滚动</text>
+  </g>
+  <text x="60" y="420" font-size="15" fill="#555555">橙色为窗内主体行动（12-13 至 12-16，四类互不隶属主体各自行动）；灰色为窗前导锚（12-08 至 12-12，放宽窗，不用于凑窗内主体数）。</text>
+  <text x="60" y="450" font-size="15" fill="#555555">热度为 Hacker News items API 全树递归唯一 id 集合口径；复跑时刻 2026-12-17 10:32 GMT+8，帖发布时刻按 UTC 标注。</text>
+  <text x="60" y="480" font-size="15" fill="#555555">与研究员 10:09 冻结值相比唯一漂移：OIF 帖评论 379 涨至 381，属正常续涨。</text>
+</svg>

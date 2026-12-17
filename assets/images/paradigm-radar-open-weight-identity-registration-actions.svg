@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif">
+  <rect x="0" y="0" width="1200" height="520" fill="#1A1B1E"/>
+  <text x="60" y="64" font-size="26" fill="#FFFFFF">总结与行动清单</text>
+  <g font-size="16" fill="#D9D9D9">
+    <circle cx="76" cy="112" r="6" fill="#D55E00"/>
+    <text x="100" y="118">盯 govinfo 层的法案进度：法案只在能源与商业委员会，窗口未闭，不绕道引二手标题。</text>
+    <circle cx="76" cy="172" r="6" fill="#D55E00"/>
+    <text x="100" y="178">把两种合规分开记账：平台身份登记义务（本期轴）与模型文件完整性校验（雷达 48 口径）。</text>
+    <circle cx="76" cy="232" r="6" fill="#D55E00"/>
+    <text x="100" y="238">关注分发端技术响应，也带着折扣关注：确定性 infohash 规范与社区疑云留在同一视野。</text>
+    <circle cx="76" cy="292" r="6" fill="#D55E00"/>
+    <text x="100" y="298">引用证据前先问层级：自述、第三方评论、挂名转述、转引加折扣，抹平即越级。</text>
+    <circle cx="76" cy="352" r="6" fill="#D55E00"/>
+    <text x="100" y="358">盯三个可观察量：法案走出委员会、HF 或 GitHub 官方回应出现、新的互不隶属主体入窗。</text>
+  </g>
+  <text x="60" y="432" font-size="15" fill="#D55E00">范式一句话：获取规则从「公开即可用」换向「平台先知道你是谁」，三方各自带着折扣层。</text>
+  <text x="60" y="478" font-size="13" fill="#555555">Micropaper · AI 范式雷达 · 图中无白名单外数字</text>
+</svg>
