@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="SimSun, Songti SC, serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Helvetica Neue',Helvetica,Arial,'PingFang SC',sans-serif">
   <rect width="1200" height="630" fill="#FFFFFF"/>
   <text x="60" y="62" font-size="33" font-weight="bold" fill="#1A1B1E">一开口，鼠标自己动了</text>
-  <text x="60" y="96" font-size="18" fill="#555555">Skydive 2026-12-14 发布（厂商自述）；主锚帖 50895017 实测 1689 分、全树 1548 条评论（2026-12-17 10:11，items API 全树唯一 id 口径）</text>
+  <text x="60" y="96" font-size="18" fill="#555555">Skydive 2026-12-14 发布（厂商自述）；主锚帖 50895017：1689 分 / 全树 1474 条评论（12-17 10:44 实测）</text>
 
   <text x="60" y="140" font-size="22" font-weight="bold" fill="#1A1B1E">专利信号：治理界面已被占 claim</text>
   <rect x="60" y="156" width="540" height="88" rx="4" fill="#D9D9D9"/>
