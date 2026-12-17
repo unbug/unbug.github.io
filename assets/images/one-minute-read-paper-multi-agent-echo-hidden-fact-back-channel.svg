@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- 标题 -->
+  <text x="60" y="54" font-size="26" font-weight="700" fill="#1A1B1E">传送带式旁路信道：每条事实只送达决策一次</text>
+  <line x1="610" y1="84" x2="610" y2="560" stroke="#D9D9D9" stroke-width="2"/>
+
+  <!-- 左面板：默认消息流 -->
+  <rect x="50" y="84" width="540" height="46" fill="#1A1B1E"/>
+  <text x="320" y="114" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">默认消息流：回声淹没隐藏事实</text>
+
+  <rect x="70" y="156" width="160" height="76" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="150" y="186" font-size="16" font-weight="700" fill="#1A1B1E" text-anchor="middle">智能体</text>
+  <text x="150" y="212" font-size="13" fill="#555555" text-anchor="middle">共享事实＋隐藏事实</text>
+
+  <rect x="250" y="156" width="160" height="76" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="330" y="186" font-size="16" font-weight="700" fill="#1A1B1E" text-anchor="middle">智能体</text>
+  <text x="330" y="212" font-size="13" fill="#555555" text-anchor="middle">共享事实＋隐藏事实</text>
+
+  <rect x="430" y="156" width="160" height="76" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="510" y="186" font-size="16" font-weight="700" fill="#1A1B1E" text-anchor="middle">智能体</text>
+  <text x="510" y="212" font-size="13" fill="#555555" text-anchor="middle">共享事实＋隐藏事实</text>
+
+  <line x1="150" y1="232" x2="150" y2="262" stroke="#555555" stroke-width="3"/>
+  <polygon points="150 268 142 252 158 252" fill="#555555"/>
+  <line x1="330" y1="232" x2="330" y2="262" stroke="#555555" stroke-width="3"/>
+  <polygon points="330 268 322 252 338 252" fill="#555555"/>
+  <line x1="510" y1="232" x2="510" y2="262" stroke="#555555" stroke-width="3"/>
+  <polygon points="510 268 502 252 518 252" fill="#555555"/>
+
+  <rect x="70" y="268" width="500" height="86" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+  <text x="320" y="300" font-size="17" font-weight="700" fill="#1A1B1E" text-anchor="middle">回声：消息重复接收方已知的内容</text>
+  <text x="320" y="330" font-size="16" fill="#555555" text-anchor="middle">4 智能体 87% ｜ 17 智能体 98%</text>
+
+  <line x1="320" y1="354" x2="320" y2="384" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="320 390 312 374 328 374" fill="#D55E00"/>
+
+  <rect x="70" y="390" width="500" height="96" fill="#1A1B1E"/>
+  <text x="320" y="424" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">默认准确率</text>
+  <text x="320" y="456" font-size="17" fill="#FFFFFF" text-anchor="middle">30.0%（4 智能体）跌至 10.2%（17 智能体）</text>
+
+  <text x="70" y="524" font-size="15" fill="#555555">新增的 13 个智能体只持共享事实</text>
+  <text x="70" y="550" font-size="15" fill="#555555">隐藏的那条事实被淹没</text>
+
+  <!-- 右面板：旁路信道 -->
+  <rect x="630" y="84" width="520" height="46" fill="#1A1B1E"/>
+  <text x="890" y="114" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">旁路信道：只送对方缺的那条</text>
+
+  <rect x="650" y="156" width="150" height="76" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="725" y="186" font-size="16" font-weight="700" fill="#1A1B1E" text-anchor="middle">智能体</text>
+  <text x="725" y="212" font-size="13" fill="#555555" text-anchor="middle">广播 8 字节指纹</text>
+
+  <rect x="815" y="156" width="150" height="76" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="890" y="186" font-size="16" font-weight="700" fill="#1A1B1E" text-anchor="middle">智能体</text>
+  <text x="890" y="212" font-size="13" fill="#555555" text-anchor="middle">广播 8 字节指纹</text>
+
+  <rect x="980" y="156" width="150" height="76" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="2"/>
+  <text x="1055" y="186" font-size="16" font-weight="700" fill="#1A1B1E" text-anchor="middle">智能体</text>
+  <text x="1055" y="212" font-size="13" fill="#555555" text-anchor="middle">广播 8 字节指纹</text>
+
+  <line x1="725" y1="232" x2="725" y2="262" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="725 268 717 252 733 252" fill="#D55E00"/>
+  <line x1="890" y1="232" x2="890" y2="262" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="890 268 882 252 898 252" fill="#D55E00"/>
+  <line x1="1055" y1="232" x2="1055" y2="262" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="1055 268 1047 252 1063 252" fill="#D55E00"/>
+
+  <rect x="650" y="268" width="480" height="86" fill="#FFFFFF" stroke="#1A1B1E" stroke-width="3"/>
+  <circle cx="672" cy="311" r="12" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+  <circle cx="1108" cy="311" r="12" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+  <text x="890" y="300" font-size="17" font-weight="700" fill="#1A1B1E" text-anchor="middle">只转发接收方缺失的内容</text>
+  <text x="890" y="330" font-size="16" fill="#555555" text-anchor="middle">传送带只送缺的那条事实</text>
+
+  <line x1="890" y1="354" x2="890" y2="384" stroke="#D55E00" stroke-width="3"/>
+  <polygon points="890 390 882 374 898 374" fill="#D55E00"/>
+
+  <rect x="650" y="390" width="480" height="96" fill="#1A1B1E"/>
+  <text x="890" y="424" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">旁路准确率</text>
+  <text x="890" y="456" font-size="17" fill="#FFFFFF" text-anchor="middle">93.8%（Gemma）｜17 智能体仍 91% 以上</text>
+
+  <text x="650" y="524" font-size="15" fill="#555555">无需训练，可插入任何通信协议</text>
+
+  <!-- 底部说明 -->
+  <text x="600" y="614" font-size="15" fill="#555555" text-anchor="middle">评测：HiddenBench 65 任务 · Gemma 4 E4B · 对照默认消息流</text>
+</svg>
