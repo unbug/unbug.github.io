@@ -1,5 +1,5 @@
 {
-  "currentPhase": "51 期已 push（12-18 文件日期，随 12-18 值班 5 commit 批次 2149cda..e0eeb9c：201c988 正文 + 3893d9c CEO 窄修），上线验证随 12-18 验证循环追加（sitemap 三命中 + 11 URL）；51 期引唯一公开号 US12693890B2（Verizon 数字自动化生命周期治理），coveredPatentFamilies 182→183",
+  "currentPhase": "51 期已 push（12-18 文件日期，随 12-18 值班 5 commit 批次 2149cda..e0eeb9c：201c988 正文 + 3893d9c CEO 窄修），并于 12-18 09:52 GMT+8 ALL-LIVE-DONE（sitemap 三命中+11 URL 全 200）；51 期引唯一公开号 US12693890B2（Verizon 数字自动化生命周期治理），coveredPatentFamilies 182→183",
   "lastPublished": {
     "n": 51,
     "slug": "innovation-brief-voice-to-workflow",
@@ -232,7 +232,7 @@
     }
   ],
   "lastPublishedUrl": "/innovation-brief-voice-to-workflow/",
-  "lastPublishedVerifiedAt": "2026-12-11 10:06 GMT+8",
+  "lastPublishedVerifiedAt": "2026-12-18 09:52 GMT+8",
   "verification": {
     "brief4": {
       "url": "https://unbug.github.io/innovation-brief-prd-gen-patents/",
@@ -311,6 +311,12 @@
       "http": 200,
       "verifiedAt": "2026-12-11 10:06 GMT+8",
       "note": "随 12-11 值班三 commit 内容批次 push 触发重建（文件日期 12-11，发布日 00:00 UTC 后 push 合规）；验证循环 sitemap 双命中+10 URL 全 200（正文 2+SVG 8，含雷达 48 七图）；llms.txt 不作 post 命中依据（静态栏目说明口径）"
+    },
+    "brief51": {
+      "url": "https://unbug.github.io/innovation-brief-voice-to-workflow/",
+      "http": 200,
+      "verifiedAt": "2026-12-18 09:52 GMT+8",
+      "note": "随 12-18 值班 5 commit 内容批次 push 触发重建（文件日期 12-18，发布日 00:00 UTC 后 push 合规）；验证循环 research/1218-verify.sh sitemap 三命中（round 38）+11 URL 全 200（正文 3+SVG 8，含雷达 49 六图）；llms.txt 不作 post 命中依据（静态栏目说明口径）"
     }
   },
   "lastNoTopicRound": {
@@ -328,7 +334,7 @@
     ]
   },
   "notes": [
-    "2026-12-18：简报 #51 push（OpenAI Skydive 语音操作电脑 → 同传层一句话工作流，主锚 50895017=1689/1474 全树 str(id) 口径；唯一公开号 US12693890B2 Verizon 数字自动化生命周期治理，详情页元数据 CEO 逐项亲验；窄修 3893d9c：热度数改 count_tree.py 口径复拉值 1474/114/323 + SVG 副标题缩行过 check_svg + Good Bad Things 两创始人点名 + rexreed 服务与维护成本口径）。专利检索面已恢复（直连+代理双 200）。上线验证随 12-18 验证循环追加。",
+    "2026-12-18：简报 #51 push（OpenAI Skydive 语音操作电脑 → 同传层一句话工作流，主锚 50895017=1689/1474 全树 str(id) 口径；唯一公开号 US12693890B2 Verizon 数字自动化生命周期治理，详情页元数据 CEO 逐项亲验；窄修 3893d9c：热度数改 count_tree.py 口径复拉值 1474/114/323 + SVG 副标题缩行过 check_svg + Good Bad Things 两创始人点名 + rexreed 服务与维护成本口径）。专利检索面已恢复（直连+代理双 200）。上线验证 12-18 09:52 GMT+8 ALL-LIVE-DONE（sitemap 三命中+11 URL 全 200）。",
     "2026-12-11：简报 #50 push（厂商封禁 AI 智能体订票，授权出票口题材，非专利赛道零公开号；渠道计数用 31 实测口径、「45 条」降级口径禁用；事件时标 11-11+热度时标 12-10 实测；CEO 亲审零退回，CBS 原文字节同值 636152B；9 组评论三元组全 HIT）。上线验证 12-11 10:06 GMT+8 ALL-LIVE-DONE（sitemap 双命中+10 URL 全 200）。",
     "2026-10-17：10-16 发布的文档抽取授权潮稿原以独立栏目发布（栏目归属错误，Unbug 指出），已并栏为简报 #22（标题加栏目前缀、categories 改 InnovationBrief、文件与 SVG 更名、旧 URL 留跳转页）。原排期 10-21 轮次顺延编号为 #23。",
     "2026-10-18：简报 #23 发布（会议纪要本地化部署：Zoom US12647532B2/US12664798B2/US20260211885A1 + Microsoft EP4162488B1，全部详情页核验）。b1 agent 物理动作回执线索本轮 GP 三轮字面检索无大厂簇（仅个人申请人），判死不复活；a1 维持降级。GP XHR query 端点本轮再次限流（两次 Sorry），详情页 HTML 不受影响——取证走详情页的策略有效。",
